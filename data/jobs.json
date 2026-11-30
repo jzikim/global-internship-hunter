@@ -2029,28 +2029,6 @@
     "employment_type": ""
   },
   {
-    "title": "[Summer Internship 2027] Data Internship BKK",
-    "company": "Agoda",
-    "location": "Bangkok based",
-    "country": "",
-    "category": "Information Technology",
-    "description": "About Agoda At Agoda, we bridge the world through travel. Our story began in 2005, when two lifelong friends and entrepreneurs, driven by their passion for travel, launched Agoda to make it easier for everyone to explore the world. Today, we are part of Booking Holdings [NASDAQ: BKNG], with a diverse team of over 7,000 people from 90 countries, working together in offices around the globe. Every day, we connect people to destinations and experiences, with our great deals across our millions of hotels and holiday properties, flights, and experiences worldwide. No two days are the same at Agoda. Data and technology are at the heart of our culture, fueling our curiosity and innovation. If you’re ready to begin your best journey and help build travel for the world, join us. Summer internship period: 24th May - 30th July 2027 The Opportunity: Agoda is looking for internship student who is interested to know how we manage database infrastructure for 1000+ database servers with milliseconds response time and more than 99.9999% uptime of MSSQL Server Databases. You will be involved in the database design, data managing and database development with automated database Continuous Integration/Continuous Delivery (CI/CD) pipelines. You will learn how to build docker image for product development team in order to use in their development life cycle. In this Role, you'll get to: Build database docker in different engines to provide for developer to use in their development Develop database SQL code with quality and performance optimization Setup migrate and re-architect Agoda production database to support business growth. Proactive monitoring to detect unusual behavior on production database i.e. high query resource usage, unusual database traffic, database server capacity and coordinate with Engineering team to optimize query performance before it affects to user experience. Research and implement automation tool to help reduce human time on daily basis i.e. Installation and upgrade tool, Database deployment tool, Anomaly Detection, etc. What you'll Need to Succeed: B.Sc. in Computer Science / Information Systems / Computer Engineering or related field Understand database design concept, ER diagram and ability to write SQL query Love to solve problem with good analysis skill and always try to make thing better Familiar with relational and/or non-relational databases Excellent English written and verbal communication It's Great if you have: Have knowledge about database high availability or query performance tuning Knowledge in Docker or Kubernates Practical knowledge with database management, Windows, Powershell, Linux and shell script Proficient in Python #students #summerintern Please review our Hiring Process Guidelines before your interview — click here to learn how interviewing at Agoda works. Discover more about working at Agoda Agoda Careers https://careersatagoda.com Facebook https://www.facebook.com/agodacareers/ LinkedIn https://www.linkedin.com/company/agoda YouTube https://www.youtube.com/agodalife Equal Opportunity Employer At Agoda, we pride ourselves on being a company represented by people of all different backgrounds and orientations. We prioritize attracting diverse talent and cultivating an inclusive environment that encourages collaboration and innovation. Employment at Agoda is based solely on a person’s merit and qualifications. We are committed to providing equal employment opportunity regardless of sex, age, race, color, national origin, religion, marital status, pregnancy, sexual orientation, gender identity, disability, citizenship, veteran or military status, and other legally protected characteristics. We will keep your application on file so that we can consider you for future vacancies and you can always ask to have your details removed from the file. For more details please read our privacy policy . Disclaimer We do not accept any terms or conditions, nor do we recognize any agency’s representation of a candidate, from unsolicited third-party or agency submissions. If we receive unsolicited or speculative CVs, we reserve the right to contact and hire the candidate directly without any obligation to pay a recruitment fee.",
-    "url": "https://job-boards.greenhouse.io/agoda/jobs/8358247",
-    "source": "Greenhouse:agoda",
-    "posted_date": "2026-11-06T02:51:30-05:00",
-    "deadline": "",
-    "internship": true,
-    "sponsorship_text": "",
-    "score": 35,
-    "score_reasons": [
-      "+15 summer internship",
-      "+15 business / economics context",
-      "+5 data / analytics skills",
-      "+0 visa support unclear"
-    ],
-    "employment_type": ""
-  },
-  {
     "title": "[Summer Internship 2027] Legal Intern, Employment & Corporate Governance (Bangkok Based)",
     "company": "Agoda",
     "location": "Bangkok, Thailand",
@@ -3926,6 +3904,30 @@
     "employment_type": ""
   },
   {
+    "title": "[Tech Cooperative Internship 2027] Software Engineer in Back End intern (6 months)",
+    "company": "Agoda",
+    "location": "Singapore",
+    "country": "Singapore",
+    "category": "Information Technology",
+    "description": "About Agoda At Agoda, we bridge the world through travel. Our story began in 2005, when two lifelong friends and entrepreneurs, driven by their passion for travel, launched Agoda to make it easier for everyone to explore the world. Today, we are part of Booking Holdings [NASDAQ: BKNG], with a diverse team of over 7,000 people from 90 countries, working together in offices around the globe. Every day, we connect people to destinations and experiences, with our great deals across our millions of hotels and holiday properties, flights, and experiences worldwide. No two days are the same at Agoda. Data and technology are at the heart of our culture, fueling our curiosity and innovation. If you’re ready to begin your best journey and help build travel for the world, join us. Software Engineering Intern – Internal Tools & Automation Internship period: January – June 2027 or August – December 2027 Duration: 4–6 months Preferably full-time (5 days/week) ; limited flexibility may be considered About the Role We are looking for a motivated Software Engineering Intern to join a business-critical engineering team responsible for building and maintaining internal tools, automation platforms, and workflow systems used daily across Agoda. This role focuses on solving real-world operational problems , improving engineering productivity, and automating business processes that directly impact how teams work at scale. While the team leverages modern technologies—including AI where it makes sense—the primary focus is on robust software engineering, system integration, and practical problem-solving within a production environment. As an intern, you will work closely with experienced engineers on real deliverables that ship to internal users, not side projects or prototypes.What You’ll Do Design, build, and enhance internal tools and services used by engineers and business teams. Work on automation of real business workflows , such as document generation, data processing, and operational tooling. Contribute to backend and frontend components of internal systems. Collaborate with senior engineers on system design, implementation, and improvements. Write clean, maintainable, production-quality code . Work with databases and write SQL queries to support application functionality. Participate in code reviews, team discussions, and knowledge-sharing sessions. Gain exposure to how large-scale systems operate in a real production environment. Technologies You May Work With Depending on the project, you may work with: Backend: Java, Scala, Kotlin, Python Frontend: JavaScript, React Databases: SQL and NO-SQL Tooling: Internal platforms, APIs, automation frameworks AI/Automation : Using AI-powered tools where they meaningfully improve workflows What We’re Looking For Strong understanding of core computer science fundamentals . Proficiency in at least one of the following: Java, Scala, Kotlin, Python, JavaScript Familiarity with databases and ability to write SQL queries. Ability to reason about real-world problems and translate them into software solutions. Good written and verbal English communication skills. Curiosity, ownership, and a desire to learn from real production systems. Exposure to AI/ML concepts or tools is a plus , but not required . What We Offer Hands-on experience working on real, impactful internal systems . Mentorship from experienced software engineers in a production environment. Exposure to how engineering supports real business operations at scale . A collaborative, pragmatic, and inclusive engineering culture. Opportunity to learn modern engineering practices used in large-scale systems. #students #internship #CooperativeInternship Please review our Hiring Process Guidelines before your interview — click here to learn how interviewing at Agoda works. Discover more about working at Agoda Agoda Careers https://careersatagoda.com Facebook https://www.facebook.com/agodacareers/ LinkedIn https://www.linkedin.com/company/agoda YouTube https://www.youtube.com/agodalife Equal Opportunity Employer At Agoda, we pride ourselves on being a company represented by people of all different backgrounds and orientations. We prioritize attracting diverse talent and cultivating an inclusive environment that encourages collaboration and innovation. Employment at Agoda is based solely on a person’s merit and qualifications. We are committed to providing equal employment opportunity regardless of sex, age, race, color, national origin, religion, marital status, pregnancy, sexual orientation, gender identity, disability, citizenship, veteran or military status, and other legally protected characteristics. We will keep your application on file so that we can consider you for future vacancies and you can always ask to have your details removed from the file. For more details please read our privacy policy . Disclaimer We do not accept any terms or conditions, nor do we recognize any agency’s representation of a candidate, from unsolicited third-party or agency submissions. If we receive unsolicited or speculative CVs, we reserve the right to contact and hire the candidate directly without any obligation to pay a recruitment fee.",
+    "url": "https://job-boards.greenhouse.io/agoda/jobs/8416604",
+    "source": "Greenhouse:agoda",
+    "posted_date": "2026-11-29T21:56:36-05:00",
+    "deadline": "",
+    "internship": true,
+    "sponsorship_text": "",
+    "score": 27,
+    "score_reasons": [
+      "+20 preferred country (no city weighting)",
+      "+12 internship; exact dates may be unknown",
+      "+15 business / economics context",
+      "+5 data / analytics skills",
+      "+0 visa support unclear",
+      "-25 technical role is a secondary preference"
+    ],
+    "employment_type": ""
+  },
+  {
     "title": "AlphaSights Networking Night (Ho Chi Minh City)",
     "company": "AlphaSights",
     "location": "Ho Chi Minh City, Viet Nam",
@@ -5627,6 +5629,30 @@
     "employment_type": ""
   },
   {
+    "title": "Business Analyst",
+    "company": "Capco",
+    "location": "India",
+    "country": "India",
+    "category": "Business Consulting",
+    "description": "Job Title: AI MO BA About Us “Capco, a Wipro company, is a global technology and management consulting firm. Awarded with Consultancy of the year in the British Bank Award and has been ranked Top 100 Best Companies for Women in India 2022 by Avtar & Seramount . With our presence across 32 cities across globe, we support 100+ clients across banking, financial and Energy sectors. We are recognized for our deep transformation execution and delivery. WHY JOIN CAPCO? You will work on engaging projects with the largest international and local banks, insurance companies, payment service providers and other key players in the industry. The projects that will transform the financial services industry. MAKE AN IMPACT Innovative thinking, delivery excellence and thought leadership to help our clients transform their business. Together with our clients and industry partners, we deliver disruptive work that is changing energy and financial services. #BEYOURSELFATWORK Capco has a tolerant, open culture that values diversity, inclusivity, and creativity. CAREER ADVANCEMENT With no forced hierarchy at Capco, everyone has the opportunity to grow as we grow, taking their career into their own hands. DIVERSITY & INCLUSION We believe that diversity of people and perspective gives us a competitive advantage Roles and Responsibilities Collaborate with business stakeholders to identify high-value opportunities for AI adoption, assess feasibility and ROI potential, and prioritize use cases based on business impact, data availability, and technical complexity. Develop business cases that articulate expected benefits, costs, and success metrics. Define data requirements for AI models, including feature specifications, data volume needs, and quality standards. Work with data engineers and data scientists to assess current data landscape, identify gaps, and establish data governance frameworks to ensure AI models have access to reliable, compliant training and operational data. Translate business objectives into model performance requirements (accuracy thresholds, latency constraints, explainability needs). Act as the liaison between data science teams and business users to ensure AI solutions address actual business problems, validate model outputs against business logic, and define acceptance criteria for model deployment. Design operating model changes required to integrate AI capabilities into existing workflows, develop training programs for end users, address ethical and regulatory considerations (bias, fairness, transparency), and create feedback loops to continuously improve model performance based on business outcomes and user experience. Business & Stakeholder Management Liaise with senior executives, finance, and technology teams to ensure seamless communication. Build trusted advisor relationships with key stakeholders to anticipate needs and support decision-making. Excellent communication, stakeholder management, and influencing skills at senior levels. Proven ability to manage multiple workstreams under tight deadlines Domain Strong Business Analyst with Knowledge of middle office operations, securities processing, corporate actions, settlement Technical Strong proficiency in executive storytelling, PowerPoint, and data visualization. Good understanding of JIRA Good understanding of Confluence Understanding of Avaloq, workflow platforms (ServiceNow), data integration, API connectivity",
+    "url": "https://job-boards.greenhouse.io/capco/jobs/8401799",
+    "source": "Greenhouse:capco",
+    "posted_date": "2026-11-29T23:16:13-05:00",
+    "deadline": "",
+    "internship": false,
+    "sponsorship_text": "",
+    "score": 25,
+    "score_reasons": [
+      "+40 preferred role: business analyst",
+      "+15 business / economics context",
+      "+5 data / analytics skills",
+      "+0 visa support unclear",
+      "-10 internship not confirmed",
+      "-25 no clear student / entry-level signal"
+    ],
+    "employment_type": ""
+  },
+  {
     "title": "Business Analyst (Banking)",
     "company": "Capco",
     "location": "Poland - Warsaw",
@@ -6275,6 +6301,30 @@
     "employment_type": ""
   },
   {
+    "title": "Liquidity - Data Analyst",
+    "company": "Capco",
+    "location": "India",
+    "country": "India",
+    "category": "Data & Analytics",
+    "description": "Job Title: SOX Compliance About Us “Capco, a Wipro company, is a global technology and management consulting firm. Awarded with Consultancy of the year in the British Bank Award and has been ranked Top 100 Best Companies for Women in India 2022 by Avtar & Seramount . With our presence across 32 cities across globe, we support 100+ clients across banking, financial and Energy sectors. We are recognized for our deep transformation execution and delivery. WHY JOIN CAPCO? You will work on engaging projects with the largest international and local banks, insurance companies, payment service providers and other key players in the industry. The projects that will transform the financial services industry. MAKE AN IMPACT Innovative thinking, delivery excellence and thought leadership to help our clients transform their business. Together with our clients and industry partners, we deliver disruptive work that is changing energy and financial services. #BEYOURSELFATWORK Capco has a tolerant, open culture that values diversity, inclusivity, and creativity. CAREER ADVANCEMENT With no forced hierarchy at Capco, everyone has the opportunity to grow as we grow, taking their career into their own hands. DIVERSITY & INCLUSION We believe that diversity of people and perspective gives us a competitive advantage. MAKE AN IMPACT Requirements: Job Title: Traceability Tooling Experience: 7+ years Principal responsibilities SOX Compliance & ICFR Expertise Internal controls design & risk assessment Audit Coordination & Governance Reporting Operational Effectiveness & control mindset Stakeholder Management & Communication",
+    "url": "https://job-boards.greenhouse.io/capco/jobs/8152632",
+    "source": "Greenhouse:capco",
+    "posted_date": "2026-11-30T04:44:42-05:00",
+    "deadline": "",
+    "internship": false,
+    "sponsorship_text": "",
+    "score": 25,
+    "score_reasons": [
+      "+40 preferred role: data analyst",
+      "+15 business / economics context",
+      "+5 data / analytics skills",
+      "+0 visa support unclear",
+      "-10 internship not confirmed",
+      "-25 no clear student / entry-level signal"
+    ],
+    "employment_type": ""
+  },
+  {
     "title": "Management Consultant - Finance Transformation",
     "company": "Capco",
     "location": "UK - London",
@@ -6362,6 +6412,30 @@
     "score": 25,
     "score_reasons": [
       "+40 preferred role: business analyst",
+      "+15 business / economics context",
+      "+5 data / analytics skills",
+      "+0 visa support unclear",
+      "-10 internship not confirmed",
+      "-25 no clear student / entry-level signal"
+    ],
+    "employment_type": ""
+  },
+  {
+    "title": "Product Analyst",
+    "company": "Capco",
+    "location": "India",
+    "country": "India",
+    "category": "Business Consulting",
+    "description": "Job Title: Product Analyst About Us “Capco, a Wipro company, is a global technology and management consulting firm. Awarded with Consultancy of the year in the British Bank Award and has been ranked Top 100 Best Companies for Women in India 2022 by Avtar & Seramount . With our presence across 32 cities across globe, we support 100+ clients across banking, financial and Energy sectors. We are recognized for our deep transformation execution and delivery. WHY JOIN CAPCO? You will work on engaging projects with the largest international and local banks, insurance companies, payment service providers and other key players in the industry. The projects that will transform the financial services industry. MAKE AN IMPACT Innovative thinking, delivery excellence and thought leadership to help our clients transform their business. Together with our clients and industry partners, we deliver disruptive work that is changing energy and financial services. #BEYOURSELFATWORK Capco has a tolerant, open culture that values diversity, inclusivity, and creativity. CAREER ADVANCEMENT With no forced hierarchy at Capco, everyone has the opportunity to grow as we grow, taking their career into their own hands. DIVERSITY & INCLUSION We believe that diversity of people and perspective gives us a competitive advantage. Job Description: Product Analyst Business: Wholesale Principal responsibilities Role Deliverables (briefly outline the main deliverables of this role for the duration of the programme) Collaborate with product managers and UX designers to understand user needs. Build, test, and launch in-app walkthroughs, tooltips, and announcements using Pendo. Follow brand and UX standards to create consistent user experiences. Continuously iterate on guides based on feedback and analytics. Support localisation and accessibility requirements for guides. Support products onboarded to the tool and track key CoE metrics Build dashboards and provide product insights across journeys and workflows Monitor Pendo dashboards to track user engagement, feature adoption, and guide performance. Assist in preparing weekly/monthly reports with insights and recommendations. Support A/B testing and usage analysis to validate digital adoption strategies. Help identify drop-off points and usability issues within key user journeys. Work with senior analysts to maintain a central insights library. Management & Leadership of Regulatory, Compliance & Operational Risk (Operational Risk / FIM requirements) Conform to Regulatory & Compliance matters. Maintain awareness of operational risk and minimize the likelihood of it occurring including its identification, assessment, mitigation and control, loss identification and reporting in accordance with section B.1.2 of the Group Operations FIM. Maintain HSBC internal control standards, including timely implementation of internal and external audit points together with any issues raised by external regulators Maintain and observe HSBC internal control standards, implement and observe Group Compliance Policy, including the timely implementation of recommendations made by internal/external auditors and external regulators. Foster a compliance culture and implement Group Compliance Policy by managing compliance risk in liaison with the Head of Group Compliance, Regional Compliance Officer, Area Compliance Officer or Local Compliance Officer, ensuring adequate compliance resources are in place and training is provided, and optimizing relations with regulators Qualifications - External A passion for user experience, digital tools, and data storytelling. Strong attention to detail and ability to follow design standards. Experience with HTML, CSS is a plus but not essential. Understanding of analytics or data tools (e.g., Excel or similar). Familiarity with design tools (e.g., Figma, Sketch) is a plus but not essential. Willingness to learn Pendo.io (training will be provided). Good communication skills and the ability to work in cross-functional teams. Degree or experience in digital design, marketing, analytics, UX, or a related field is a plus.",
+    "url": "https://job-boards.greenhouse.io/capco/jobs/8377532",
+    "source": "Greenhouse:capco",
+    "posted_date": "2026-11-30T04:20:58-05:00",
+    "deadline": "",
+    "internship": false,
+    "sponsorship_text": "",
+    "score": 25,
+    "score_reasons": [
+      "+40 preferred role: product",
       "+15 business / economics context",
       "+5 data / analytics skills",
       "+0 visa support unclear",
@@ -7547,6 +7621,29 @@
     "employment_type": ""
   },
   {
+    "title": "Product Owner",
+    "company": "Capco",
+    "location": "India - Bengaluru",
+    "country": "India",
+    "category": "Business Consulting",
+    "description": "Job Title: Product Owner Location : Bangalore Exp : 8+yrs About Us “Capco, a Wipro company, is a global technology and management consulting firm. Awarded with Consultancy of the year in the British Bank Award and has been ranked Top 100 Best Companies for Women in India 2022 by Avtar & Seramount . With our presence across 32 cities across globe, we support 100+ clients across banking, financial and Energy sectors. We are recognized for our deep transformation execution and delivery. WHY JOIN CAPCO? You will work on engaging projects with the largest international and local banks, insurance companies, payment service providers and other key players in the industry. The projects that will transform the financial services industry. MAKE AN IMPACT Innovative thinking, delivery excellence and thought leadership to help our clients transform their business. Together with our clients and industry partners, we deliver disruptive work that is changing energy and financial services. #BEYOURSELFATWORK Capco has a tolerant, open culture that values diversity, inclusivity, and creativity. CAREER ADVANCEMENT With no forced hierarchy at Capco, everyone has the opportunity to grow as we grow, taking their career into their own hands. DIVERSITY & INCLUSION We believe that diversity of people and perspective gives us a competitive advantage. MAKE AN IMPACT Job Description - Experienced Product Owner with UK mortgage domain expertise to lead product delivery within an agile team. Responsible for managing the product backlog, prioritising features, defining business requirements and ensuring delivery aligns with customer and business outcomes. Key skills and experience Experience as a Product Owner within UK mortgage lending. Agile delivery, backlog management, user stories and acceptance criteria. Strong stakeholder engagement across mortgage product, operations, risk and technology. Ability to translate complex mortgage requirements into deliverable features. Experience working with onshore and offshore engineering teams",
+    "url": "https://job-boards.greenhouse.io/capco/jobs/8382723",
+    "source": "Greenhouse:capco",
+    "posted_date": "2026-11-13T02:56:44-05:00",
+    "deadline": "",
+    "internship": false,
+    "sponsorship_text": "",
+    "score": 20,
+    "score_reasons": [
+      "+40 preferred role: product",
+      "+15 business / economics context",
+      "+0 visa support unclear",
+      "-10 internship not confirmed",
+      "-25 no clear student / entry-level signal"
+    ],
+    "employment_type": ""
+  },
+  {
     "title": "Business Development Associate - Corporate",
     "company": "Guidepoint",
     "location": "東京都, Japan",
@@ -8095,30 +8192,6 @@
       "+5 data / analytics skills",
       "+0 visa support unclear",
       "-25 requires 4+ years experience (source wording; verify)"
-    ],
-    "employment_type": ""
-  },
-  {
-    "title": "Technical Support Engineer",
-    "company": "Adyen",
-    "location": "Singapore",
-    "country": "Singapore",
-    "category": "Support",
-    "description": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Technical Support Engineer As a Technical Support Engineer based in Singapore, you'll be part of Adyen's global Technical Support organisation, working closely with merchants across Singapore while collaborating with teams and colleagues around the world. You'll partner with Engineering, Product, Commercial, and Operations to help merchants successfully integrate with and operate on the Adyen platform. This is a highly customer-facing role where you'll troubleshoot complex technical issues, advise merchants on integration best practices, and help them get the most out of Adyen's products. Beyond supporting merchants in Singapore, you'll contribute to global initiatives, share knowledge across regions, and help continuously improve the way Technical Support operates worldwide. Your work will have a direct impact on our merchants' ability to process payments reliably and grow their businesses. What you'll do Act as a primary technical point of contact for merchants across Singapore and across the globe, providing support via email, phone, and other communication channels. Troubleshoot complex API, integration, and payment processing issues, partnering with Engineering and Product teams to drive resolution. Advise merchants on implementation best practices and help optimise their payment setup on the Adyen platform. Build trusted relationships with merchants by delivering technical expertise and a best-in-class support experience. Partner closely with Account Managers, Implementation Engineers, Product, Engineering, Commercial, and Operations teams across multiple regions to improve the overall merchant experience. Gather merchant feedback and identify recurring themes to help influence product improvements and platform enhancements. Collaborate with Technical Support teams across APAC and globally, sharing knowledge, driving operational improvements, and contributing to cross-regional initiatives and projects. Contribute to the continuous improvement of global support processes, documentation, and best practices to help scale the Technical Support organisation. Maintain a high standard of customer satisfaction through technical expertise, clear communication, and end-to-end ownership of merchant issues. Who you are You have experience in Technical Support, Technical Solutions, Solutions Engineering, or a similar customer-facing technical role. You enjoy solving complex technical problems and working directly with customers. You have experience supporting APIs, web technologies, and software integrations. You're comfortable analysing logs, debugging technical issues, and identifying root causes. You have scripting or programming experience (e.g. SQL, JavaScript, Python, or Java). You thrive in a fast-paced environment and can prioritise multiple issues effectively. You enjoy collaborating with globally distributed, cross-functional teams across Product, Engineering, Commercial, and Operations. You're customer-centric and take ownership from problem identification through to resolution. Experience within payments, fintech, e-commerce, or SaaS is highly desirable. You enjoy working in an international environment and are excited by the opportunity to contribute to both local merchant success and the ongoing evolution of Adyen's global Technical Support organisation. Our Diversity, Equity and Inclusion commitments Our unique approach is a product of our diverse perspectives. This diversity of backgrounds and cultures is essential in helping us maintain our momentum. Our business and technical challenges are unique, and we need as many different voices as possible to join us in solving them - voices like yours. No matter who you are or where you’re from, we welcome you to be your true self at Adyen. Studies show that women and members of underrepresented communities apply for jobs only if they meet 100% of the qualifications. Does this sound like you? If so, Adyen encourages you to reconsider and apply. We look forward to your application! What’s next? Ensuring a smooth and enjoyable candidate experience is critical for us. We aim to get back to you regarding your application within 5 business days. Our interview process tends to take about 4 weeks to complete, but may fluctuate depending on the role. Learn more about our hiring process here . Don’t be afraid to let us know if you need more flexibility. This role is based out of our Singapore office. We are an office-first company and value in-person collaboration; we do not offer remote-only roles.",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/8352219",
-    "source": "Greenhouse:adyen",
-    "posted_date": "2026-11-11T00:59:53-05:00",
-    "deadline": "",
-    "internship": false,
-    "sponsorship_text": "",
-    "score": 5,
-    "score_reasons": [
-      "+20 preferred country (no city weighting)",
-      "+15 business / economics context",
-      "+5 data / analytics skills",
-      "+0 visa support unclear",
-      "-10 internship not confirmed",
-      "-25 no clear student / entry-level signal"
     ],
     "employment_type": ""
   },
@@ -8739,30 +8812,6 @@
       "+15 business / economics context",
       "+0 visa support unclear",
       "-25 technical role is a secondary preference"
-    ],
-    "employment_type": ""
-  },
-  {
-    "title": "Technical Recruiter (Fixed Term Contract)",
-    "company": "Stripe",
-    "location": "Singapore",
-    "country": "Singapore",
-    "category": "6520 Recruiting",
-    "description": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career. About the team The Tech Recruiting team is fuelling Stripe’s regional growth by aligning world-class engineering talent with our most critical business challenges. We don’t just hire, we integrate Stripe’s operating principles into every interaction, ensuring a candidate experience that is as seamless as our products. By blending data-driven insights with compelling storytelling, we serve as strategic advisors to our leaders and shape the future of Stripe. What you’ll do To support our long-term objectives in the region, we are seeking a strategic partner to scale our Technology teams across APAC. In this role, you will manage the full recruitment lifecycle while advising leadership on talent strategy and market insights. We are looking for colleagues who value a continuous learning environment and are committed to improving our processes through thoughtful experimentation and collaborative feedback. Responsibilities Build strong partnerships with hiring managers and cross-functional teams, including Compensation, People, Finance, Recruiting Operations, and business leaders, to align on hiring priorities and deliver against headcount plans. Work closely with stakeholders to translate changing business needs into practical recruiting plans, clear ownership, and timely actions. Lead the day-to-day execution of recruiting plans, including sourcing, candidate outreach, interview process management, offer support, and closing. Stay agile as hiring priorities, business needs, and market conditions change. Identify risks early, adjust plans quickly, and keep stakeholders aligned on trade-offs and next steps. Build and maintain qualified candidate pipelines through proactive sourcing, employee referrals, recruiting events, and local talent-market outreach. Share regular, data-informed updates on hiring progress, pipeline health, risks, and opportunities. Use stakeholder feedback and hiring data to improve execution and candidate experience. Who you are We're looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement. Minimum requirements You have 6 - 10 years of full-cycle recruiting experience (in-house experience strongly preferred) Fluency in Mandarin Chinese, including the ability to communicate effectively with candidates in Taiwan, read Chinese-language materials, and understand local language usage in Taiwan to support recruitment for Taiwan-based roles. You have experience partnering with tech hiring teams throughout the recruiting process, acting as an effective hiring partner and trusted advisor You possess great written and verbal communication skills, with the ability to act as a trusted advisor to both internal stakeholders and external candidates. You demonstrate strong initiative and the ability to navigate complex, evolving environments with a high degree of autonomy. You take a data-driven approach to recruiting, using market trends and internal metrics to refine your strategy and improve process efficiency.",
-    "url": "https://stripe.com/jobs/search?gh_jid=8142856",
-    "source": "Greenhouse:stripe",
-    "posted_date": "2026-08-26T06:04:46-04:00",
-    "deadline": "",
-    "internship": false,
-    "sponsorship_text": "",
-    "score": 5,
-    "score_reasons": [
-      "+20 preferred country (no city weighting)",
-      "+15 business / economics context",
-      "+5 data / analytics skills",
-      "+0 visa support unclear",
-      "-10 internship not confirmed",
-      "-25 no clear student / entry-level signal"
     ],
     "employment_type": ""
   },
@@ -9494,7 +9543,7 @@
     "location": "India",
     "country": "India",
     "category": "Business Consulting",
-    "description": "Job Title: CRE Analyst About Us “Capco, a Wipro company, is a global technology and management consulting firm. Awarded with Consultancy of the year in the British Bank Award and has been ranked Top 100 Best Companies for Women in India 2022 by Avtar & Seramount . With our presence across 32 cities across globe, we support 100+ clients across banking, financial and Energy sectors. We are recognized for our deep transformation execution and delivery. WHY JOIN CAPCO? You will work on engaging projects with the largest international and local banks, insurance companies, payment service providers and other key players in the industry. The projects that will transform the financial services industry. MAKE AN IMPACT Innovative thinking, delivery excellence and thought leadership to help our clients transform their business. Together with our clients and industry partners, we deliver disruptive work that is changing energy and financial services. #BEYOURSELFATWORK Capco has a tolerant, open culture that values diversity, inclusivity, and creativity. CAREER ADVANCEMENT With no forced hierarchy at Capco, everyone has the opportunity to grow as we grow, taking their career into their own hands. DIVERSITY & INCLUSION We believe that diversity of people and perspective gives us a competitive advantage. MAKE AN IMPACT Job Description: Junior Analyst supporting CRI/CRE requirements, data analysis, process design, testing and delivery.",
+    "description": "Job Title: CRE Analyst About Us “Capco, a Wipro company, is a global technology and management consulting firm. Awarded with Consultancy of the year in the British Bank Award and has been ranked Top 100 Best Companies for Women in India 2022 by Avtar & Seramount . With our presence across 32 cities across globe, we support 100+ clients across banking, financial and Energy sectors. We are recognized for our deep transformation execution and delivery. WHY JOIN CAPCO? You will work on engaging projects with the largest international and local banks, insurance companies, payment service providers and other key players in the industry. The projects that will transform the financial services industry. MAKE AN IMPACT Innovative thinking, delivery excellence and thought leadership to help our clients transform their business. Together with our clients and industry partners, we deliver disruptive work that is changing energy and financial services. #BEYOURSELFATWORK Capco has a tolerant, open culture that values diversity, inclusivity, and creativity. CAREER ADVANCEMENT With no forced hierarchy at Capco, everyone has the opportunity to grow as we grow, taking their career into their own hands. DIVERSITY & INCLUSION We believe that diversity of people and perspective gives us a competitive advantage. Job Description: Key Responsibilities The role holder is required to perform a range of activities to support the CRI/CRE workstream within the Finance Change programme, focusing on requirements analysis, data analysis, process design, testing and delivery. Key responsibilities include: • Support the analysis and documentation of CRI/CRE business requirements, ensuring that relevant Finance and reporting needs are captured accurately. • Assist in gathering, reviewing and documenting business, functional and data requirements in collaboration with Finance, Regulatory Reporting, Data and Technology stakeholders. • Perform data analysis to assess data availability, completeness, accuracy and suitability against defined CRI/CRE requirements. • Support the analysis of existing data sources, data flows, data mappings and dependencies relevant to CRI/CRE processes. • Assist in identifying data gaps, inconsistencies, process inefficiencies and potential issues that may affect the delivery of CRI/CRE requirements. • Support the design and documentation of current-state and target-state processes, including business workflows, data flows and process controls. • Prepare and maintain process documentation, business requirements, functional specifications, data mapping documents and other workstream artefacts. • Work with relevant stakeholders to understand existing processes and identify opportunities to improve data quality, operational efficiency and reporting outcomes. • Support the definition and documentation of business rules, data transformation requirements and validation criteria relevant to CRI/CRE deliverables. • Assist in preparing test scenarios, test cases and test data to validate business requirements, data mappings and process changes. • Execute assigned testing activities, analyse test results, document defects and support the resolution of identified issues. • Perform data reconciliation and validation to confirm that outputs meet agreed business and functional requirements. • Support user acceptance testing by coordinating with business users, recording feedback and tracking issues through to resolution. • Maintain issue logs, risk registers, action trackers and dependency documentation to support effective workstream management. • Collaborate with Finance, Data, Technology and other programme teams to ensure that requirements, data dependencies and delivery activities remain aligned. • Support the preparation of progress updates, meeting materials and status reports for workstream leads and relevant stakeholders. • Escalate data-related issues, requirement gaps, testing defects and delivery risks to the appropriate team members in a timely manner. • Contribute to continuous improvement initiatives by identifying opportunities to streamline processes, improve documentation and strengthen data quality. Required Qualifications • Experience in business analysis, data analysis, process analysis or project delivery within a Finance, Banking or Technology environment. • Basic understanding of business requirements gathering, documentation and requirements traceability. • Ability to analyse data, identify discrepancies and assess data quality against defined business requirements. • Understanding of data flows, source-to-target mappings, data dependencies and data validation processes. • Experience in documenting business processes, workflows, functional requirements and process changes. • Basic knowledge of testing methodologies, including test case preparation, test execution, defect management and user acceptance testing. • Analytical and problem-solving skills, with the ability to investigate issues systematically and identify potential root causes. • Strong attention to detail and the ability to maintain accurate documentation and testing evidence. • Good written and verbal communication skills, with the ability to interact effectively with business and technical stakeholders. • Good collaboration and interpersonal skills, with a willingness to work across Finance, Data, Technology and other programme teams. • Ability to organise tasks, manage priorities and deliver assigned activities within agreed timelines. • Proactive approach to learning new processes, understanding business requirements and resolving day-to-day issues. • Ability to work independently on assigned tasks while contributing effectively to a wider project team. • Basic understanding of financial services, banking operations and Finance processes would be an advantage. • Familiarity with SQL, Excel and data analysis tools would be an advantage. • Exposure to data migration, Finance transformation or regulatory reporting change programmes would be an advantage. • Knowledge of CRI/CRE business and reporting requirements would be an advantage. • Experience working with process documentation, data quality controls and business testing artefacts would be an advantage.",
     "url": "https://job-boards.greenhouse.io/capco/jobs/8401599",
     "source": "Greenhouse:capco",
     "posted_date": "2026-11-19T07:35:31-05:00",
@@ -9522,6 +9571,30 @@
     "url": "https://job-boards.greenhouse.io/capco/jobs/8213346",
     "source": "Greenhouse:capco",
     "posted_date": "2026-09-18T09:33:21-04:00",
+    "deadline": "",
+    "internship": false,
+    "sponsorship_text": "",
+    "score": 1,
+    "score_reasons": [
+      "+16 relevant department; role uncertain",
+      "+15 business / economics context",
+      "+5 data / analytics skills",
+      "+0 visa support unclear",
+      "-10 internship not confirmed",
+      "-25 no clear student / entry-level signal"
+    ],
+    "employment_type": ""
+  },
+  {
+    "title": "Data Modeler",
+    "company": "Capco",
+    "location": "India - Bengaluru",
+    "country": "India",
+    "category": "Data & Analytics",
+    "description": "Job Title: SOLUTION ARCHITECT-AWS About Us “Capco, a Wipro company, is a global technology and management consulting firm. Awarded with Consultancy of the year in the British Bank Award and has been ranked Top 100 Best Companies for Women in India 2022 by Avtar & Seramount . With our presence across 32 cities across globe, we support 100+ clients across banking, financial and Energy sectors. We are recognized for our deep transformation execution and delivery. WHY JOIN CAPCO? You will work on engaging projects with the largest international and local banks, insurance companies, payment service providers and other key players in the industry. The projects that will transform the financial services industry. MAKE AN IMPACT Innovative thinking, delivery excellence and thought leadership to help our clients transform their business. Together with our clients and industry partners, we deliver disruptive work that is changing energy and financial services. #BEYOURSELFATWORK Capco has a tolerant, open culture that values diversity, inclusivity, and creativity. CAREER ADVANCEMENT With no forced hierarchy at Capco, everyone has the opportunity to grow as we grow, taking their career into their own hands. DIVERSITY & INCLUSION We believe that diversity of people and perspective gives us a competitive advantage. Location - Bangalore, Pune, Hyderabad, Gurugram, Chennai, Mumbai Experience - 15+ Years Skills and Qualifications : We are looking to transform the way in which we engage with our customers. Digital and Cloud technology is key, and agile methodologies are at the heart of our strategy. So, we’re now looking for a Senior Solution Architect to join us. Someone to be responsible for the end-to-end solution designs that drive this vision forward. This person will be a key part of a wider global architecture practice and will be passionate about driving, improving and promoting the process and delivery of architecture (and its value) across the organization. We’re looking for someone who: • Is passionate about defining the end-to-end solutions for IT change programmes which support our customers • Can build end-to-end designs that are fit for purpose from a functional, non-functional, service, and security point of view. • Can deliver solutions that move our overall architecture forwards, in line with our client’s IT Strategy • Can drive improvement in design quality • Will provide technical direction and support to our business and technology stakeholders in delivering change Accountability and Nature of work: The role’s duties & responsibilities: · Crafting solutions and design for projects to meet Client’s standards for technology, ensuring they meet our ambitions for availability, security, resilience and performance · Providing coaching, mentoring and training to less experienced Solution Architects as required · Providing leadership on key designs to ensure the long-term strategic goals of Client IT are met as well as short term project needs · Performing early triage and shaping of IT initiatives to support investment decisions and initial delivery planning · Ensuring design artefacts are produced to support service, security, architecture and engineering · Supervising the integrity of end-to-end solutions, including transition states used to achieve target state Skills & experience we're looking for: · Passionate about technology and how to exploit it for the benefit of our customers! · Deep technical experience - this may be broad with the ability to apply it across a variety of customer and business scenarios, or strong domain specialisms to maximise the benefits of technology in key areas · Financial acumen to support development of business cases and to inform key design decisions · Excellent design and architecture skills · A track record of strong business partner and relationship management at all levels · A “technical leader” to support, develop and lead others · Experience of agile delivery methods · Experience in cloud technologies is desirable (esp. Amazon Web Services) · Experience in Customer Journey Analytics, Adobe Campaign, Adobe Journey Optimiser and Adobe Experience Platform is desirable Skills & Experience: Excellent design skills Strong knowledge of end-to-end project lifecycle methodologies (mainly agile). Strong technical experience. This maybe broad experience with the ability to apply it across a variety of customer and business scenarios; or strong domain specialisms to maximize the benefit of technology in key areas e.g. Infrastructure, Business Intelligence, Pensions. The role holder must care about technology and how to exploit it for the benefit of our customers. Financial acumen to support development of business cases and to inform key design decisions. Ability to balance long-term direction and necessary short-term goals. Good communication skills with the ability to provide technical guidance to peers and project colleagues. Strong personal impact and influence Good stakeholder and relationship management Leadership skills Qualifications – Engineering Graduate or Graduate with relevant experience",
+    "url": "https://job-boards.greenhouse.io/capco/jobs/8420109",
+    "source": "Greenhouse:capco",
+    "posted_date": "2026-11-30T00:40:49-05:00",
     "deadline": "",
     "internship": false,
     "sponsorship_text": "",
@@ -9834,30 +9907,6 @@
     "url": "https://job-boards.greenhouse.io/capco/jobs/8421300",
     "source": "Greenhouse:capco",
     "posted_date": "2026-11-27T13:57:12-05:00",
-    "deadline": "",
-    "internship": false,
-    "sponsorship_text": "",
-    "score": 1,
-    "score_reasons": [
-      "+16 relevant department; role uncertain",
-      "+15 business / economics context",
-      "+5 data / analytics skills",
-      "+0 visa support unclear",
-      "-10 internship not confirmed",
-      "-25 no clear student / entry-level signal"
-    ],
-    "employment_type": ""
-  },
-  {
-    "title": "Financial Analyst (F4 Analyst)",
-    "company": "Capco",
-    "location": "India",
-    "country": "India",
-    "category": "Business Consulting",
-    "description": "Job Title: F4 Analyst About Us “Capco, a Wipro company, is a global technology and management consulting firm. Awarded with Consultancy of the year in the British Bank Award and has been ranked Top 100 Best Companies for Women in India 2022 by Avtar & Seramount . With our presence across 32 cities across globe, we support 100+ clients across banking, financial and Energy sectors. We are recognized for our deep transformation execution and delivery. WHY JOIN CAPCO? You will work on engaging projects with the largest international and local banks, insurance companies, payment service providers and other key players in the industry. The projects that will transform the financial services industry. MAKE AN IMPACT Innovative thinking, delivery excellence and thought leadership to help our clients transform their business. Together with our clients and industry partners, we deliver disruptive work that is changing energy and financial services. #BEYOURSELFATWORK Capco has a tolerant, open culture that values diversity, inclusivity, and creativity. CAREER ADVANCEMENT With no forced hierarchy at Capco, everyone has the opportunity to grow as we grow, taking their career into their own hands. DIVERSITY & INCLUSION We believe that diversity of people and perspective gives us a competitive advantage. MAKE AN IMPACT Job Description: Analyst supporting F4 MI, data and forecasting requirements, data analysis, testing and delivery.",
-    "url": "https://job-boards.greenhouse.io/capco/jobs/8401585",
-    "source": "Greenhouse:capco",
-    "posted_date": "2026-11-19T07:29:21-05:00",
     "deadline": "",
     "internship": false,
     "sponsorship_text": "",
@@ -10425,54 +10474,6 @@
     "employment_type": ""
   },
   {
-    "title": "PMO",
-    "company": "Capco",
-    "location": "India",
-    "country": "India",
-    "category": "Business Consulting",
-    "description": "Job Title: PMO About Us “Capco, a Wipro company, is a global technology and management consulting firm. Awarded with Consultancy of the year in the British Bank Award and has been ranked Top 100 Best Companies for Women in India 2022 by Avtar & Seramount . With our presence across 32 cities across globe, we support 100+ clients across banking, financial and Energy sectors. We are recognized for our deep transformation execution and delivery. WHY JOIN CAPCO? You will work on engaging projects with the largest international and local banks, insurance companies, payment service providers and other key players in the industry. The projects that will transform the financial services industry. MAKE AN IMPACT Innovative thinking, delivery excellence and thought leadership to help our clients transform their business. Together with our clients and industry partners, we deliver disruptive work that is changing energy and financial services. #BEYOURSELFATWORK Capco has a tolerant, open culture that values diversity, inclusivity, and creativity. CAREER ADVANCEMENT With no forced hierarchy at Capco, everyone has the opportunity to grow as we grow, taking their career into their own hands. DIVERSITY & INCLUSION We believe that diversity of people and perspective gives us a competitive advantage. MAKE AN IMPACT Job description- PMO will be responsible for managing the governance and project reporting processes across multiple projects within Enterprise Finance. The role holder will be responsible for ensuring the programme compliance with the Change Framework and will work with project managers across the team to put in place appropriate procedures to ensure this compliance The role holder will need to manage consistency across multiple stakeholder requests, and will need to ensure a focus on programme governance, risk and issue management, status reporting and appropriate escalation Principal Accountabilities and Responsibilities (e.g., for Business, Customers and Stakeholders; internal control environment, etc.) PMO will be responsible for managing the global governance and project reporting processes across the Delivery projects The role holder will be responsible for certifying the programme compliance with the Change Framework and will collaborate with project managers across the team to put in place appropriate procedures to confirm this compliance Establish & enable core PMO processes including project reporting, risks & issues management, project governance processes, planning and dependency management, financial reporting, resources planning and tracking Tracking statuses of project deliverables and milestones Managing the collection, collation and processing of project information from stakeholders Devise strategies in line with the implementation of project standards across projects Managing and updating project documentation, process documents and information sources Document version management, document storage and file management. Technical Skill Requirements Project management skills in a complex regulatory environment, with strong risk, issue and dependency management skills An understanding of Finance reporting data, systems and processes Proficient in Microsoft Office applications (Word, Excel, Visio, PowerPoint, Project) Personal Skill Requirements Excellent stakeholder management skills, with the ability to build relationships at a range of levels of seniority Excellent organizational and prioritization skills Ability to professionally and effectively present information and respond to questions from all levels of management Ability to maintain effective oversight over a range of activities, and effectively prioritize and escalate A self-starter with excellent written/verbal communication skills Team player able to manage conflict and conflicting priorities. Experience Financial Services Project experience across both internal reporting and regulatory requirements, including experience of Finance reporting systems and processes Experience of working with audit, regulatory affairs and compliance functions, in a project context Experience of mobilizing project activity, including establishing new workstreams and delivery processes Experience in change management, driven by IT systems implementation, across a large organization",
-    "url": "https://job-boards.greenhouse.io/capco/jobs/8326600",
-    "source": "Greenhouse:capco",
-    "posted_date": "2026-10-29T01:47:58-04:00",
-    "deadline": "",
-    "internship": false,
-    "sponsorship_text": "",
-    "score": 1,
-    "score_reasons": [
-      "+16 relevant department; role uncertain",
-      "+15 business / economics context",
-      "+5 data / analytics skills",
-      "+0 visa support unclear",
-      "-10 internship not confirmed",
-      "-25 no clear student / entry-level signal"
-    ],
-    "employment_type": ""
-  },
-  {
-    "title": "PMO",
-    "company": "Capco",
-    "location": "India - Hyderabad",
-    "country": "India",
-    "category": "Business Consulting",
-    "description": "Job Title: PMO About Us “Capco, a Wipro company, is a global technology and management consulting firm. Awarded with Consultancy of the year in the British Bank Award and has been ranked Top 100 Best Companies for Women in India 2022 by Avtar & Seramount . With our presence across 32 cities across globe, we support 100+ clients across banking, financial and Energy sectors. We are recognized for our deep transformation execution and delivery. WHY JOIN CAPCO? You will work on engaging projects with the largest international and local banks, insurance companies, payment service providers and other key players in the industry. The projects that will transform the financial services industry. MAKE AN IMPACT Innovative thinking, delivery excellence and thought leadership to help our clients transform their business. Together with our clients and industry partners, we deliver disruptive work that is changing energy and financial services. #BEYOURSELFATWORK Capco has a tolerant, open culture that values diversity, inclusivity, and creativity. CAREER ADVANCEMENT With no forced hierarchy at Capco, everyone has the opportunity to grow as we grow, taking their career into their own hands. DIVERSITY & INCLUSION We believe that diversity of people and perspective gives us a competitive advantage. MAKE AN IMPACT Job description- PMO will be responsible for managing the governance and project reporting processes across multiple projects within Enterprise Finance. The role holder will be responsible for ensuring the programme compliance with the Change Framework and will work with project managers across the team to put in place appropriate procedures to ensure this compliance The role holder will need to manage consistency across multiple stakeholder requests, and will need to ensure a focus on programme governance, risk and issue management, status reporting and appropriate escalation Analyst supporting Central Team governance, planning, reporting, RAID management and programme coordination. Principal Accountabilities and Responsibilities (e.g., for Business, Customers and Stakeholders; internal control environment, etc.) PMO will be responsible for managing the global governance and project reporting processes across the Delivery projects The role holder will be responsible for certifying the programme compliance with the Change Framework and will collaborate with project managers across the team to put in place appropriate procedures to confirm this compliance Establish & enable core PMO processes including project reporting, risks & issues management, project governance processes, planning and dependency management, financial reporting, resources planning and tracking Tracking statuses of project deliverables and milestones Managing the collection, collation and processing of project information from stakeholders Devise strategies in line with the implementation of project standards across projects Managing and updating project documentation, process documents and information sources Document version management, document storage and file management. Technical Skill Requirements Project management skills in a complex regulatory environment, with strong risk, issue and dependency management skills An understanding of Finance reporting data, systems and processes Proficient in Microsoft Office applications (Word, Excel, Visio, PowerPoint, Project) Personal Skill Requirements Excellent stakeholder management skills, with the ability to build relationships at a range of levels of seniority Excellent organizational and prioritization skills Ability to professionally and effectively present information and respond to questions from all levels of management Ability to maintain effective oversight over a range of activities, and effectively prioritize and escalate A self-starter with excellent written/verbal communication skills Team player able to manage conflict and conflicting priorities. Experience Financial Services Project experience across both internal reporting and regulatory requirements, including experience of Finance reporting systems and processes Experience of working with audit, regulatory affairs and compliance functions, in a project context Experience of mobilizing project activity, including establishing new workstreams and delivery processes Experience in change management, driven by IT systems implementation, across a large organization",
-    "url": "https://job-boards.greenhouse.io/capco/jobs/8401559",
-    "source": "Greenhouse:capco",
-    "posted_date": "2026-11-19T03:31:28-05:00",
-    "deadline": "",
-    "internship": false,
-    "sponsorship_text": "",
-    "score": 1,
-    "score_reasons": [
-      "+16 relevant department; role uncertain",
-      "+15 business / economics context",
-      "+5 data / analytics skills",
-      "+0 visa support unclear",
-      "-10 internship not confirmed",
-      "-25 no clear student / entry-level signal"
-    ],
-    "employment_type": ""
-  },
-  {
     "title": "PMO - Financial Services",
     "company": "Capco",
     "location": "Italy - Milan",
@@ -10482,6 +10483,30 @@
     "url": "https://job-boards.greenhouse.io/capco/jobs/5905839",
     "source": "Greenhouse:capco",
     "posted_date": "2024-04-13T09:33:23-04:00",
+    "deadline": "",
+    "internship": false,
+    "sponsorship_text": "",
+    "score": 1,
+    "score_reasons": [
+      "+16 relevant department; role uncertain",
+      "+15 business / economics context",
+      "+5 data / analytics skills",
+      "+0 visa support unclear",
+      "-10 internship not confirmed",
+      "-25 no clear student / entry-level signal"
+    ],
+    "employment_type": ""
+  },
+  {
+    "title": "Power BI/Power Apps Developer",
+    "company": "Capco",
+    "location": "India - Bengaluru",
+    "country": "India",
+    "category": "Data & Analytics",
+    "description": "Job Title: Python Backend Developer About Us “Capco, a Wipro company, is a global technology and management consulting firm. Awarded with Consultancy of the year in the British Bank Award and has been ranked Top 100 Best Companies for Women in India 2022 by Avtar & Seramount . With our presence across 32 cities across globe, we support 100+ clients across banking, financial and Energy sectors. We are recognized for our deep transformation execution and delivery. WHY JOIN CAPCO? You will work on engaging projects with the largest international and local banks, insurance companies, payment service providers and other key players in the industry. The projects that will transform the financial services industry. MAKE AN IMPACT Innovative thinking, delivery excellence and thought leadership to help our clients transform their business. Together with our clients and industry partners, we deliver disruptive work that is changing energy and financial services. #BEYOURSELFATWORK Capco has a tolerant, open culture that values diversity, inclusivity, and creativity. CAREER ADVANCEMENT With no forced hierarchy at Capco, everyone has the opportunity to grow as we grow, taking their career into their own hands. DIVERSITY & INCLUSION We believe that diversity of people and perspective gives us a competitive advantage. Job Description Python Backend Developer Job Summary Job Summary: We are seeking a skilled Python backend developer with strong expertise in backend application development to join our team. The role involves managing development of FastAPI based applications to run large data modeling, and leveraging the Databricks platform. The ideal candidate will have a robust background in backend development, Data science model basics, and cloud-based solutions to drive data-driven decision-making and innovation within our portfolio. Key skills - Python, FastAPI Framework, REST API design, Pydantic models, Async programming, Modular implementation, Authentication & Autherization, Error handling & Logging, Documentation, Azure DevOps, Git versioning, Agile delivery, Scrum, Azure cloud, Databricks, Delta Lake Key Responsibilities: Design, develop, and maintain scalable backend services and RESTful APIs using Python and FastAPI. Build and integrate APIs that expose statistical models, analytical services, and machine learning solutions to front end and external systems. Collaborate with data scientists and business stakeholders to operationalize computational and statistical models in production environment. Integrate backend services with Azure cloud components, including Azure Data Lake Storage, Databricks Delta Lake, and Azure DevOps. Design and implement secure authentication and authorization, and API security mechanism. Develop reusable, modular, and maintainable code following software engineering best practices and coding standard. Optimize application performance, scalability, and reliability for high-volume data processing workloads. Implement automated testing, including unit test cases using pytest. Collaborate with front end developers to support seamless integration between React - based user interfaces and backend services. Develop and maintain CI/CD pipelines to automate application deployment and release processes. Work with ML flow and MLOps frameworks to support model deployment, versioning, monitoring, and life cycle management. Participate in code reviews, technical design discussions, and architecture planning activities. Create and maintain technical documentation, API specifications, and operational runbook. If you are keen to join us, you will be part of an organization that values your contributions, recognizes your potential, and provides ample opportunities for growth. For more information, visit www.capco.com. Follow us on Twitter, Facebook, LinkedIn, and YouTube.",
+    "url": "https://job-boards.greenhouse.io/capco/jobs/8429034",
+    "source": "Greenhouse:capco",
+    "posted_date": "2026-11-30T04:47:27-05:00",
     "deadline": "",
     "internship": false,
     "sponsorship_text": "",
@@ -10554,30 +10579,6 @@
     "url": "https://job-boards.greenhouse.io/capco/jobs/8398615",
     "source": "Greenhouse:capco",
     "posted_date": "2026-11-18T04:08:21-05:00",
-    "deadline": "",
-    "internship": false,
-    "sponsorship_text": "",
-    "score": 1,
-    "score_reasons": [
-      "+16 relevant department; role uncertain",
-      "+15 business / economics context",
-      "+5 data / analytics skills",
-      "+0 visa support unclear",
-      "-10 internship not confirmed",
-      "-25 no clear student / entry-level signal"
-    ],
-    "employment_type": ""
-  },
-  {
-    "title": "Qliksense Developer",
-    "company": "Capco",
-    "location": "India",
-    "country": "India",
-    "category": "Data & Analytics",
-    "description": "Job Title: Qliksense Developer About Us “Capco, a Wipro company, is a global technology and management consulting firm. Awarded with Consultancy of the year in the British Bank Award and has been ranked Top 100 Best Companies for Women in India 2022 by Avtar & Seramount . With our presence across 32 cities across globe, we support 100+ clients across banking, financial and Energy sectors. We are recognized for our deep transformation execution and delivery. WHY JOIN CAPCO? You will work on engaging projects with the largest international and local banks, insurance companies, payment service providers and other key players in the industry. The projects that will transform the financial services industry. MAKE AN IMPACT Innovative thinking, delivery excellence and thought leadership to help our clients transform their business. Together with our clients and industry partners, we deliver disruptive work that is changing energy and financial services. #BEYOURSELFATWORK Capco has a tolerant, open culture that values diversity, inclusivity, and creativity. CAREER ADVANCEMENT With no forced hierarchy at Capco, everyone has the opportunity to grow as we grow, taking their career into their own hands. DIVERSITY & INCLUSION We believe that diversity of people and perspective gives us a competitive advantage. MAKE AN IMPACT Requirements: Job Title: Job Title: Qliksense Developer Strong hands on experience with Qliksense Excellent knowledge of Qlik scripting and Load Script Strong understanding of Data Modelling Good Knowledge of SQL and relational databases Experience in dashboard /UI development and data visualization Understanding of ETL /data integration concepts strong troubleshooting and performance tuning skills",
-    "url": "https://job-boards.greenhouse.io/capco/jobs/8175800",
-    "source": "Greenhouse:capco",
-    "posted_date": "2026-09-03T00:24:44-04:00",
     "deadline": "",
     "internship": false,
     "sponsorship_text": "",
@@ -11254,30 +11255,6 @@
     "url": "https://job-boards.greenhouse.io/agoda/jobs/8236707",
     "source": "Greenhouse:agoda",
     "posted_date": "2026-09-29T22:37:37-04:00",
-    "deadline": "",
-    "internship": false,
-    "sponsorship_text": "",
-    "score": 0,
-    "score_reasons": [
-      "+15 business / economics context",
-      "+5 data / analytics skills",
-      "+0 visa support unclear",
-      "-10 internship not confirmed",
-      "-25 no clear student / entry-level signal",
-      "Score clamped to 0 (raw -15)"
-    ],
-    "employment_type": ""
-  },
-  {
-    "title": "People Help Desk Analyst",
-    "company": "Agoda",
-    "location": "Bangkok, Thailand",
-    "country": "",
-    "category": "People and Organization Development",
-    "description": "About Agoda At Agoda, we bridge the world through travel. Our story began in 2005, when two lifelong friends and entrepreneurs, driven by their passion for travel, launched Agoda to make it easier for everyone to explore the world. Today, we are part of Booking Holdings [NASDAQ: BKNG], with a diverse team of over 7,000 people from 90 countries, working together in offices around the globe. Every day, we connect people to destinations and experiences, with our great deals across our millions of hotels and holiday properties, flights, and experiences worldwide. No two days are the same at Agoda. Data and technology are at the heart of our culture, fueling our curiosity and innovation. If you’re ready to begin your best journey and help build travel for the world, join us. The Opportunity This role will be part of the People Help Desk team, supporting Level 1 service requests from Agodans. The successful candidate will have an opportunity to gain hands-on experience across a wide range of HR domains and help enhance our service desk. Be the first point of contact for People-related inquiries and requests across multiple channels (email, chat, Zendesk, self-service, automations). Gain hands-on exposure across People/HR domains (e.g., HRIS data, onboarding, benefits, time & attendance, mobility, policies, general inquiries). Contribute to a service culture that balances speed, accuracy, and empathy to improve the day-to-day experience of Agodans. In This Role, You’ll Get To Provide clear, timely Tier 1 resolutions; triage and escalate to Tier 2 when appropriate. Manage the Help Desk queue to meet service standards for responsiveness, accuracy, and quality. Identify, diagnose, categorize, and document requests/incidents; resolve known issues using SOPs and knowledge articles. Execute routine transactions reliably (e.g., data updates, verifications, information requests) with strong data integrity and confidentiality. Maintain and improve team knowledge base content to drive self-service and first-reply resolution. Spot patterns and trends in tickets; partner with subject matter experts to recommend process, policy, or tooling improvements. Communicate with empathy and professionalism, ensuring a positive employee experience in every interaction. What You’ll Need to Succeed Employee experience mindset: service-oriented, empathetic, and consistent in balancing speed, accuracy, and integrity. Ownership and initiative: self-starter who follows through, closes loops, and raises improvement ideas with evidence. Communication: clear, concise English (written and verbal); explains policies in a friendly, practical way. Quality and detail: high accuracy in data entry, categorization, case notes, and knowledge updates. Collaboration: team-first approach; keeps stakeholders informed and shares learnings. Problem solving and analysis: Pattern recognition: connect recurring themes across tickets, data, and workflows. Perceptive judgment: ask clarifying questions, identify root causes, and distinguish policy, process, and system issues. Structured thinking: break problems into steps, apply SOPs, and document outcomes for reuse. It’s Great If You Have Minimum of 1 year experience handling inquiries or requests in a fast-paced environment; familiarity with SOPs Bachelor's degree in human resources, Business Administration, or related field. Fluency in English, and Thai Experience in a similar position is an advantage. Any experience / comfortable using HRIS/ticketing tools. Please review our Hiring Process Guidelines before your interview — click here to learn how interviewing at Agoda works. Discover more about working at Agoda Agoda Careers https://careersatagoda.com Facebook https://www.facebook.com/agodacareers/ LinkedIn https://www.linkedin.com/company/agoda YouTube https://www.youtube.com/agodalife Equal Opportunity Employer At Agoda, we pride ourselves on being a company represented by people of all different backgrounds and orientations. We prioritize attracting diverse talent and cultivating an inclusive environment that encourages collaboration and innovation. Employment at Agoda is based solely on a person’s merit and qualifications. We are committed to providing equal employment opportunity regardless of sex, age, race, color, national origin, religion, marital status, pregnancy, sexual orientation, gender identity, disability, citizenship, veteran or military status, and other legally protected characteristics. We will keep your application on file so that we can consider you for future vacancies and you can always ask to have your details removed from the file. For more details please read our privacy policy . Disclaimer We do not accept any terms or conditions, nor do we recognize any agency’s representation of a candidate, from unsolicited third-party or agency submissions. If we receive unsolicited or speculative CVs, we reserve the right to contact and hire the candidate directly without any obligation to pay a recruitment fee.",
-    "url": "https://job-boards.greenhouse.io/agoda/jobs/8210580",
-    "source": "Greenhouse:agoda",
-    "posted_date": "2026-09-17T23:09:49-04:00",
     "deadline": "",
     "internship": false,
     "sponsorship_text": "",
@@ -12522,32 +12499,6 @@
     "employment_type": ""
   },
   {
-    "title": "Data Engineer with Databricks",
-    "company": "Capco",
-    "location": "India - Bengaluru; India - Chennai ; India - Gurugram; India - Hyderabad; India - Mumbai; India - Pune",
-    "country": "India",
-    "category": "Data & Analytics",
-    "description": "Job Title: Data Engineer with Databricks About Us “Capco, a Wipro company, is a global technology and management consulting firm. Awarded with Consultancy of the year in the British Bank Award and has been ranked Top 100 Best Companies for Women in India 2022 by Avtar & Seramount . With our presence across 32 cities across globe, we support 100+ clients across banking, financial and Energy sectors. We are recognized for our deep transformation execution and delivery. WHY JOIN CAPCO? You will work on engaging projects with the largest international and local banks, insurance companies, payment service providers and other key players in the industry. The projects that will transform the financial services industry. MAKE AN IMPACT Innovative thinking, delivery excellence and thought leadership to help our clients transform their business. Together with our clients and industry partners, we deliver disruptive work that is changing energy and financial services. #BEYOURSELFATWORK Capco has a tolerant, open culture that values diversity, inclusivity, and creativity. CAREER ADVANCEMENT With no forced hierarchy at Capco, everyone has the opportunity to grow as we grow, taking their career into their own hands. DIVERSITY & INCLUSION We believe that diversity of people and perspective gives us a competitive advantage. Job Title: Data Engineer Location: Bengaluru, Pune, Mumbai, Hyderabad, Gurugram, Chennai (Hybrid - 2 days a week from office) Job Summary We are seeking a skilled Data Engineer with strong expertise in Python, Databricks, and cloud-based data engineering technologies . The ideal candidate will be responsible for designing, developing, and maintaining scalable data pipelines, data lakes, and analytics solutions that support business intelligence, reporting, and advanced analytics initiatives. The candidate should have hands-on experience in building end-to-end ETL/ELT processes using Databricks, optimizing large-scale data processing workloads, and working with structured and semi-structured datasets in cloud environments. Key Responsibilities Design, develop, and maintain scalable ETL/ELT pipelines using Python, PySpark, and Databricks . Build and optimize data ingestion frameworks for batch and real-time processing. Develop data transformation workflows using Databricks notebooks, Delta Lake, and Spark SQL . Implement data quality checks, monitoring, and governance controls. Work closely with Data Analysts, Data Scientists, and Business stakeholders to understand data requirements. Optimize Spark jobs for performance, scalability, and cost efficiency. Design and maintain data models for analytical and reporting needs. Integrate data from multiple sources including databases, APIs, files, and streaming platforms. Ensure data security, compliance, and best practices in cloud environments. Participate in code reviews, troubleshooting, and production support activities. Create technical documentation and maintain development standards. Required Skills Technical Skills Strong programming experience in Python . Hands-on experience with Databricks platform. Expertise in PySpark and Apache Spark . Strong SQL development and query optimization skills. Experience with Delta Lake and Databricks Lakehouse architecture. Knowledge of ETL/ELT design patterns and data warehousing concepts. Experience with cloud platforms: Azure (preferred) AWS GCP Experience with version control systems such as Git . Knowledge of orchestration tools such as: Azure Data Factory (ADF) Apache Airflow Databricks Workflows Database Skills SQL Server PostgreSQL Oracle Snowflake (preferred) Preferred Skills Experience with Azure Data Lake Storage (ADLS). Knowledge of streaming technologies such as Kafka or Event Hubs. Exposure to CI/CD implementation in data engineering projects. Experience with data governance and security frameworks. Understanding of DevOps practices in cloud environments. Exposure to machine learning data pipelines. Qualifications Bachelor's or Master's degree in Computer Science, Information Technology, Data Engineering, or related field. Relevant certifications are a plus: Databricks Certified Data Engineer Associate/Professional Microsoft Azure Data Engineer Associate (DP-203) AWS Data Analytics Certification If you are keen to join us, you will be part of an organization that values your contributions, recognizes your potential, and provides ample opportunities for growth. For more information, visit www.capco.com. Follow us on Twitter, Facebook, LinkedIn, and YouTube.",
-    "url": "https://job-boards.greenhouse.io/capco/jobs/8419107",
-    "source": "Greenhouse:capco",
-    "posted_date": "2026-11-26T08:16:45-05:00",
-    "deadline": "",
-    "internship": false,
-    "sponsorship_text": "",
-    "score": 0,
-    "score_reasons": [
-      "+16 relevant department; role uncertain",
-      "+15 business / economics context",
-      "+5 data / analytics skills",
-      "+0 visa support unclear",
-      "-25 technical role is a secondary preference",
-      "-10 internship not confirmed",
-      "-25 no clear student / entry-level signal",
-      "Score clamped to 0 (raw -24)"
-    ],
-    "employment_type": ""
-  },
-  {
     "title": "Data Loss Protection Consultant (Qatar location)",
     "company": "Capco",
     "location": "Poland - Warsaw",
@@ -13658,31 +13609,6 @@
     "employment_type": ""
   },
   {
-    "title": "Java Backend Developer - Vadodara/ Pune",
-    "company": "Capco",
-    "location": "India - Pune",
-    "country": "India",
-    "category": "Tech & Engineering",
-    "description": "Job Title: Java Backend Developer - Vadodara/ Pune About Us “Capco, a Wipro company, is a global technology and management consulting firm. Awarded with Consultancy of the year in the British Bank Award and has been ranked Top 100 Best Companies for Women in India 2022 by Avtar & Seramount . With our presence across 32 cities across globe, we support 100+ clients across banking, financial and Energy sectors. We are recognized for our deep transformation execution and delivery. WHY JOIN CAPCO? You will work on engaging projects with the largest international and local banks, insurance companies, payment service providers and other key players in the industry. The projects that will transform the financial services industry. MAKE AN IMPACT Innovative thinking, delivery excellence and thought leadership to help our clients transform their business. Together with our clients and industry partners, we deliver disruptive work that is changing energy and financial services. #BEYOURSELFATWORK Capco has a tolerant, open culture that values diversity, inclusivity, and creativity. CAREER ADVANCEMENT With no forced hierarchy at Capco, everyone has the opportunity to grow as we grow, taking their career into their own hands. DIVERSITY & INCLUSION We believe that diversity of people and perspective gives us a competitive advantage. Job Title: Java Backend Developer Location: Vadodara / Pune (Hybrid - 2 days a week from office) Key Responsibilities Design, develop, and maintain scalable, high-performance backend applications using Java and Spring Boot . Design and build robust Microservices and REST APIs for enterprise-grade applications. Take ownership of features from technical design and development through testing, deployment, and production support. Build secure, resilient, maintainable, and high-performing backend services. Collaborate closely with Product, Architecture, Mobile, QA, DevOps, and other engineering teams . Participate in technical design discussions, code reviews, troubleshooting, and root cause analysis. Contribute to coding standards, engineering best practices, and continuous improvement. Required Skills & Experience 5+ years of strong hands-on experience in Java backend development . Strong expertise in Spring Boot and Microservices Architecture . Solid experience designing and developing REST APIs and backend services. Strong understanding of object-oriented programming, design pattern If you are keen to join us, you will be part of an organization that values your contributions, recognizes your potential, and provides ample opportunities for growth. For more information, visit www.capco.com. Follow us on Twitter, Facebook, LinkedIn, and YouTube.",
-    "url": "https://job-boards.greenhouse.io/capco/jobs/8230093",
-    "source": "Greenhouse:capco",
-    "posted_date": "2026-09-24T07:38:37-04:00",
-    "deadline": "",
-    "internship": false,
-    "sponsorship_text": "",
-    "score": 0,
-    "score_reasons": [
-      "+15 business / economics context",
-      "+5 data / analytics skills",
-      "+0 visa support unclear",
-      "-25 technical role is a secondary preference",
-      "-10 internship not confirmed",
-      "-25 no clear student / entry-level signal",
-      "Score clamped to 0 (raw -40)"
-    ],
-    "employment_type": ""
-  },
-  {
     "title": "Java Backend Engineer – AI",
     "company": "Capco",
     "location": "Canada - Toronto",
@@ -13897,6 +13823,30 @@
       "-10 internship not confirmed",
       "-25 no clear student / entry-level signal",
       "Score clamped to 0 (raw -15)"
+    ],
+    "employment_type": ""
+  },
+  {
+    "title": "Mid QA Testing & Automation - Test Engineer",
+    "company": "Capco",
+    "location": "India - Bengaluru",
+    "country": "India",
+    "category": "Business Consulting",
+    "description": "Job Title: Business Analyst Experience: 7–14 Years Location: Bangalore / Chennai About Us “Capco, a Wipro company, is a global technology and management consulting firm. Awarded with Consultancy of the year in the British Bank Award and has been ranked Top 100 Best Companies for Women in India 2022 by Avtar & Seramount . With our presence across 32 cities across globe, we support 100+ clients across banking, financial and Energy sectors. We are recognized for our deep transformation execution and delivery. WHY JOIN CAPCO? You will work on engaging projects with the largest international and local banks, insurance companies, payment service providers and other key players in the industry. The projects that will transform the financial services industry. MAKE AN IMPACT Innovative thinking, delivery excellence and thought leadership to help our clients transform their business. Together with our clients and industry partners, we deliver disruptive work that is changing energy and financial services. #BEYOURSELFATWORK Capco has a tolerant, open culture that values diversity, inclusivity, and creativity. CAREER ADVANCEMENT With no forced hierarchy at Capco, everyone has the opportunity to grow as we grow, taking their career into their own hands. DIVERSITY & INCLUSION We believe that diversity of people and perspective gives us a competitive advantage. MAKE AN IMPACT Role Description Analyze business and functional requirements and prepare comprehensive test scenarios and test cases. Create and maintain Test Plans, Test Strategy, and Test Execution reports. Perform Functional Testing, System Testing, Integration Testing, Regression Testing, and User Acceptance Testing (UAT) support. Design and execute manual test cases to validate business requirements. Develop and maintain automated test scripts using Selenium WebDriver. Conduct API Testing using Postman and validate REST/SOAP web services. Review API requests, responses, payloads, and service integrations. Identify, log, track, and verify defects through defect management tools. Execute end-to-end testing across insurance applications, including policy administration, claims, underwriting, and billing systems. Collaborate closely with Business Analysts, Developers, Product Owners, and other stakeholders. Participate in Agile ceremonies including sprint planning, backlog grooming, daily stand-ups, and retrospectives. Prepare test execution status reports and provide quality metrics to project stakeholders. Ensure adherence to testing standards, processes, and quality best practices. Technical Skills Selenium WebDriver .NET / C#/ Java Postman API Testing SQL Queries Azure DevOps / Jira Git (preferred) Agile/Scrum methodology",
+    "url": "https://job-boards.greenhouse.io/capco/jobs/8428892",
+    "source": "Greenhouse:capco",
+    "posted_date": "2026-11-30T03:49:24-05:00",
+    "deadline": "",
+    "internship": false,
+    "sponsorship_text": "",
+    "score": 0,
+    "score_reasons": [
+      "+16 relevant department; role uncertain",
+      "+15 business / economics context",
+      "+0 visa support unclear",
+      "-10 internship not confirmed",
+      "-25 no clear student / entry-level signal",
+      "Score clamped to 0 (raw -4)"
     ],
     "employment_type": ""
   },
@@ -14140,6 +14090,32 @@
     "employment_type": ""
   },
   {
+    "title": "Python Backend/API Developer",
+    "company": "Capco",
+    "location": "India - Bengaluru",
+    "country": "India",
+    "category": "Data & Analytics",
+    "description": "Job Title: Python Backend Developer About Us “Capco, a Wipro company, is a global technology and management consulting firm. Awarded with Consultancy of the year in the British Bank Award and has been ranked Top 100 Best Companies for Women in India 2022 by Avtar & Seramount . With our presence across 32 cities across globe, we support 100+ clients across banking, financial and Energy sectors. We are recognized for our deep transformation execution and delivery. WHY JOIN CAPCO? You will work on engaging projects with the largest international and local banks, insurance companies, payment service providers and other key players in the industry. The projects that will transform the financial services industry. MAKE AN IMPACT Innovative thinking, delivery excellence and thought leadership to help our clients transform their business. Together with our clients and industry partners, we deliver disruptive work that is changing energy and financial services. #BEYOURSELFATWORK Capco has a tolerant, open culture that values diversity, inclusivity, and creativity. CAREER ADVANCEMENT With no forced hierarchy at Capco, everyone has the opportunity to grow as we grow, taking their career into their own hands. DIVERSITY & INCLUSION We believe that diversity of people and perspective gives us a competitive advantage. Job Description Python Backend Developer Job Summary Job Summary: We are seeking a skilled Python backend developer with strong expertise in backend application development to join our team. The role involves managing development of FastAPI based applications to run large data modeling, and leveraging the Databricks platform. The ideal candidate will have a robust background in backend development, Data science model basics, and cloud-based solutions to drive data-driven decision-making and innovation within our portfolio. Key skills - Python, FastAPI Framework, REST API design, Pydantic models, Async programming, Modular implementation, Authentication & Autherization, Error handling & Logging, Documentation, Azure DevOps, Git versioning, Agile delivery, Scrum, Azure cloud, Databricks, Delta Lake Key Responsibilities: Design, develop, and maintain scalable backend services and RESTful APIs using Python and FastAPI. Build and integrate APIs that expose statistical models, analytical services, and machine learning solutions to front end and external systems. Collaborate with data scientists and business stakeholders to operationalize computational and statistical models in production environment. Integrate backend services with Azure cloud components, including Azure Data Lake Storage, Databricks Delta Lake, and Azure DevOps. Design and implement secure authentication and authorization, and API security mechanism. Develop reusable, modular, and maintainable code following software engineering best practices and coding standard. Optimize application performance, scalability, and reliability for high-volume data processing workloads. Implement automated testing, including unit test cases using pytest. Collaborate with front end developers to support seamless integration between React - based user interfaces and backend services. Develop and maintain CI/CD pipelines to automate application deployment and release processes. Work with ML flow and MLOps frameworks to support model deployment, versioning, monitoring, and life cycle management. Participate in code reviews, technical design discussions, and architecture planning activities. Create and maintain technical documentation, API specifications, and operational runbook. If you are keen to join us, you will be part of an organization that values your contributions, recognizes your potential, and provides ample opportunities for growth. For more information, visit www.capco.com. Follow us on Twitter, Facebook, LinkedIn, and YouTube.",
+    "url": "https://job-boards.greenhouse.io/capco/jobs/8428818",
+    "source": "Greenhouse:capco",
+    "posted_date": "2026-11-30T03:09:45-05:00",
+    "deadline": "",
+    "internship": false,
+    "sponsorship_text": "",
+    "score": 0,
+    "score_reasons": [
+      "+16 relevant department; role uncertain",
+      "+15 business / economics context",
+      "+5 data / analytics skills",
+      "+0 visa support unclear",
+      "-25 technical role is a secondary preference",
+      "-10 internship not confirmed",
+      "-25 no clear student / entry-level signal",
+      "Score clamped to 0 (raw -24)"
+    ],
+    "employment_type": ""
+  },
+  {
     "title": "QA Testing & Automation",
     "company": "Capco",
     "location": "India - Bengaluru",
@@ -14183,32 +14159,6 @@
       "-10 internship not confirmed",
       "-25 no clear student / entry-level signal",
       "Score clamped to 0 (raw -15)"
-    ],
-    "employment_type": ""
-  },
-  {
-    "title": "React.js frontend developer",
-    "company": "Capco",
-    "location": "India - Bengaluru",
-    "country": "India",
-    "category": "Data & Analytics",
-    "description": "Job Title: React frontend developer About Us “Capco, a Wipro company, is a global technology and management consulting firm. Awarded with Consultancy of the year in the British Bank Award and has been ranked Top 100 Best Companies for Women in India 2022 by Avtar & Seramount . With our presence across 32 cities across globe, we support 100+ clients across banking, financial and Energy sectors. We are recognized for our deep transformation execution and delivery. WHY JOIN CAPCO? You will work on engaging projects with the largest international and local banks, insurance companies, payment service providers and other key players in the industry. The projects that will transform the financial services industry. MAKE AN IMPACT Innovative thinking, delivery excellence and thought leadership to help our clients transform their business. Together with our clients and industry partners, we deliver disruptive work that is changing energy and financial services. #BEYOURSELFATWORK Capco has a tolerant, open culture that values diversity, inclusivity, and creativity. CAREER ADVANCEMENT With no forced hierarchy at Capco, everyone has the opportunity to grow as we grow, taking their career into their own hands. DIVERSITY & INCLUSION We believe that diversity of people and perspective gives us a competitive advantage. Job Description React frontend developer Job Summary Job Summary: We are seeking a skilled React frontend developer with strong expertise in user interface application development to join our team. The role involves managing development of React based front end and FastAPI back end based applications to run large data modeling, and leveraging the Databricks platform. The ideal candidate will have a robust background in front end development, Data science model basics, and cloud-based solutions to drive data-driven decision-making and innovation within our portfolio. Key skills - Javascript, React, React Router, MUI v5, Vite, MSAL, React Query, Tailwind CSS, State Management, API intergration, Data Visualization, Responsive design, Performance Optimization, Material UI, D3.js, Plotly, Caching Key Responsibilities: Develop user-facing features and UI components using React.js Build reusable and scalable components and front-end libraries Translate UI/UX designs into high-quality, maintainable code Integrate APIs and manage application state using Redux or Context Optimize applications for performance, responsiveness, and cross-browser compatibility Debug issues, maintain code quality, and collaborate with backend and design teams If you are keen to join us, you will be part of an organization that values your contributions, recognizes your potential, and provides ample opportunities for growth. For more information, visit www.capco.com. Follow us on Twitter, Facebook, LinkedIn, and YouTube.",
-    "url": "https://job-boards.greenhouse.io/capco/jobs/8028031",
-    "source": "Greenhouse:capco",
-    "posted_date": "2026-11-29T11:43:18-05:00",
-    "deadline": "",
-    "internship": false,
-    "sponsorship_text": "",
-    "score": 0,
-    "score_reasons": [
-      "+16 relevant department; role uncertain",
-      "+15 business / economics context",
-      "+5 data / analytics skills",
-      "+0 visa support unclear",
-      "-25 technical role is a secondary preference",
-      "-10 internship not confirmed",
-      "-25 no clear student / entry-level signal",
-      "Score clamped to 0 (raw -24)"
     ],
     "employment_type": ""
   },
@@ -18668,6 +18618,30 @@
     "url": "https://stripe.com/jobs/search?gh_jid=8168550",
     "source": "Greenhouse:stripe",
     "posted_date": "2026-10-27T22:30:21-04:00",
+    "deadline": "",
+    "internship": false,
+    "sponsorship_text": "",
+    "score": 0,
+    "score_reasons": [
+      "+15 business / economics context",
+      "+5 data / analytics skills",
+      "+0 visa support unclear",
+      "-10 internship not confirmed",
+      "-25 no clear student / entry-level signal",
+      "Score clamped to 0 (raw -15)"
+    ],
+    "employment_type": ""
+  },
+  {
+    "title": "Fraud Operations Associate (Mandarin Speaking)",
+    "company": "Stripe",
+    "location": "Bengaluru",
+    "country": "India",
+    "category": "4899 SDC - Bridge RiskOps",
+    "description": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career. About the team We are looking for someone passionate about fighting fraud, is naturally curious, and has a strong desire to network with peers and partners within the fraud space. You will be responsible for conducting account investigations, making account-level judgements, and providing support for special handling risk cases. You will be confident in looking through data, assessing various indicators, and making judgements on your findings. The right candidate for this role will ideally have some experience in fraud, preferably within ecommerce or payments, and possess a basic understanding of fraud prevention and controls. What you’ll do Responsibilities Investigate accounts to identify fraudulent merchants, card testing, account takeover, and other fraud vectors Conduct investigations on merchant accounts to support financial partner requirements Assess risk factors and trends of potentially fraudulent activity Help maintain fraud detection strategies and business rules that balance fraud loss and customer experience Contribute to root cause analysis to identify opportunities to predict, prevent, and mitigate risk within process and performance Participate in monthly, quarterly, and annual business reviews for the Fraud Operations team Who you are We’re looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement. Minimum requirements High professional fluency in Mandarin and English Some experience in fraud analysis, fraud investigations, or fraud operations Experience using data to make assessments/judgements A team-focused mentality and effective problem solving skills The ability to approach challenges from a user perspective while being pragmatic & solutions oriented You're willing to periodically work a weekend day for which you will receive a weekday off; the SDC operates during daytime hours with shifts from the morning through early evening Preferred qualifications Fraud experience in payments, e-commerce, or fintech mitigating digital/card-not-present fraud Knowledge of fraud schemes, fraud prevention methods, and fraud detection tools Prior fraud experience across multiple industries/verticals Experience in a high growth technology company Experience working from a queue",
+    "url": "https://stripe.com/jobs/search?gh_jid=8076652",
+    "source": "Greenhouse:stripe",
+    "posted_date": "2026-07-30T03:02:58-04:00",
     "deadline": "",
     "internship": false,
     "sponsorship_text": "",
