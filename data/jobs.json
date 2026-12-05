@@ -1652,31 +1652,6 @@
     "employment_type": ""
   },
   {
-    "title": "Product Designer, Risk",
-    "company": "Stripe",
-    "location": "US / Canada",
-    "country": "Canada; United States",
-    "category": "8811 Product Design",
-    "description": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career. About the team The Product Design team defines and delivers user-facing experiences across Stripe. Product Designers work closely with engineers, product managers, researchers, strategists, operations, data scientists, and marketers to shape products from early strategy through launch and iteration. You’ll be joining the Risk team, which shapes how businesses get started on Stripe, build trust, stay compliant, and grow with confidence. The work spans businesses of every size and helps keep both our users and Stripe’s ecosystem safe. Risk is a high-impact design space where the problems are both strategic and complex. As a designer on the team, you’ll help bring clarity to critical user moments, reduce friction for legitimate businesses, and raise the craft bar where trust, ease, and confidence matter most. This role is a strong fit for a designer who is energized by complexity, motivated by impact, and excited to turn difficult systems into simple, intuitive experiences. What you’ll do In this role, you’ll design experiences that help businesses start and grow successfully on Stripe. You’ll work closely with cross-functional partners to define problems, shape direction, and ship high-quality experiences. Responsibilities Translate complex systems, policies, and operational constraints into clear, thoughtful product experiences Identify high-leverage opportunities that improve coherence across journeys, touchpoints, and surfaces Partner closely with PMs, engineers, researchers, operations, and strategists to shape product direction and drive user and business outcomes Develop both long-term strategy and pragmatic short-term solutions Design, prototype, and communicate ideas with creative storytelling and demos Use qualitative and quantitative signals to inform decisions and evaluate impact Work closely with engineering to ensure a high bar for craft and implementation quality Contribute to shared patterns and systems that help the broader Risk organization build with coherence Who you are We're looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement. Minimum requirements 4+ years of relevant product design experience at a product-driven technology company A portfolio demonstrating strong visual craft, interaction design, and systems thinking Experience working on complex product areas with multiple stakeholders, constraints, and interconnected workflows Strong product thinking and the ability to shape direction, not just execute against requirements Demonstrated ability to prototype and design across multiple touchpoints and surfaces Excellent written and verbal communication skills, with the ability to influence through clear design rationale and artifacts You’ll likely thrive in this role if you: Think in systems and design solutions that scale across users, workflows, and surfaces Have strong product judgment and influence beyond the UI Care deeply about quality from concept through implementation Are comfortable operating in fast-moving environments where priorities may shift in response to policy, operational, or regulatory needs",
-    "url": "https://stripe.com/jobs/search?gh_jid=8304725",
-    "source": "Greenhouse:stripe",
-    "posted_date": "2026-10-21T15:01:54-04:00",
-    "deadline": "",
-    "internship": false,
-    "sponsorship_text": "",
-    "score": 45,
-    "score_reasons": [
-      "+40 preferred role: product",
-      "+20 preferred country (no city weighting)",
-      "+15 business / economics context",
-      "+5 data / analytics skills",
-      "+0 visa support unclear",
-      "-10 internship not confirmed",
-      "-25 no clear student / entry-level signal"
-    ],
-    "employment_type": ""
-  },
-  {
     "title": "Product Integration Reliability Engineer, Money Management",
     "company": "Stripe",
     "location": "Toronto",
@@ -2553,6 +2528,116 @@
       "+0 visa support unclear"
     ],
     "employment_type": ""
+  },
+  {
+    "title": "2027 Summer Internship, Research Scientist - PhD, Content Platform (London)",
+    "company": "Spotify",
+    "location": "London",
+    "country": "United Kingdom",
+    "category": "Students",
+    "description": "Spotify is looking for enthusiastic students/recent graduates with a passion for audiobooks, podcasts, or music and an ambition to go far. This isn't just any internship! Our paid internship program will give you the chance to gain in-depth knowledge of what it's like to be a Spotify employee as well as the opportunity to see the technology side of a fast-growing company! Our summer internships will last for approximately 10 or 12 weeks and start in mid-June. We are looking for exceptional Research Scientist interns who have applied experience in AI, LLMs, machine learning, natural language processing, audio and video analysis, network science, computational social science, knowledge extraction, or related fields. We develop novel and rigorous approaches to understand audiovisual content, including music, podcasts, audiobooks, and videos, to enable Spotify teams to deliver safe, enjoyable, and inspiring listening experiences. Our paid summer internships last for approximately 10-12 weeks and start in mid- June 2026. The last day to apply is February 4th, 2027 at 5:00 PM GMT. Spotify is an equal opportunity employer. You are welcome at Spotify for who you are, no matter where you come from, what you look like, or what’s playing in your headphones. Our platform is for everyone, and so is our workplace. The more voices we have represented and amplified in our business, the more we will all thrive, contribute, and be forward-thinking! So bring us your personal experience, your perspectives, and your background. It’s in our differences that we will find the power to keep revolutionizing the way the world listens. At Spotify, we are passionate about inclusivity and making sure our entire recruitment process is accessible to everyone. We have ways to request reasonable accommodations during the interview process and help assist in what you need. If you need accommodations at any stage of the application or interview process, please let us know - we’re here to support you in any way we can. What You'll Do: Join an interdisciplinary team passionate about making every user and creator interaction with Spotify outstanding, and, in the process, pushing innovation and contributing to the wider research community. Apply your scientific knowledge to application-oriented problems in machine learning, knowledge extraction and representation, reasoning on graphs, spoken audio and video understanding, natural language processing; use and fine-tune large language models. Combine insights from your expertise with those of our diverse team of research scientists. Help to develop thoughtful, efficient, and intuitive new ways to understand, search, explore, moderate and discover audio and video content. Present your results in internal forums and if appropriate and relevant, prepare a paper for publication. Who You Are: You are pursuing a Ph.D. in Computer Science, Natural Language Processing, Computer Vision, Applied Mathematics, Statistics, or related areas with a strong computational focus. You have a graduation year date of 2027 or 2028 You currently have valid work authorization to work in the country in which this role is based that will extend from June to September 2027 You are available from June 7th onwards for a 10 or 12 week summer internship You have publications in communities such as the ACL, NeurIPS, ICML, CVPR, RecSys, KDD, SIGIR, ICWSM, AAAI, IC2S2, NetSci, SIAM, or related venues. You are a creative problem-solver who is passionate about digging into complex problems and devising innovative ways to reach results. You have experience with the complexities of modeling and analyzing large scale real-world data. Where You'll Be: This role will be in London. Our internship program has a lot to offer with in office events and networking opportunities. To allow you to be fully immersed in our program and make the most of your time with us, we ask that you come into the office 3 days a week.",
+    "url": "https://jobs.lever.co/spotify/a7434f24-4a92-4771-9a5e-82d3f73da02f",
+    "source": "Lever:spotify",
+    "posted_date": "2026-11-30T20:58:48.947000+00:00",
+    "deadline": "",
+    "internship": true,
+    "sponsorship_text": "You have a graduation year date of 2027 or 2028 You currently have valid work authorization to work in the country in which this role is based that will extend from June to September 2027 You are available from June 7th onwards for a 10 or 12 week summer internship You have publications in communities such as the ACL, NeurIPS, ICML, CVPR, RecSys, KDD, SIGIR, ICWSM, AAAI, IC2S2, NetSci, SIAM, or related venues.",
+    "score": 35,
+    "score_reasons": [
+      "+15 summer internship",
+      "+15 business / economics context",
+      "+5 data / analytics skills",
+      "+0 work authorization wording saved; eligibility not assessed"
+    ],
+    "employment_type": "Internship"
+  },
+  {
+    "title": "2027 Summer Internship, Research Scientist - PhD, Content Platform (New York City)",
+    "company": "Spotify",
+    "location": "New York, NY",
+    "country": "United States",
+    "category": "Students",
+    "description": "Spotify is looking for enthusiastic students/recent graduates with a passion for audiobooks, podcasts, or music and an ambition to go far. This isn't just any internship! Our paid internship program will give you the chance to gain in-depth knowledge of what it's like to be a Spotify employee as well as the opportunity to see the technology side of a fast-growing company! Our summer internships will last for approximately 10 or 12 weeks and start in mid-June. We are looking for exceptional Research Scientist interns who have applied experience in AI, LLMs, machine learning, natural language processing, audio and video analysis, network science, computational social science, knowledge extraction, or related fields. We develop novel and rigorous approaches to understand audiovisual content, including music, podcasts, audiobooks, and videos, to enable Spotify teams to deliver safe, enjoyable, and inspiring listening experiences. The United States hourly rate for this position is $60 USD and is overtime eligible. These rates may be modified in the future. The role is eligible for select benefits such as Paid Public Holidays, and Learning and Development Trainings. Our paid summer internships last for approximately 10-12 weeks and start in mid- June 2026. The last day to apply is February 4th, 2027 at 12:00 PM EST. Spotify is an equal opportunity employer. You are welcome at Spotify for who you are, no matter where you come from, what you look like, or what’s playing in your headphones. Our platform is for everyone, and so is our workplace. The more voices we have represented and amplified in our business, the more we will all thrive, contribute, and be forward-thinking! So bring us your personal experience, your perspectives, and your background. It’s in our differences that we will find the power to keep revolutionizing the way the world listens. At Spotify, we are passionate about inclusivity and making sure our entire recruitment process is accessible to everyone. We have ways to request reasonable accommodations during the interview process and help assist in what you need. If you need accommodations at any stage of the application or interview process, please let us know - we’re here to support you in any way we can. What You'll Do: Join an interdisciplinary team passionate about making every user and creator interaction with Spotify outstanding, and, in the process, pushing innovation and contributing to the wider research community. Apply your scientific knowledge to application-oriented problems in machine learning, knowledge extraction and representation, reasoning on graphs, spoken audio and video understanding, natural language processing; use and fine-tune large language models. Combine insights from your expertise with those of our diverse team of research scientists. Help to develop thoughtful, efficient, and intuitive new ways to understand, search, explore, moderate and discover audio and video content. Present your results in internal forums and if appropriate and relevant, prepare a paper for publication. Who You Are: You are pursuing a Ph.D. in Computer Science, Natural Language Processing, Computer Vision, Applied Mathematics, Statistics, or related areas with a strong computational focus. You have a graduation year date of 2027 or 2028 You currently have valid work authorization to work in the country in which this role is based that will extend from June to September 2027 You are available from June 7th onwards for a 10 or 12 week summer internship You have publications in communities such as the ACL, NeurIPS, ICML, CVPR, RecSys, KDD, SIGIR, ICWSM, AAAI, IC2S2, NetSci, SIAM, or related venues. You are a creative problem-solver who is passionate about digging into complex problems and devising innovative ways to reach results. You have experience with the complexities of modeling and analyzing large scale real-world data. Where You'll Be: This role will be in New York City . Our internship program has a lot to offer with in office events and networking opportunities. To allow you to be fully immersed in our program and make the most of your time with us, we ask that you come into the office 3 days a week.",
+    "url": "https://jobs.lever.co/spotify/c71bde83-3569-4602-95ef-8bd438f24e56",
+    "source": "Lever:spotify",
+    "posted_date": "2026-11-30T20:54:57.465000+00:00",
+    "deadline": "",
+    "internship": true,
+    "sponsorship_text": "You have a graduation year date of 2027 or 2028 You currently have valid work authorization to work in the country in which this role is based that will extend from June to September 2027 You are available from June 7th onwards for a 10 or 12 week summer internship You have publications in communities such as the ACL, NeurIPS, ICML, CVPR, RecSys, KDD, SIGIR, ICWSM, AAAI, IC2S2, NetSci, SIAM, or related venues.",
+    "score": 35,
+    "score_reasons": [
+      "+15 summer internship",
+      "+15 business / economics context",
+      "+5 data / analytics skills",
+      "+0 work authorization wording saved; eligibility not assessed"
+    ],
+    "employment_type": "Internship"
+  },
+  {
+    "title": "2027 Summer Internship, Research Scientist - PhD, Personalization (London)",
+    "company": "Spotify",
+    "location": "London",
+    "country": "United Kingdom",
+    "category": "Students",
+    "description": "Spotify is looking for enthusiastic students/recent graduates with a passion for creativity and an ambition to go far. This isn't just any internship! Our paid internship program will give you the chance to gain in-depth knowledge of what it's like to be a Spotify employee as well as get the opportunity to see the technology side of a fast growing company! Our summer internships will last for approximately 10 or 12 weeks this summer and start in mid-June. We are looking for Research Scientist interns in the fields of artificial intelligence, machine learning, economics, foundational modeling, and LLMs. We use a variety of approaches and methods to answer research questions related to how people interact and engage with Spotify. We work on a broad range of Spotify features – personalized playlists like iDJ & Discover Weekly, Search and Recommendations, and foundational AI systems powering recommendations of music, podcasts, and audiobooks to more than 600 million users with billions of interactions. Our paid summer internships last for approximately 10-12 weeks and start in mid- June 2026. The last day to apply is February 4th, 2027 at 5:00 PM GMT. Spotify is an equal opportunity employer. You are welcome at Spotify for who you are, no matter where you come from, what you look like, or what’s playing in your headphones. Our platform is for everyone, and so is our workplace. The more voices we have represented and amplified in our business, the more we will all thrive, contribute, and be forward-thinking! So bring us your personal experience, your perspectives, and your background. It’s in our differences that we will find the power to keep revolutionizing the way the world listens. At Spotify, we are passionate about inclusivity and making sure our entire recruitment process is accessible to everyone. We have ways to request reasonable accommodations during the interview process and help assist in what you need. If you need accommodations at any stage of the application or interview process, please let us know - we’re here to support you in any way we can. What You'll Do: Be part of an interdisciplinary team focused on making every user interaction with Spotify amazing through personalization and discovery, and in the process pushing innovation and contributing to the wider research community by publishing papers. Apply your scientific knowledge to application-oriented problems in artificial intelligence, economics, machine learning, search and recommendation, speech processing, and natural language processing, combining insights from your expertise with those of our diverse team of research scientists. Be a valued member of an autonomous, multi-functional team working in collaboration with other scientists, engineers, product managers, designers, user researchers, and analysts across Spotify to design creative solutions to challenging problems. Help to develop thoughtful, efficient, and intuitive new ways to search, explore and discover music, podcasts, and audiobooks. Who You Are: You are pursuing a PhD in Computer Science, Information Science, Economics, Statistics, or related areas with a strong computational focus. You have a graduation year date of 2027 or 2028 You currently have valid work authorization to work in the country in which this role is based that will extend from June to September 2027 You are available from June 7th onwards for a 10 or 12 week summer internship . You have publications in communities such as NeurIPS, ICML, ICLR, EC, AAAI, RecSys, The Web Conference, ACL, SIGIR, WSDM, KDD, Interspeech, or related venues (preferred) You are a creative problem-solver who is passionate about digging into complex problems and devising innovative ways to reach results (preferred) You have experience with the complexities of modeling and analyzing real-world data (preferred) Where You'll Be: This role will be in London. Our internship program has a lot to offer with in office events and networking opportunities. To allow you to be fully immersed in our program and make the most of your time with us, we ask that you come into the office 3 days a week.",
+    "url": "https://jobs.lever.co/spotify/e7f1ad5a-0cde-4c1b-ba0b-b8fcbde00304",
+    "source": "Lever:spotify",
+    "posted_date": "2026-11-30T21:00:33.800000+00:00",
+    "deadline": "",
+    "internship": true,
+    "sponsorship_text": "You have a graduation year date of 2027 or 2028 You currently have valid work authorization to work in the country in which this role is based that will extend from June to September 2027 You are available from June 7th onwards for a 10 or 12 week summer internship .",
+    "score": 35,
+    "score_reasons": [
+      "+15 summer internship",
+      "+15 business / economics context",
+      "+5 data / analytics skills",
+      "+0 work authorization wording saved; eligibility not assessed"
+    ],
+    "employment_type": "Internship"
+  },
+  {
+    "title": "2027 Summer Internship, Research Scientist - PhD, Personalization (New York City)",
+    "company": "Spotify",
+    "location": "New York, NY",
+    "country": "United States",
+    "category": "Students",
+    "description": "Spotify is looking for enthusiastic students/recent graduates with a passion for creativity and an ambition to go far. This isn't just any internship! Our paid internship program will give you the chance to gain in-depth knowledge of what it's like to be a Spotify employee as well as get the opportunity to see the technology side of a fast growing company! Our summer internships will last for approximately 10 or 12 weeks this summer and start in mid-June. We are looking for Research Scientist interns in the fields of artificial intelligence, machine learning, economics, foundational modeling, and LLMs. We use a variety of approaches and methods to answer research questions related to how people interact and engage with Spotify. We work on a broad range of Spotify features – personalized playlists like iDJ & Discover Weekly, Search and Recommendations, and foundational AI systems powering recommendations of music, podcasts, and audiobooks to more than 600 million users with billions of interactions. The United States hourly rate for this position is $60 USD and is overtime eligible. These rates may be modified in the future. The role is eligible for select benefits such as Paid Public Holidays, and Learning and Development Trainings. Our paid summer internships last for approximately 10-12 weeks and start in mid- June 2026. The last day to apply is February 4th, 2027 at 12:00 PM EST. Spotify is an equal opportunity employer. You are welcome at Spotify for who you are, no matter where you come from, what you look like, or what’s playing in your headphones. Our platform is for everyone, and so is our workplace. The more voices we have represented and amplified in our business, the more we will all thrive, contribute, and be forward-thinking! So bring us your personal experience, your perspectives, and your background. It’s in our differences that we will find the power to keep revolutionizing the way the world listens. At Spotify, we are passionate about inclusivity and making sure our entire recruitment process is accessible to everyone. We have ways to request reasonable accommodations during the interview process and help assist in what you need. If you need accommodations at any stage of the application or interview process, please let us know - we’re here to support you in any way we can. What You'll Do: Be part of an interdisciplinary team focused on making every user interaction with Spotify amazing through personalization and discovery, and in the process pushing innovation and contributing to the wider research community by publishing papers. Apply your scientific knowledge to application-oriented problems in artificial intelligence, economics, machine learning, search and recommendation, speech processing, and natural language processing, combining insights from your expertise with those of our diverse team of research scientists. Be a valued member of an autonomous, multi-functional team working in collaboration with other scientists, engineers, product managers, designers, user researchers, and analysts across Spotify to design creative solutions to challenging problems. Help to develop thoughtful, efficient, and intuitive new ways to search, explore and discover music, podcasts, and audiobooks. Who You Are: You are pursuing a PhD in Computer Science, Information Science, Economics, Statistics, or related areas with a strong computational focus. You have a graduation year date of 2027 or 2028 You currently have valid work authorization to work in the country in which this role is based that will extend from June to September 2027 You are available from June 7th onwards for a 10 or 12 week summer internship . You have publications in communities such as NeurIPS, ICML, ICLR, EC, AAAI, RecSys, The Web Conference, ACL, SIGIR, WSDM, KDD, Interspeech, or related venues (preferred) You are a creative problem-solver who is passionate about digging into complex problems and devising innovative ways to reach results (preferred) You have experience with the complexities of modeling and analyzing real-world data (preferred) Where You'll Be: This role will be in New York City . Our internship program has a lot to offer with in office events and networking opportunities. To allow you to be fully immersed in our program and make the most of your time with us, we ask that you come into the office 3 days a week.",
+    "url": "https://jobs.lever.co/spotify/47c5651e-c37c-4bcd-bee5-2a1e701b0c94",
+    "source": "Lever:spotify",
+    "posted_date": "2026-11-30T20:53:05.490000+00:00",
+    "deadline": "",
+    "internship": true,
+    "sponsorship_text": "You have a graduation year date of 2027 or 2028 You currently have valid work authorization to work in the country in which this role is based that will extend from June to September 2027 You are available from June 7th onwards for a 10 or 12 week summer internship .",
+    "score": 35,
+    "score_reasons": [
+      "+15 summer internship",
+      "+15 business / economics context",
+      "+5 data / analytics skills",
+      "+0 work authorization wording saved; eligibility not assessed"
+    ],
+    "employment_type": "Internship"
+  },
+  {
+    "title": "2027 Summer Internship, Research Scientist - PhD, Personalization (Stockholm)",
+    "company": "Spotify",
+    "location": "Stockholm",
+    "country": "",
+    "category": "Students",
+    "description": "Spotify is looking for enthusiastic students/recent graduates with a passion for creativity and an ambition to go far. This isn't just any internship! Our paid internship program will give you the chance to gain in-depth knowledge of what it's like to be a Spotify employee as well as get the opportunity to see the technology side of a fast growing company! Our summer internships will last for approximately 10 or 12 weeks this summer and start in mid-June. We are looking for Research Scientist interns in the fields of artificial intelligence, machine learning, economics, foundational modeling, and LLMs. We use a variety of approaches and methods to answer research questions related to how people interact and engage with Spotify. We work on a broad range of Spotify features – personalized playlists like iDJ & Discover Weekly, Search and Recommendations, and foundational AI systems powering recommendations of music, podcasts, and audiobooks to more than 600 million users with billions of interactions. Our paid summer internships last for approximately 10-12 weeks and start in mid- June 2026. The last day to apply is February 4th, 2027 at 6:00 PM CET. Spotify is an equal opportunity employer. You are welcome at Spotify for who you are, no matter where you come from, what you look like, or what’s playing in your headphones. Our platform is for everyone, and so is our workplace. The more voices we have represented and amplified in our business, the more we will all thrive, contribute, and be forward-thinking! So bring us your personal experience, your perspectives, and your background. It’s in our differences that we will find the power to keep revolutionizing the way the world listens. At Spotify, we are passionate about inclusivity and making sure our entire recruitment process is accessible to everyone. We have ways to request reasonable accommodations during the interview process and help assist in what you need. If you need accommodations at any stage of the application or interview process, please let us know - we’re here to support you in any way we can. What You'll Do: Be part of an interdisciplinary team focused on making every user interaction with Spotify amazing through personalization and discovery, and in the process pushing innovation and contributing to the wider research community by publishing papers. Apply your scientific knowledge to application-oriented problems in artificial intelligence, economics, machine learning, search and recommendation, speech processing, and natural language processing, combining insights from your expertise with those of our diverse team of research scientists. Be a valued member of an autonomous, multi-functional team working in collaboration with other scientists, engineers, product managers, designers, user researchers, and analysts across Spotify to design creative solutions to challenging problems. Help to develop thoughtful, efficient, and intuitive new ways to search, explore and discover music, podcasts, and audiobooks. Who You Are: You are pursuing a PhD in Computer Science, Information Science, Economics, Statistics, or related areas with a strong computational focus. You have a graduation year date of 2027 or 2028 You currently have valid work authorization to work in the country in which this role is based that will extend from June to September 2027 You are available from June 7th onwards for a 10 or 12 week summer internship . You have publications in communities such as NeurIPS, ICML, ICLR, EC, AAAI, RecSys, The Web Conference, ACL, SIGIR, WSDM, KDD, Interspeech, or related venues (preferred) You are a creative problem-solver who is passionate about digging into complex problems and devising innovative ways to reach results (preferred) You have experience with the complexities of modeling and analyzing real-world data (preferred) Where You'll Be: This role will be in Stockholm. Our internship program has a lot to offer with in office events and networking opportunities. To allow you to be fully immersed in our program and make the most of your time with us, we ask that you come into the office 3 days a week.",
+    "url": "https://jobs.lever.co/spotify/2fa4af32-a782-4a77-b510-206ccf12f8b1",
+    "source": "Lever:spotify",
+    "posted_date": "2026-11-30T21:01:53.940000+00:00",
+    "deadline": "",
+    "internship": true,
+    "sponsorship_text": "You have a graduation year date of 2027 or 2028 You currently have valid work authorization to work in the country in which this role is based that will extend from June to September 2027 You are available from June 7th onwards for a 10 or 12 week summer internship .",
+    "score": 35,
+    "score_reasons": [
+      "+15 summer internship",
+      "+15 business / economics context",
+      "+5 data / analytics skills",
+      "+0 work authorization wording saved; eligibility not assessed"
+    ],
+    "employment_type": "Internship"
   },
   {
     "title": "PhD Data Scientist, Intern",
@@ -7387,6 +7472,56 @@
     "employment_type": ""
   },
   {
+    "title": "Data Scientist, Fraud",
+    "company": "Stripe",
+    "location": "Toronto",
+    "country": "Canada",
+    "category": "7112 Data Science",
+    "description": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world's largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career. About the team Our Data Science team partners deeply with teams across Stripe to ensure that our users, our products, and our business have the models, data products, and insights needed to make decisions and grow responsibly. We're looking for data scientists with a passion for analyzing data, building machine learning and statistical models, and running experiments to drive impact. Our Fraud, Losses, and Financial Crime Data Science team builds the models and data products that protect Stripe and its users from fraud, account takeover, and financial crime. We own the full fraud and loss modeling stack - from account takeover detection and card fraud classification to merchant-level loss estimation, unsupervised anomaly detection, and financial crime risk modeling. We partner with Fraud Engineering, Financial Crimes Engineering, and Risk Operations to bring these systems into production and ensure they have measurable impact on Stripe's financial integrity and user trust. What you'll do We're looking for a Data Scientist to join the Fraud Data Science team. In this role, you'll build and improve the models that power Stripe's fraud detection and loss management systems. You'll work closely with Fraud Engineering and Risk Operations to move models from research to production, and you'll use data to surface insights that shape fraud strategy across the business. Data scientists on this team apply supervised and unsupervised machine learning, statistical modeling, causal inference, optimization, and experimentation to some of the most consequential risk problems in global payments. Who you are We're looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement. Minimum requirements PhD with 1-3 years, MS or MA with 2-6 years, or BS or BA with 4-8 years of data science or quantitative modeling experience Experience with Fraud, Risk or Financial Crimes Proficiency in SQL and a computing language such as Python or R Experience in working with cross-functional teams to deliver results Ability to communicate results clearly and a focus on driving impact A demonstrated ability to manage and deliver on multiple projects with a high attention to detail Strong business acumen and experience in synthesizing complex analyses into actionable recommendations Proficiency with AI tools to accelerate model development, analysis, and coding Preferred qualifications Strong knowledge and hands-on experience in several of the following areas: machine learning, statistics, optimization, causal inference, and experimentation Experience deploying models in production and adjusting model thresholds to improve performance Experience designing, running, and analyzing complex experiments or leveraging causal inference designs A builder's mindset with a willingness to question assumptions and conventional wisdom Experience with distributed tools such as Spark, Hadoop, etc. A PhD or MS in a quantitative field (e.g., Statistics, Engineering, Mathematics, Economics, Quantitative Finance, Sciences, Operations Research)",
+    "url": "https://stripe.com/jobs/search?gh_jid=8113100",
+    "source": "Greenhouse:stripe",
+    "posted_date": "2026-08-06T16:31:14-04:00",
+    "deadline": "",
+    "internship": false,
+    "sponsorship_text": "",
+    "score": 21,
+    "score_reasons": [
+      "+16 relevant department; role uncertain",
+      "+20 preferred country (no city weighting)",
+      "+15 business / economics context",
+      "+5 data / analytics skills",
+      "+0 visa support unclear",
+      "-10 internship not confirmed",
+      "-25 no clear student / entry-level signal"
+    ],
+    "employment_type": ""
+  },
+  {
+    "title": "Data Scientist, FX Quantitative Research",
+    "company": "Stripe",
+    "location": "Toronto",
+    "country": "Canada",
+    "category": "7112 Data Science",
+    "description": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world's largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career. About the team Data Science at Stripe is a vibrant community where data scientists and data analysts learn and grow together. The Treasury Finance Data Science team builds the models, risk frameworks, and decision tools behind how Stripe manages money at global scale: liquidity, funding, counterparty risk, and foreign exchange. Stripe moves funds across 135+ currencies every day. That creates FX exposure from merchant flows, multi-currency balances, and entity funding. In this role, you'll be a thought partner and builder alongside Stripe's FX team. Together you'll develop the quantitative foundation for how Stripe measures, forecasts, and hedges FX exposure. What you'll do You'll be the senior quantitative lead for FX within Treasury Finance Data Science. You'll co-build with Treasury, the FX hedging team, Finance, and Engineering: shaping the research agenda, turning ideas into rigorous models, and building the systems that put those models to work. Data Science owns these systems. They produce the decision-critical outputs and analyses that the FX team and Treasury leadership rely on. This is a hands-on role. You'll design the methodology, write the code, and ship it into production. Responsibilities Partner with the FX team to build and evolve FX risk measurement: exposure aggregation across entities and currencies, VaR / Expected Shortfall, stress testing, and scenario analysis Develop forecasting models for FX exposures and multi-currency cash flows. Quantify forecast uncertainty so it can inform hedge sizing and timing. Co-design hedge optimization and decision frameworks with the FX team that weigh hedge cost, residual risk, P&L volatility, and liquidity constraints Build ML and statistical systems for trading and risk (signal research, anomaly detection on flows, execution and cost analytics), and take them from prototype to production Own the production systems that generate decision-critical FX outputs, partnering with Engineering on reliability, SLAs, monitoring, alerting, and incident response for risk-critical workflows Partner deeply with Treasury Finance stakeholders to turn business questions into quantitative frameworks. Anticipate needs and help shape FX risk strategy rather than reacting to requests. Produce clear, trusted analyses and reporting that inform Treasury and Finance leadership decisions, including leadership-level reporting such as MBRs and QBRs Use AI tools (code assistants, LLM-based agents) to speed up modeling, analysis, and automation, while maintaining rigor, validation, and auditability Raise the technical bar for FX quantitative work within Data Science: methodology standards, model validation, documentation, and mentoring other data scientists Who you are We're looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement. Minimum requirements BS/BA with 8+ years, MS/MA with 6+ years, or PhD with 3+ years of full-time experience in quantitative finance, risk modeling, quantitative research, or data science Hands-on quantitative experience at a bank, asset manager, hedge fund, trading firm, or similar financial institution, with direct exposure to FX, rates, or market risk Strong foundation in statistics, probability, and time-series modeling, plus working knowledge of risk measures (VaR, Expected Shortfall, stress testing) and hedging instruments (forwards, swaps, options) Proficiency in Python and SQL. You write production-quality code, not just research scripts. Experience taking models or analytical systems from research into production Business acumen and the ability to turn complex analyses into clear, decision-ready insights Ability to clearly communicate results and drive impact with cross-functional partners, including senior non-technical stakeholders Ability to manage multiple projects at once, with strong attention to detail Experience using AI tools to speed up modeling, analysis, and coding Preferred qualifications MS or PhD in a quantitative field (e.g., Quantitative / Mathematical Finance, Financial Engineering, Statistics, Mathematics, Physics, Computer Science, Economics, Operations Research) Applied machine learning experience in trading or risk (e.g., forecasting, execution analytics, signal research, anomaly detection) Experience with corporate treasury or balance-sheet FX: multi-entity exposure management, hedge programs, and treasury concepts such as liquidity, funding, and cash positioning Experience building risk or decision systems with engineering standards: code review, testing, monitoring, and defined SLAs Experience with distributed data tools (e.g., Spark) and workflow orchestration (e.g., Airflow, Flyte) Prior experience at a growth-stage internet, fintech, or payments company Experience creating leadership-level reporting, such as QBRs and MBRs A builder's mindset, with a willingness to question assumptions and conventional wisdom Interest in how data products enable automated and agentic workflows, and an understanding that model and data quality determine the reliability of every downstream decision",
+    "url": "https://stripe.com/jobs/search?gh_jid=8346778",
+    "source": "Greenhouse:stripe",
+    "posted_date": "2026-11-02T13:49:07-05:00",
+    "deadline": "",
+    "internship": false,
+    "sponsorship_text": "",
+    "score": 21,
+    "score_reasons": [
+      "+16 relevant department; role uncertain",
+      "+20 preferred country (no city weighting)",
+      "+15 business / economics context",
+      "+5 data / analytics skills",
+      "+0 visa support unclear",
+      "-10 internship not confirmed",
+      "-25 no clear student / entry-level signal"
+    ],
+    "employment_type": ""
+  },
+  {
     "title": "Designer, Web Presence & Platform",
     "company": "Stripe",
     "location": "Canada",
@@ -7596,6 +7731,31 @@
       "-25 no clear student / entry-level signal"
     ],
     "employment_type": ""
+  },
+  {
+    "title": "Manager, Strategy & Operations, People & Talent",
+    "company": "Airwallex",
+    "location": "UK - London, United Kingdom",
+    "country": "United Kingdom",
+    "category": "People & Talent; Global People Strategy",
+    "description": "ABOUT AIRWALLEX Airwallex is the AI-native financial operating system for a real-time, intelligent economy. More than 675,000 businesses, including McLaren Racing, Qantas, SHEIN, and TikTok, use us, directly or through our platform partners, to run their financial operations or build and monetize financial products of their own. We started in Melbourne in 2015 to build the infrastructure global commerce runs on. We're the regulated backbone behind global payments: not by accident, but by design. A decade plus, 85+ licenses, and a financial infrastructure spanning North America, Europe, the Middle East, and Asia-Pacific. We're co-headquartered in San Francisco and Singapore, with more than 2,700 people across 27 offices. We hire builders with founder-level energy, people who move fast with good judgment, dig in with real curiosity, and make calls from first principles rather than waiting to be told what to do. Read our operating principles https://www.airwallex.com/en-us/operating-principles to see it in full. HOW YOU'LL MAKE IMPACT Own the strategy and operations backbone for Airwallex's People & Talent function, helping the team scale as the business grows while building the foundations for that growth to be sustainable. - Drive high-impact, cross-functional priorities across People & Talent, from strategy through execution, turning them into practical systems and operating rhythms. - Partner with People & Talent leadership as a strategic advisor, providing data-led insight and recommendations that improve how the function makes decisions. - Build the operational infrastructure for People & Talent, including system implementation, process improvement and insight-led performance tracking. - Improve People & Talent workflows and reporting by applying AI-driven tools and automation. - Align Talent Acquisition, People Partnering, Total Rewards, People Operations and Learning & Development, and partner with Finance, IT and Legal to connect local needs with global priorities. WHAT WE'RE LOOKING FOR ESSENTIALS - A background that reflects genuine rigour: a highly selective university, or an early-career foundation built at a company where operational excellence isn't optional (think large-scale logistics, FMCG, or top-tier consulting). - 3-5+ years of experience, ideally spanning top-tier strategy consulting and/or high-growth startups, with meaningful time in operations, process improvement, or HR/People technology. - Hands-on technical ability: data modelling, dashboarding, and experience owning systems or tooling end to end, with high standards of data quality. - Experience using AI-driven tools and automation to streamline workflows and reporting. - A track record of ownership: you don't just contribute, you deliver measurable outcomes in ambiguous environments. - Strong stakeholder management, with the ability to influence senior leaders without direct authority. PREFERRED - Experience in a high-growth fintech, financial services or technology environment. - Experience with HRIS or ATS platforms (e.g. Ashby). - Experience scaling operations within a People function. YOU'LL THRIVE HERE IF - You own the outcome and don't wait for permission to fix what's broken. - You're comfortable deciding fast with incomplete information. - You simplify complexity rather than hide behind it. - You're low-ego, and care more about the right outcome than the credit. LEARN MORE ABOUT YOUR TEAM People & Talent Strategy & Operations finds the next point of leverage in a hyper-growth fintech, then builds the system to capture it. You'll get a direct line into how the company scales its people engine, with the freedom to own ambiguous, high-stakes problems end to end — and the AI tooling to move faster than teams ten times our size. If you want to do the best work of your career on problems that matter, build with us. APPLICANT SAFETY POLICY: FRAUD AND THIRD-PARTY RECRUITERS To protect you from recruitment scams, please be aware that Airwallex will not ask for bank details, sensitive ID numbers (i.e. passport), or any form of payment during the application or interview process. All official communication will come from an @airwallex.com http://airwallex.com email address. Please apply only through careers.airwallex.com http://careers.airwallex.com or our official LinkedIn page. Airwallex does not accept unsolicited resumes from search firms/recruiters. Airwallex will not pay any fees to search firms/recruiters if a candidate is submitted by a search firm/recruiter unless an agreement has been entered into with respect to specific open position(s). Search firms/recruiters submitting resumes to Airwallex on an unsolicited basis shall be deemed to accept this condition, regardless of any other provision to the contrary. EQUAL OPPORTUNITY Airwallex is proud to be an equal opportunity employer. We value diversity and anyone seeking employment at Airwallex is considered based on merit, qualifications, competence and talent. We don’t regard color, religion, race, national origin, sexual orientation, ancestry, citizenship, sex, marital or family status, disability, gender, or any other legally protected status when making our hiring decisions. If you have a disability or special need that requires accommodation, please let us know.",
+    "url": "https://jobs.ashbyhq.com/airwallex/421eb65e-4da0-4d2f-ac80-4b1688871ae6",
+    "source": "Ashby:Airwallex",
+    "posted_date": "2026-12-04T20:00:10.048+00:00",
+    "deadline": "",
+    "internship": false,
+    "sponsorship_text": "",
+    "score": 17,
+    "score_reasons": [
+      "+40 preferred role: strategy",
+      "+12 student / early-career signal: early-career",
+      "+15 business / economics context",
+      "+5 data / analytics skills",
+      "+0 visa support unclear",
+      "-30 senior/manager role",
+      "-25 requires 5+ years experience (source wording; verify)"
+    ],
+    "employment_type": "full-time"
   },
   {
     "title": "Senior Associate, Platform Growth and Operations",
@@ -8207,6 +8367,30 @@
     "url": "https://job-boards.greenhouse.io/capco/jobs/8395501",
     "source": "Greenhouse:capco",
     "posted_date": "2026-11-17T09:10:16-05:00",
+    "deadline": "",
+    "internship": false,
+    "sponsorship_text": "",
+    "score": 5,
+    "score_reasons": [
+      "+20 preferred country (no city weighting)",
+      "+15 business / economics context",
+      "+5 data / analytics skills",
+      "+0 visa support unclear",
+      "-10 internship not confirmed",
+      "-25 no clear student / entry-level signal"
+    ],
+    "employment_type": ""
+  },
+  {
+    "title": "Solution Engineer – AI & Digital Innovation",
+    "company": "Capco",
+    "location": "Canada - Toronto",
+    "country": "Canada",
+    "category": "Tech & Engineering",
+    "description": "Bring ideas to life through innovative digital solutions, rapid prototyping and AI-enabled engineering. The Role Join Capco as a Solution Engineer – AI & Digital Innovation, where you will combine hands-on software engineering, business analysis, solution architecture and user experience design to turn complex financial services challenges into tangible technology solutions. You will design and develop interactive applications, functional prototypes, proofs of concept and reusable consulting accelerators that help clients explore new capabilities, validate ideas and visualize future-state operating models. Working alongside consulting teams, subject matter experts and client stakeholders, you will apply creative problem-solving, technical judgement and AI-assisted development to deliver practical digital solutions that address real business and regulatory challenges. What You’ll Do Design and develop interactive digital applications, dashboards, simulations and intelligent workflows that address financial services business and regulatory requirements. Translate complex requirements into functional prototypes and proofs of concept, questioning assumptions and exploring practical technical solutions that align with client objectives. Build reusable consulting accelerators and solution components, applying sound engineering practices to support security, reliability, scalability and maintainability. Leverage approved AI-assisted development tools to accelerate prototyping, code generation, testing and refinement, applying human validation and responsible AI guardrails to maintain solution quality. Collaborate with consulting teams, subject matter experts and client stakeholders to demonstrate solutions, incorporate feedback and deliver meaningful business outcomes. What We’re Looking For A hands-on engineering mindset with the ability to take ownership of assigned solution components from concept through development and demonstration. Strong analytical and problem-solving capabilities, with the ability to translate complex business requirements into intuitive, practical digital experiences. Sound technical judgement, with the ability to assess implementation options, identify potential risks and balance development speed with engineering quality. Strong communication and collaboration skills, with the ability to explain technical concepts to both technical and non-technical audiences. An entrepreneurial approach, with curiosity, adaptability and a willingness to experiment with new ideas that deliver value for clients. Technical Skills & Experience Strong proficiency in HTML, CSS, JavaScript and TypeScript. Experience with modern front-end frameworks such as React, Vue or Angular. Experience developing interactive dashboards, data visualizations and complex user interfaces. Ability to design relational data models and implement business logic, alongside experience with REST APIs, JSON and enterprise system integration. Proficiency with AI-assisted software development tools such as Cursor, Claude Code, ChatGPT or GitHub Copilot. Bonus Points For Experience within financial services or regulated environments. Experience developing proofs of concept, functional prototypes and reusable consulting accelerators. Familiarity with user experience design and design thinking methodologies. Experience translating future-state operating models into interactive digital solutions. Experience designing intelligent workflows, business simulations or decision-support applications. Why Join Capco Deliver high-impact technology solutions for Tier 1 financial institutions Work in a collaborative, flat, and entrepreneurial consulting culture Access continuous learning, training, and industry certifications Be part of a team shaping the future of digital financial services Help shape the future of digital transformation across FS & Energy. Benefits We offer a competitive, people-first benefits package designed to support every aspect of your life: Comprehensive Benefits Coverage – 100% company-paid health, life, and disability insurance effective from Day 1 of employment Retirement Savings Program – Registered Retirement Savings Plan (RRSP) with the option of receiving a matching employer contribution Virtual Health Care – Company-paid program available to all employees and their dependents/partners Employee & Family Assistance Program (EFAP) – Company-paid support services for employees and their dependents/partners Parental Leave Top-Up – Enhanced parental leave benefits available from Day 1 of employment New Parent Gift – A company-sponsored gift to celebrate the arrival of a new child Wellness Support – Fitness reimbursement benefit to promote health and well-being Business Coach from Day 1: Personalized one-on-one coaching to support career growth, accelerate development, and help achieve your professional goals at Capco. Inclusion at Capco We’re committed to making our recruitment process accessible and straightforward for everyone. If you need any adjustments at any stage, just let us know – we’ll be happy to help. We value each person’s unique perspective and contribution. At Capco, we believe that being yourself is your greatest strength. Our #BeYourselfAtWork culture encourages individuality and collaboration – a mindset that shapes how we work with clients and each other every day. Why This Role Is Open We are currently hiring for this role due to an existing or newly created vacancy within our organization. This position is open as part of our ongoing business needs, and we are actively reviewing applications to fill this role with a qualified candidate who can make an immediate impact. Use of Artificial Intelligence in Talent Acquisition At Capco, we use artificial intelligence (AI) tools to support and enhance several parts of talent acquisition. This includes using AI-enabled features within LinkedIn to help source potential candidates, speeding up routine recruitment communications such as emails and creating compelling and brand-aligned job postings that accurately reflect role requirements, and AI-scheduling applications to improve the efficiency of interview coordination. AI is used as a support tool only. All hiring decisions are made by talent acquisition and hiring teams. Pay Transparency The salary range for this position is listed below. Additionally, this position may also be eligible to receive an annual discretionary/variable bonus payment. Capco is committed to providing fair and equitable compensation to our people. Our compensation policies and salary ranges are designed to allow our people to progress through the salary range as they demonstrate strong performance and develop in their role over time. The base pay offered to selected candidates will be within the salary range and the placement will vary based upon a variety of factors, including, but not limited to job-related knowledge, skills, experience and internal equity. Canada Pay Transparency $92,000 — $118,000 CAD",
+    "url": "https://job-boards.greenhouse.io/capco/jobs/8447744",
+    "source": "Greenhouse:capco",
+    "posted_date": "2026-12-04T14:13:41-05:00",
     "deadline": "",
     "internship": false,
     "sponsorship_text": "",
@@ -10956,6 +11140,30 @@
     "employment_type": ""
   },
   {
+    "title": "Data Scientist, FX Quantitative Research",
+    "company": "Stripe",
+    "location": "New York, NY",
+    "country": "United States",
+    "category": "7112 Data Science",
+    "description": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world's largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career. About the team Data Science at Stripe is a vibrant community where data scientists and data analysts learn and grow together. The Treasury Finance Data Science team builds the models, risk frameworks, and decision tools behind how Stripe manages money at global scale: liquidity, funding, counterparty risk, and foreign exchange. Stripe moves funds across 135+ currencies every day. That creates FX exposure from merchant flows, multi-currency balances, and entity funding. In this role, you'll be a thought partner and builder alongside Stripe's FX team. Together you'll develop the quantitative foundation for how Stripe measures, forecasts, and hedges FX exposure. What you'll do You'll be the senior quantitative lead for FX within Treasury Finance Data Science. You'll co-build with Treasury, the FX hedging team, Finance, and Engineering: shaping the research agenda, turning ideas into rigorous models, and building the systems that put those models to work. Data Science owns these systems. They produce the decision-critical outputs and analyses that the FX team and Treasury leadership rely on. This is a hands-on role. You'll design the methodology, write the code, and ship it into production. Responsibilities Partner with the FX team to build and evolve FX risk measurement: exposure aggregation across entities and currencies, VaR / Expected Shortfall, stress testing, and scenario analysis Develop forecasting models for FX exposures and multi-currency cash flows. Quantify forecast uncertainty so it can inform hedge sizing and timing. Co-design hedge optimization and decision frameworks with the FX team that weigh hedge cost, residual risk, P&L volatility, and liquidity constraints Build ML and statistical systems for trading and risk (signal research, anomaly detection on flows, execution and cost analytics), and take them from prototype to production Own the production systems that generate decision-critical FX outputs, partnering with Engineering on reliability, SLAs, monitoring, alerting, and incident response for risk-critical workflows Partner deeply with Treasury Finance stakeholders to turn business questions into quantitative frameworks. Anticipate needs and help shape FX risk strategy rather than reacting to requests. Produce clear, trusted analyses and reporting that inform Treasury and Finance leadership decisions, including leadership-level reporting such as MBRs and QBRs Use AI tools (code assistants, LLM-based agents) to speed up modeling, analysis, and automation, while maintaining rigor, validation, and auditability Raise the technical bar for FX quantitative work within Data Science: methodology standards, model validation, documentation, and mentoring other data scientists Who you are We're looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement. Location Requirement New York, NY required (50% in office - hybrid) Minimum requirements PhD with 1-3 years, MS or MA with 2-6 years, or BS or BA with 4-8 years of data science or quantitative modeling experience Hands-on quantitative experience at a bank, asset manager, hedge fund, trading firm, or similar financial institution, with direct exposure to FX, rates, or market risk Strong foundation in statistics, probability, and time-series modeling, plus working knowledge of risk measures (VaR, Expected Shortfall, stress testing) and hedging instruments (forwards, swaps, options) Proficiency in Python and SQL. You write production-quality code, not just research scripts. Experience taking models or analytical systems from research into production Business acumen and the ability to turn complex analyses into clear, decision-ready insights Ability to clearly communicate results and drive impact with cross-functional partners, including senior non-technical stakeholders Ability to manage multiple projects at once, with strong attention to detail Experience using AI tools to speed up modeling, analysis, and coding Preferred qualifications Degree in a quantitative field (e.g., Quantitative / Mathematical Finance, Financial Engineering, Statistics, Mathematics, Physics, Computer Science, Economics, Operations Research) Applied machine learning experience in trading or risk (e.g., forecasting, execution analytics, signal research, anomaly detection) Experience with corporate treasury or balance-sheet FX: multi-entity exposure management, hedge programs, and treasury concepts such as liquidity, funding, and cash positioning Experience building risk or decision systems with engineering standards: code review, testing, monitoring, and defined SLAs Experience with distributed data tools (e.g., Spark) and workflow orchestration (e.g., Airflow, Flyte) Prior experience at a growth-stage internet, fintech, or payments company Experience creating leadership-level reporting, such as QBRs and MBRs A builder's mindset, with a willingness to question assumptions and conventional wisdom Interest in how data products enable automated and agentic workflows, and an understanding that model and data quality determine the reliability of every downstream decision",
+    "url": "https://stripe.com/jobs/search?gh_jid=8346831",
+    "source": "Greenhouse:stripe",
+    "posted_date": "2026-11-02T13:54:08-05:00",
+    "deadline": "",
+    "internship": false,
+    "sponsorship_text": "",
+    "score": 1,
+    "score_reasons": [
+      "+16 relevant department; role uncertain",
+      "+15 business / economics context",
+      "+5 data / analytics skills",
+      "+0 visa support unclear",
+      "-10 internship not confirmed",
+      "-25 no clear student / entry-level signal"
+    ],
+    "employment_type": ""
+  },
+  {
     "title": "EMEA Demand Generation, Platforms",
     "company": "Stripe",
     "location": "London",
@@ -11037,30 +11245,6 @@
     "url": "https://job-boards.greenhouse.io/adyen/jobs/8301681",
     "source": "Greenhouse:adyen",
     "posted_date": "2026-10-22T15:32:28-04:00",
-    "deadline": "",
-    "internship": false,
-    "sponsorship_text": "",
-    "score": 0,
-    "score_reasons": [
-      "+15 business / economics context",
-      "+5 data / analytics skills",
-      "+0 visa support unclear",
-      "-10 internship not confirmed",
-      "-25 no clear student / entry-level signal",
-      "Score clamped to 0 (raw -15)"
-    ],
-    "employment_type": ""
-  },
-  {
-    "title": "Financial Crime Analyst",
-    "company": "Adyen",
-    "location": "São Paulo",
-    "country": "",
-    "category": "Merchant Operations",
-    "description": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Financial Crime Analyst At Adyen, we are building a sustainable and ethical business for the long term. As a highly regulated financial institution, it is our responsibility to make the right decisions driven by local regulations, global regulations and our own risk appetite. Are you someone with a strong analytical mindset who is always looking to make the right ethical choice? Can you picture yourself making an effort to fight financial crime while contributing to a leading company in the FinTech world? We are looking for a Financial Crime Analyst to join our team. As part of the Financial Crime team you will be working closely with Compliance, Risk, Product and other Merchant Operations teams. You will be responsible for identifying, investigating, and preventing suspected money laundering, terror financing, and other fraudulent activities related to our acquiring and embedded financial services. Your expertise will contribute to maintaining the integrity of our platform and ensuring a secure and trustworthy environment for our users. What you’ll do: Monitor and investigate high-volume alerts across multiple risk channels, focusing on fraud patterns, money laundering red flags, and PEP/sanctions screening matches in real-time, meeting daily productivity (KPIs) and quality (QA) targets. Clearly document your analytical steps and baseline findings in Adyen’s internal case management tools, building robust audit trails. Assist in the development and optimization of processes, systems, and tools, suggesting improvements and enhancements as needed. Stay up-to-date with the latest financial crime trends, techniques, and technologies to continuously enhance detection and prevention methods. Identify and escalate suspicious activity or sophisticated alerts to Senior Analysts or Second Line Compliance teams according to established operational workflows. Who you are: 1-4 years of experience in AML, Fraud, or Screening at a financial institution or fintech company. Strong working knowledge of fraud typologies, transaction monitoring methods, and KYC/CDD screening frameworks. Excellent analytical and writing skills being able to synthesize complex transactional flows into logical, professional investigative narratives. Willingness to make difficult decisions and quickly learn and iterate from these experiences - you are skilled at using data to drive decisions. You are able to work both on your own and with others, taking ownership where your knowledge is needed. At the same time you are a strong collaborator who is comfortable with connecting with colleagues across different teams and cultures, sharing ideas to improve efficient teamwork. Willing to work occasionally in weekend shifts (1 day per weekend, non sequential). Fluent in spoken and written English. Our Diversity, Equity and Inclusion commitments Our unique approach is a product of our diverse perspectives. This diversity of backgrounds and cultures is essential in helping us maintain our momentum. Our business and technical challenges are unique, and we need as many different voices as possible to join us in solving them - voices like yours. No matter who you are or where you’re from, we welcome you to be your true self at Adyen. Studies show that women and members of underrepresented communities apply for jobs only if they meet 100% of the qualifications. Does this sound like you? If so, Adyen encourages you to reconsider and apply. We look forward to your application! What’s next? Ensuring a smooth and enjoyable candidate experience is critical for us. We aim to get back to you regarding your application within 5 business days. Our interview process tends to take about 4 weeks to complete, but may fluctuate depending on the role. Learn more about our hiring process here . Don’t be afraid to let us know if you need more flexibility. This role is based in our São Paulo office. We are an office-first company and value in-person collaboration, we do not offer remote-only roles.",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/8214603",
-    "source": "Greenhouse:adyen",
-    "posted_date": "2026-09-23T16:36:06-04:00",
     "deadline": "",
     "internship": false,
     "sponsorship_text": "",
@@ -12024,7 +12208,7 @@
     "employment_type": ""
   },
   {
-    "title": "Asset Servicing - Remoto - COM Inglês",
+    "title": "Asset Servicing - 100% Presencial Barueri/SP - COM Inglês",
     "company": "Capco",
     "location": "Brazil - Sao Paulo",
     "country": "",
@@ -12554,29 +12738,6 @@
     "url": "https://job-boards.greenhouse.io/capco/jobs/8352481",
     "source": "Greenhouse:capco",
     "posted_date": "2026-11-04T17:02:48-05:00",
-    "deadline": "",
-    "internship": false,
-    "sponsorship_text": "",
-    "score": 0,
-    "score_reasons": [
-      "+16 relevant department; role uncertain",
-      "+0 visa support unclear",
-      "-10 internship not confirmed",
-      "-25 no clear student / entry-level signal",
-      "Score clamped to 0 (raw -19)"
-    ],
-    "employment_type": ""
-  },
-  {
-    "title": "Engenheiro de Conformidade - Foco em Licenciamento Ambiental, ênfase em áreas contaminadas - Presencial - Cubatão - SP",
-    "company": "Capco",
-    "location": "Brazil",
-    "country": "",
-    "category": "Business Consulting",
-    "description": "REQUISITOS MANDATÓRIOS EXPERIÊNCIA Mínimo de 6 anos com experiência preferencial na área de Óleo e Gás para atividades que requerem a implementação e manutenção do Sistema de Gestão Ambiental e Integrado de SMS, bem como todas as fases dos processos de licenciamento ambiental, estudos de impacto ambiental, gerenciamento de Área Contaminadas e Recuperação de Áreas Degradadas, realização de análises, monitoramento da áreas nos empreendimentos e no entorno, preservação ambiental e gestão de estações de amostras, verificação de conformidade com a legislação ambiental vigente, além da análise de eficiência dos tratamentos de recuperação, fiscalização e controle do uso das áreas, visando a otimização, avaliação de indicadores de MA e SMS, realização de auditorias internas e externas de MA e QSMS; Leitura e interpretação de desenhos e normas técnicas, e interpretação de fluxogramas de processo; Manuseio de sistemas informatizados de licenciamento ambiental em Áreas •Contaminadas/Recuperação de Áreas Degradadas; Conhecimentos de leitura em inglês; Conhecimento dos softwares do pacote Office e Project; Conhecimento da legislação referente a Licenciamento Ambiental em Áreas •Contaminadas/Recuperação de Áreas Degradadas aplicável ao setor de petróleo e gás; Capacidade de trabalho em equipe; Conhecimento em projetos de engenharia de Áreas Contaminadas/Recuperação de Áreas Degradadas; Conhecimento prático em coordenar/liderar/conduzir projetos ou processos ou programas. ESCOLARIDADE Nível de Formação: Superior em Engenharia de Meio Ambiente, Engenharia Ambiental, Engenharia Agrônoma, Engenharia Florestal ou outra Engenharia com pós-graduação na área de meio ambiente e, preferencialmente, em Áreas Contaminadas; Pós-graduação em Meio Ambiente, preferencialmente em Área Contaminadas e Recuperação de Áreas Degradadas, ou Segurança do Trabalho, Qualidade, SMS, Petróleo e Gás, Gestão de Projetos, Auditoria, Perícia e Licenciamento Ambiental e outras correlata. ATRIBUIÇÕES O profissional deste cargo atuará no gerenciamento e coordenação de iniciativas para preservação dos recursos naturais na resolução de impactos ambientais relacionados a Área Contaminadas e Recuperação de Áreas Degradadas e periculosas; Realizará avaliações de riscos e auditorias ambientais além de liderar equipes de trabalho e elaborar relatórios e documentações técnicas para apresentação junto a órgãos competentes; Licenciamento e Monitoramento Ambiental em Área Contaminadas e Recuperação de Áreas Degradadas, Auditorias Internas e Externas SGSMS, Conformidade Legal, Contencioso Ambiental e Due Diligence, no âmbito da engenharia especialista em Área Contaminadas e Recuperação de Áreas Degradadas. Sobre a CAPCO: Na Capco promovemos uma cultura inclusiva. Valorizamos a diversidade em todas as suas expressões. Pensamos, em conjunto , sempre em ações diversas de inclusão e de responsabilidade social através de comitês internos geridos pela nossa comunidade interna, como os grupo de Mulheres, Pessoas Com Deficiência, Pessoas Negras, LGBTQIAPN+, Parentalidade, Gerações, entre outros. Nossas oportunidades são trabalhadas para todos(as)!!! #LifeAtCapco PRÓXIMOS PASSOS: Se você está ansioso(a) para progredir sua carreira conosco, candidate-se e aguarde o contato de um de nossos recrutadores!",
-    "url": "https://job-boards.greenhouse.io/capco/jobs/7215549",
-    "source": "Greenhouse:capco",
-    "posted_date": "2025-09-02T13:28:21-04:00",
     "deadline": "",
     "internship": false,
     "sponsorship_text": "",
@@ -13424,30 +13585,6 @@
     "employment_type": ""
   },
   {
-    "title": "Jr Java Full Stack Engineer",
-    "company": "Capco",
-    "location": "India - Pune",
-    "country": "India",
-    "category": "Tech & Engineering",
-    "description": "About Us “Capco, a Wipro company, is a global technology and management consulting firm. Awarded with Consultancy of the year in the British Bank Award and has been ranked Top 100 Best Companies for Women in India 2022 by Avtar & Seramount. With our presence across 32 cities across globe, we support 100+ clients across banking, financial and Energy sectors. We are recognized for our deep transformation execution and delivery. WHY JOIN CAPCO? You will work on engaging projects with the largest international and local banks, insurance companies, payment service providers and other key players in the industry. The projects that will transform the financial services industry. MAKE AN IMPACT Innovative thinking, delivery excellence and thought leadership to help our clients transform their business. Together with our clients and industry partners, we deliver disruptive work that is changing energy and financial services. #BEYOURSELFATWORK Capco has a tolerant, open culture that values diversity, inclusivity, and creativity. CAREER ADVANCEMENT With no forced hierarchy at Capco, everyone has the opportunity to grow as we grow, taking their career into their own hands. DIVERSITY & INCLUSION We believe that diversity of people and perspective gives us a competitive advantage. MAKE AN IMPACT Required Skills 2-4 years of experience Strong hands-on software-development experience with Java 17+ and Spring Boot 3.x. Deep understanding of Java fundamentals, including collections, streams, concurrency, object-oriented design and modern Java language features. Strong experience designing and implementing REST APIs and microservices. Strong understanding of API contracts, abstraction boundaries, validation and error-handling strategies. Hands-on experience developing production applications using React and TypeScript. Strong knowledge of Spring Security, including OAuth2/OIDC authentication and authorization patterns. Strong knowledge of SQL and relational database integration using JDBC/JPA or equivalent technologies. Experience designing applications for distributed/cloud environments. Hands-on experience with Docker and containerized application development. Practical experience deploying/supporting applications on Kubernetes, preferably AKS. Strong automated testing experience using JUnit 5, Mockito, MockMvc and integration-testing techniques. Experience with Git-based development and CI/CD pipelines. Strong troubleshooting skills across UI, API, database and integration layers. Understanding of secure coding practices and OWASP application-security principles. Experience implementing production observability using structured logging, correlation IDs, metrics and health checks. Ability to make engineering trade-offs, document architectural decisions and mentor less-experienced engineers. Preferred / Project-Specific Skills Azure / AKS. Microsoft Entra ID, Microsoft Graph, Azure Workload Identity and Key Vault. Databricks, ADLS. Trino / Starburst. Terraform / Infrastructure as Code. Helm. Redis or other distributed caching/session solutions. If you are keen to join us, you will be part of an organization that values your contributions, recognizes your potential, and provides ample opportunities for growth. For more information, visit www.capco.com. Follow us on Twitter, Facebook, LinkedIn, and YouTube.",
-    "url": "https://job-boards.greenhouse.io/capco/jobs/8326806",
-    "source": "Greenhouse:capco",
-    "posted_date": "2026-10-27T05:16:16-04:00",
-    "deadline": "",
-    "internship": false,
-    "sponsorship_text": "",
-    "score": 0,
-    "score_reasons": [
-      "+15 business / economics context",
-      "+0 visa support unclear",
-      "-25 technical role is a secondary preference",
-      "-10 internship not confirmed",
-      "-25 no clear student / entry-level signal",
-      "Score clamped to 0 (raw -45)"
-    ],
-    "employment_type": ""
-  },
-  {
     "title": "Kondor+ Back Office Functional Consultant",
     "company": "Capco",
     "location": "Poland - Warsaw",
@@ -13519,26 +13656,26 @@
     "employment_type": ""
   },
   {
-    "title": "Manual Tester – Cards (Polish is Mandatory)",
+    "title": "Mid Java Full Stack Engineer with Devops",
     "company": "Capco",
-    "location": "Poland - Warsaw",
-    "country": "",
+    "location": "India - Pune",
+    "country": "India",
     "category": "Tech & Engineering",
-    "description": "CAPCO POLAND At Capco Poland, we’re not just another consultancy - we’re the spark behind digital transformation in the financial world. As a global leader in technology and management consulting, we thrive on helping clients tackle the toughest challenges across banking, payments, capital markets, wealth, and asset management. Help deliver high-quality card and payment solutions through detailed testing and business process validation. THE ROLE We are seeking an experienced Manual Testing Consultant with strong experience in cards and business process testing to support complex banking and payments transformation initiatives. The engagement focuses on validating end-to-end card lifecycle processes and ensuring the quality and accuracy of card platform functionality across multiple business scenarios. You will work closely with business analysts, SMEs, developers, and programme stakeholders to execute functional and process testing activities, identify defects, and support successful programme delivery. Fluency in Polish is mandatory. KEY RESPONSIBILITIES: Prepare and execute manual test scenarios covering card lifecycle processes including issuance, authorization, postings, repayments, and settlements Validate business processes related to fees, interest calculations, installment plans, and MC/ERP settlement activities Document test execution results, maintain testing evidence, and ensure traceability across programme deliverables Log, track, and retest defects while working closely with development and business teams to support issue resolution Support SIT, UAT, regression, and end-to-end testing activities across banking and payments workstreams SKILLS & EXPERIENCES TO GET THE JOB DONE: Experience performing manual testing within banking, cards, or payments environments Strong understanding of card business processes and transaction lifecycles Experience creating and executing detailed test cases and documenting testing evidence Familiarity with defect management and test management tools such as JIRA, HP ALM, or similar platforms Strong analytical skills and attention to detail with the ability to work collaboratively across teams Knowledge of Mastercard or Visa card processing flows Experience testing authorization, clearing, settlement, or reconciliation processes Exposure to agile delivery methodologies Understanding of payment messaging standards or ERP integrations ISTQB certification or equivalent testing qualification IMPORTANT Fluent Polish (spoken and written) is mandatory Good command of English for documentation and collaboration ONLINE RECRUITMENT PROCESS STEPS Screening call with the Recruiter Hiring Manager Technical Interview Client Interview Feedback/Offer We offer a flexible collaboration model based on a B2B contract, with the opportunity to work on diverse projects. #LI-HYBRID",
-    "url": "https://job-boards.greenhouse.io/capco/jobs/8088638",
+    "description": "About Us “Capco, a Wipro company, is a global technology and management consulting firm. Awarded with Consultancy of the year in the British Bank Award and has been ranked Top 100 Best Companies for Women in India 2022 by Avtar & Seramount. With our presence across 32 cities across globe, we support 100+ clients across banking, financial and Energy sectors. We are recognized for our deep transformation execution and delivery. WHY JOIN CAPCO? You will work on engaging projects with the largest international and local banks, insurance companies, payment service providers and other key players in the industry. The projects that will transform the financial services industry. MAKE AN IMPACT Innovative thinking, delivery excellence and thought leadership to help our clients transform their business. Together with our clients and industry partners, we deliver disruptive work that is changing energy and financial services. #BEYOURSELFATWORK Capco has a tolerant, open culture that values diversity, inclusivity, and creativity. CAREER ADVANCEMENT With no forced hierarchy at Capco, everyone has the opportunity to grow as we grow, taking their career into their own hands. DIVERSITY & INCLUSION We believe that diversity of people and perspective gives us a competitive advantage. MAKE AN IMPACT Required Skills 2-4 years of experience Strong hands-on software-development experience with Java 17+ and Spring Boot 3.x. Deep understanding of Java fundamentals, including collections, streams, concurrency, object-oriented design and modern Java language features. Strong experience designing and implementing REST APIs and microservices. Strong understanding of API contracts, abstraction boundaries, validation and error-handling strategies. Hands-on experience developing production applications using React and TypeScript. Strong knowledge of Spring Security, including OAuth2/OIDC authentication and authorization patterns. Strong knowledge of SQL and relational database integration using JDBC/JPA or equivalent technologies. Experience designing applications for distributed/cloud environments. Hands-on experience with Docker and containerized application development. Practical experience deploying/supporting applications on Kubernetes, preferably AKS. Strong automated testing experience using JUnit 5, Mockito, MockMvc and integration-testing techniques. Experience with Git-based development and CI/CD pipelines. Strong troubleshooting skills across UI, API, database and integration layers. Understanding of secure coding practices and OWASP application-security principles. Experience implementing production observability using structured logging, correlation IDs, metrics and health checks. Ability to make engineering trade-offs, document architectural decisions and mentor less-experienced engineers. Preferred / Project-Specific Skills Azure / AKS. Microsoft Entra ID, Microsoft Graph, Azure Workload Identity and Key Vault. Databricks, ADLS. Trino / Starburst. Terraform / Infrastructure as Code. Helm. Redis or other distributed caching/session solutions. If you are keen to join us, you will be part of an organization that values your contributions, recognizes your potential, and provides ample opportunities for growth. For more information, visit www.capco.com. Follow us on Twitter, Facebook, LinkedIn, and YouTube.",
+    "url": "https://job-boards.greenhouse.io/capco/jobs/8326806",
     "source": "Greenhouse:capco",
-    "posted_date": "2026-07-27T10:59:44-04:00",
+    "posted_date": "2026-10-27T05:16:16-04:00",
     "deadline": "",
     "internship": false,
-    "sponsorship_text": "KEY RESPONSIBILITIES: Prepare and execute manual test scenarios covering card lifecycle processes including issuance, authorization, postings, repayments, and settlements Validate business processes related to fees, interest calculations, installment plans, and MC/ERP settlement activities Document test execution results, maintain testing evidence, and ensure traceability across programme deliverables Log, track, and retest defects while working closely with development and business teams to support issue resolution Support SIT, UAT, regression, and end-to-end testing activities across banking and payments workstreams SKILLS & EXPERIENCES TO GET THE JOB DONE: Experience performing manual testing within banking, cards, or payments environments Strong understanding of card business processes and transaction lifecycles Experience creating and executing detailed test cases and documenting testing evidence Familiarity with defect management and test management tools such as JIRA, HP ALM, or similar platforms Strong analytical skills and attention to detail with the ability to work collaboratively across teams Knowledge of Mastercard or Visa card processing flows Experience testing authorization, clearing, settlement, or reconciliation processes Exposure to agile delivery methodologies Understanding of payment messaging standards or ERP integrations ISTQB certification or equivalent testing qualification IMPORTANT Fluent Polish (spoken and written) is mandatory Good command of English for documentation and collaboration ONLINE RECRUITMENT PROCESS STEPS Screening call with the Recruiter Hiring Manager Technical Interview Client Interview Feedback/Offer We offer a flexible collaboration model based on a B2B contract, with the opportunity to work on diverse projects.",
+    "sponsorship_text": "",
     "score": 0,
     "score_reasons": [
       "+15 business / economics context",
-      "+5 data / analytics skills",
-      "+0 work authorization wording saved; eligibility not assessed",
+      "+0 visa support unclear",
+      "-25 technical role is a secondary preference",
       "-10 internship not confirmed",
       "-25 no clear student / entry-level signal",
-      "Score clamped to 0 (raw -15)"
+      "Score clamped to 0 (raw -45)"
     ],
     "employment_type": ""
   },
@@ -14341,29 +14478,6 @@
     "url": "https://job-boards.greenhouse.io/capco/jobs/8352683",
     "source": "Greenhouse:capco",
     "posted_date": "2026-11-06T10:36:27-05:00",
-    "deadline": "",
-    "internship": false,
-    "sponsorship_text": "",
-    "score": 0,
-    "score_reasons": [
-      "+16 relevant department; role uncertain",
-      "+0 visa support unclear",
-      "-10 internship not confirmed",
-      "-25 no clear student / entry-level signal",
-      "Score clamped to 0 (raw -19)"
-    ],
-    "employment_type": ""
-  },
-  {
-    "title": "Técnico de Segurança do Trabalho - Betim - MG",
-    "company": "Capco",
-    "location": "Brazil - Rio de Janeiro",
-    "country": "",
-    "category": "Business Consulting",
-    "description": "REQUISITOS MANDATÓRIOS Conhecimento em Segurança do Trabalho, SGSMS e SGI, preferencialmente no segmento de Exploração e Produção de Óleo e Gás, com familiaridade com processos industriais contínuos e atividades similares às desenvolvidas nos locais objeto deste contrato; Conhecimento em atividades em plantas industriais; Participação em simulados de emergências de grande amplitude em plantas industriais; Formação específica ou experiência prática para realização de avaliações de HO; Leitura e interpretação de desenhos e normas técnicas, e interpretação de fluxogramas de processo; Manuseio de sistemas informatizados de gestão de segurança do trabalho; Conhecimentos de leitura em inglês básico; Conhecimento dos softwares do pacote Office; Conhecimento da legislação em gestão de segurança do trabalho aplicável ao setor de petróleo e gás; Capacidade de trabalho em equipe; Conhecimentos de simulados de emergências de grande amplitude em plantas industriais e avaliações de HO. Conhecimento em projetos e outros. ESCOLARIDADE Curso Técnico em Segurança do Trabalho, com registro profissional ativo no Ministério do Trabalho e Emprego (MTE). REQUISITOS DESEJÁVEIS Curso de especialização com carga horária mínima de 40 horas em Auditor Interno ou Externo ISO 14001, 45001, 9001, Auditor SGI, Licenciamento Ambiental, Gerenciamento de Resíduos e/ou outros correlatos. Considerando a natureza operacional e administrativa das atividades a serem desenvolvidas e seu caráter multidisciplinar, privilegiou-se a formação de Técnico de Controle de Meio Ambiente em nível de lato sensu ou stricto sensu. ATRIBUIÇÕES O profissional deste cargo atuará com a **Gestão Administrativa e Operacional das atividades de SMS, perfazendo indicadores, avaliações de riscos e auditorias ambientais, monitoramentos, elaboração de relatórios e documentações técnicas para apresentação junto a órgãos competentes. Orientar e coordenar o sistema de segurança do trabalho, investigando riscos e causas de acidentes, analisando esquemas de prevenção. Inspecionar locais, instalações e equipamentos da empresa e determinar fatores de riscos de acidentes. Inspecionar os postos de combate a incêndios, examinando as mangueiras, hidrantes, extintores e equipamentos de proteção contra incêndios. Apoiar a investigação incidentes, examinando as condições da ocorrência, para identificar suas causas e propor as providências cabíveis. Treinar os funcionários da empresa sobre normas de segurança, combate à incêndios e demais medidas de prevenção de acidentes. Participar de reuniões sobre segurança no trabalho, fornecendo Sobre a CAPCO: Na Capco promovemos uma cultura inclusiva. Valorizamos a diversidade em todas as suas expressões . Pensamos, em conjunto , sempre em ações diversas de inclusão e de responsabilidade social através de comitês internos geridos pela nossa comunidade interna, como os grupo de Mulheres, Pessoas Com Deficiência, Pessoas Negras, LGBTQIAPN+, Parentalidade, Gerações, entre outros. Nossas oportunidades são trabalhadas para todos(as)!!! #LifeAtCapco",
-    "url": "https://job-boards.greenhouse.io/capco/jobs/8352678",
-    "source": "Greenhouse:capco",
-    "posted_date": "2026-11-06T10:36:23-05:00",
     "deadline": "",
     "internship": false,
     "sponsorship_text": "",
@@ -17439,6 +17553,31 @@
     "employment_type": ""
   },
   {
+    "title": "Software Engineer",
+    "company": "Schonfeld",
+    "location": "Miami, Florida, United States",
+    "country": "United States",
+    "category": "Data Delivery Technology",
+    "description": "The Role As a Software Developer at Schonfeld, you will use modern C++ to build the high-performance, low-latency applications that support our investment businesses. You’ll work close to the business, partnering directly with quantitative PMs and investment professionals to turn their requirements into fast, reliable production systems that you own from design through deployment. You’ll also help architect and operate the platform these applications run on, continually profiling and tuning for latency and throughput. We believe diverse backgrounds and voices spark better ideas and more resilient systems, so you’ll join an inclusive culture where every perspective counts. What you’ll do Use modern C++ to build applications that support our investment businesses Work directly with quantitative PMs and investment professionals Focus on high-performance and low-latency applications Architect and operate the platform – 24x7 reliability, IaC-driven deployments, tight cost controls Champion Infrastructure-as-Code with Git-driven CI/CD for every data asset Continuously refine processes to keep our data ecosystem resilient and lightning-fast What you’ll bring What you need: 3+ years of professional software development experience Hands-on with modern C++ development Hands-on with Python development Experience with enterprise technology standards like Kafka Proficiency with database solutions like Postgres Proficient in API design, versioning, and OpenAPI/Swagger documentation Comfortable collaborating directly with traders, quants, and data scientists We’d love if you had: Rust development experience Market-data domain expertise (tick, options, macro) Skill with performance profiling tools Experience building AI/ML feature stores or RAG pipelines Hands-on work with real-time analytics engines such as SingleStore/MemSQL Who we are Schonfeld Strategic Advisors is a global multi-strategy, multi-manager investment platform that harnesses the transformative power of people to perform in all market environments. Our dynamic culture inspires better outcomes for our team, our investors, and our partners. We aim to consistently deliver risk-adjusted returns, with people driving performance. We specialize in four core strategies: Quantitative Trading, Fundamental Equity, Tactical Trading, and Discretionary Macro & Fixed Income. We capitalize on inefficiencies and opportunities within the markets, drawing from a significant investment in proprietary technology, infrastructure, and risk analytics. We invest through internal portfolio managers and external partner funds, pursuing alignment among investors, investment professionals, and the firm. Our footprint spans 7 countries and 19 offices. Our Culture At Schonfeld, we’ll invest in you. Attracting and retaining top talent is at the heart of what we do, because we believe that exceptional outcomes begin with exceptional people. We foster a culture where talent is empowered to continually learn, innovate and pursue ambitious goals. We are teamwork-oriented, collaborative and encourage ideas—at all levels—to be shared. As an organization committed to investing in our people, we provide learning and educational offerings and opportunities to make an impact. We encourage community through internal networks, external partnerships and service initiatives that promote inclusion and purpose beyond the firm’s walls. The base pay for this role is expected to be between $120,000.00 and $150,000.00. The expected base pay range is based on information at the time this post was generated. This role may also be eligible for other forms of compensation such as a performance bonus and a competitive benefits package. Actual compensation for the successful candidate will be determined based on a variety of factors such as skills, qualifications, and experience. #LI-MM1 __PRESENT __PRESENT",
+    "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8430252",
+    "source": "Greenhouse:schonfeld",
+    "posted_date": "2026-12-01T10:38:08-05:00",
+    "deadline": "",
+    "internship": false,
+    "sponsorship_text": "",
+    "score": 0,
+    "score_reasons": [
+      "+15 business / economics context",
+      "+5 data / analytics skills",
+      "+0 visa support unclear",
+      "-25 technical role is a secondary preference",
+      "-10 internship not confirmed",
+      "-25 no clear student / entry-level signal",
+      "Score clamped to 0 (raw -40)"
+    ],
+    "employment_type": ""
+  },
+  {
     "title": "Strategist",
     "company": "Schonfeld",
     "location": "São Paulo, Brazil",
@@ -18350,6 +18489,30 @@
     "employment_type": ""
   },
   {
+    "title": "Frontend Engineer, Payments & Risk",
+    "company": "Stripe",
+    "location": "N/A",
+    "country": "",
+    "category": "8582 Optimized Checkout - Eng",
+    "description": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career. About the team The Payments organization focuses on developing products and platforms that enable users to accept payments from customers efficiently. This includes building APIs for processing payments, enabling regional, non-card payment options, and extending Stripe's capabilities to make it easy for businesses to accept in-person payments. The Risk Engineering team develops products that minimize financial and regulatory risks while ensuring a seamless user experience, thereby safeguarding Stripe's brand and financial stability. Team matching—exact team matching for one of the subteams within this org will begin during final stages. Please note we may also consider you for different orgs based on your experience, location, etc. Find more information on our team matching process here . What you’ll do We're looking for frontend engineers who are interested in building consumer-focused UIs and full-stack products that impact thousands of employees and millions of Stripe users, regardless of whether they're an end user, developer, or partner. Responsibilities Work with a wide range of systems, processes, and technologies to own and solve problems from end-to-end. Build elegant APIs and user experiences that enable merchants to run and scale their businesses on top of Stripe. Craft new products and features that impact millions of people and businesses around the world such as building the fastest and most seamless checkout flow. Explore creative opportunities for next-gen payments experiences that leverage the depth of Stripe's payment technology. Collaborate with stakeholders across the organization such as product, design, infrastructure, marketing, and operations. Develop and execute against both short- and long-term roadmaps. Make effective tradeoffs that consider business priorities, user experience, and a sustainable technical foundation. Uphold our high engineering standards and bring consistency to the many codebases and processes you will encounter. Who you are We're looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement. Minimum requirements 2+ years of software development experience, with an emphasis on modern frontend technologies (HTML/CSS/TypeScript/React) and building delightful user interfaces Comfort operating as a frontend developer and owning projects end-to-end Motivated by solving hard problems and measuring success in terms of impact Thrive in a highly collaborative environment involving different stakeholders and subject matter experts Enjoy working with a diverse group of people with different areas of expertise Preferred Qualifications Experience working in high-growth teams similar to Stripe Experience building financial systems or tools for financial experts",
+    "url": "https://stripe.com/jobs/search?gh_jid=8289422",
+    "source": "Greenhouse:stripe",
+    "posted_date": "2026-12-04T11:33:00-05:00",
+    "deadline": "",
+    "internship": false,
+    "sponsorship_text": "",
+    "score": 0,
+    "score_reasons": [
+      "+15 business / economics context",
+      "+0 visa support unclear",
+      "-25 technical role is a secondary preference",
+      "-10 internship not confirmed",
+      "-25 no clear student / entry-level signal",
+      "Score clamped to 0 (raw -45)"
+    ],
+    "employment_type": ""
+  },
+  {
     "title": "Frontend Engineer, UI Platform",
     "company": "Stripe",
     "location": "Barcelona",
@@ -18926,30 +19089,6 @@
     "employment_type": ""
   },
   {
-    "title": "Operations Insights, Business Partner Analyst",
-    "company": "Stripe",
-    "location": "South San Francisco, CA",
-    "country": "United States",
-    "category": "Global Operations",
-    "description": "Who we are About Stripe Stripe, LLC. is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career. What you’ll do Responsibilities Wrangle large, highly complex datasets using SQL into actionable insights and become a data expert for a business area. Develop metrics and large-scale dashboards to track the health of the company’s user-facing and internal teams. Perform analyses, using SQL and other analytical tools and languages to identify trends, conduct research, and build models, all to deliver objective, critical insights that inform leadership of opportunities, risks, and strategic priorities. Create narratives and documents that tell the story of the business area to influence senior Support Operations leadership and the company’s executive team decision making. Influence and drive cross-functional change by partnering with stakeholders across a wide internal network of globally distributed teams, including Support Ops, Finance, Data Science, Product/Engineering and more. Design, optimize and drive operational reviews and rhythm of the business. Guide the planning and goal-setting process for your business area, and progress checks throughout the year. Bring and consistently apply the ROI lens to all operational decisions to make better-informed trade-offs. Partner on forecasting and planning processes for Support Operations, including near/medium/long-term planning to enable leadership to make strategic decisions. Who you are Minimum requirements Must have a Bachelor's Degree or foreign equivalent degree in Data Science, Marketing, Business Administration, or a related field and two (2) years of related work experience in Analytical and strategic roles in Management Consulting, Operations, Support, Risk, or Financial Services. Must also have two (2) years of experience in each of the following: SQL and understanding of data relationships; Tableau; Understanding of operations principles, including capacity planning and process improvement; Advanced statistical and quantitative knowledge and modeling techniques including experimental design; Stakeholder management and influencing cross-functional teams to drive progress; Influencing business decisions by creating high quality presentations and documentations using Google Suite; AI/ML technologies and their application in business-driven technical solutions; Turn business strategy into operational roadmaps, aimed at increasing efficiency and user experience; and Proven ability to translate data into compelling and easy-to-understand insights, stories, and narratives that resonate with technical and non-technical audiences. Salary: $124,000 - $186,000 This salary range represents the base salary range for the role and any sales commissions/sales bonuses targets, if applicable, would be in addition to the base salary. 40 hrs/week 100% Telecommuting permitted. Multiple Positions Available. Additional benefits for this role may include: equity, company bonus or sales commissions/bonuses; 401(k) plan; medical, dental, and vision benefits; and wellness stipends. CA81 #LI-DNI",
-    "url": "https://stripe.com/jobs/search?gh_jid=8417785",
-    "source": "Greenhouse:stripe",
-    "posted_date": "2026-11-25T13:46:13-05:00",
-    "deadline": "",
-    "internship": false,
-    "sponsorship_text": "",
-    "score": 0,
-    "score_reasons": [
-      "+15 business / economics context",
-      "+5 data / analytics skills",
-      "+0 visa support unclear",
-      "-10 internship not confirmed",
-      "-25 no clear student / entry-level signal",
-      "Score clamped to 0 (raw -15)"
-    ],
-    "employment_type": ""
-  },
-  {
     "title": "Payments Fraud Investigator",
     "company": "Stripe",
     "location": "Dublin",
@@ -19449,55 +19588,6 @@
     "employment_type": ""
   },
   {
-    "title": "Software Engineer, Backend",
-    "company": "Stripe",
-    "location": "Seattle, WA",
-    "country": "United States",
-    "category": "Global Operations",
-    "description": "Who we are About Stripe Stripe, LLC. is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career. What you’ll do Responsibilities Scope, design, build, and maintain APIs, services, and large-scale systems that reliably and efficiently handle billions of money movement requests. Debug and solve critical production issues across services and multiple levels of the stack. Mentor engineers to help them grow. Collaborate with stakeholders across the company to build new features at large-scale, while improving internal engineering standards, tooling, and processes. Collaborate effectively in a distributed and hybrid team, maintaining open communication and strong connections with colleagues. Building out the infrastructure that models and orchestrates all internal cash movement within Stripe to and from users. Who you are Minimum requirements Must have a Bachelor's Degree or foreign equivalent degree in Computer Science, Computer Engineering, or a related field, plus five (5) years of post-bachelors, progressive related work experience in Software Development. In the alternative, the employer is willing to accept a Master's Degree or foreign equivalent degree in Computer Science, Computer Engineering, or a related field, plus three (3) years of related work experience in Software Development. Must also have two (2) years of experience in each of the following: Coding skills in Java, Python, JavaScript, and related languages for building high-performance services; Building and using cloud based services, including AWS and distributed queues; Managed streaming solutions including Kinesis; Performing the full lifecycle of software development including design and implementation, testing, deployment and operational-maintenance; and Database technologies utilizing large scale databases in the cloud, key-value stores, document databases, and distributed streaming or queuing services. Salary: $206,086 - $235,200/yr. This salary range represents the base salary range for the role and any sales commissions/sales bonuses targets, if applicable, would be in addition to the base salary. 40 hrs/week 50% Telecommuting Permitted. Multiple Positions Available. Additional benefits for this role may include: equity, company bonus or sales commissions/bonuses; 401(k) plan; medical, dental, and vision benefits; and wellness stipends. WA85 #LI-DNI",
-    "url": "https://stripe.com/jobs/search?gh_jid=8421091",
-    "source": "Greenhouse:stripe",
-    "posted_date": "2026-11-27T12:11:31-05:00",
-    "deadline": "",
-    "internship": false,
-    "sponsorship_text": "",
-    "score": 0,
-    "score_reasons": [
-      "+15 business / economics context",
-      "+0 visa support unclear",
-      "-25 technical role is a secondary preference",
-      "-10 internship not confirmed",
-      "-25 no clear student / entry-level signal",
-      "Score clamped to 0 (raw -45)"
-    ],
-    "employment_type": ""
-  },
-  {
-    "title": "Software Engineer, Backend",
-    "company": "Stripe",
-    "location": "South San Francisco, CA",
-    "country": "United States",
-    "category": "Global Operations",
-    "description": "Who we are About Stripe Stripe, LLC. is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career. What you’ll do Responsibilities Build large-scale financial data applications using Big Data technologies and distributed systems. Work cross-functionally with multiple organizations which include, but is not limited to: Engineering, Treasury, Finance and Strategy, Data Science, and Accounting. Work on critical systems to provide observability into the company’s financials, with impact over billions of dollars of payment volume. Build a great user experience for internal finance teams. Write complex software to process large datasets and build interactive applications. Leverage past experience with operational excellence, including monitoring, incident handling and debugging, in production environments to ensure application and data pipeline’s health and SLOs, while reducing operational toil via automation. Who you are Minimum requirements Must have a Bachelor's degree or foreign equivalent degree in Computer Science, or a related field, plus three (3) years of related work experience in Software Engineering. Must also have three (3) years of experience in each of the following: Building large-scale software solutions in Ruby, Java, Scala, or Python, and using various testing tools and frameworks, including Minitest, JUnit, or Pytest; Working with NoSQL databases including MongoDB, Cassandra, DynamoDB, Redis, or Elasticsearch; API design and data modeling for scalable software systems; and Debugging production issues across services and multiple levels of the stack leveraging observability tools, including distributed tracing (Datadog, Dynatrace, and Honeycomb), log search (Logscale and Splunk), and metrics dashboards (Grafana and Prometheus). Salary Range: $165,131 - $235,200/yr This salary range represents the base salary range for the role and any sales commissions/sales bonuses targets, if applicable, would be in addition to the base salary. 40 hrs/week 100% Telecommuting permitted. Multiple Positions Available. Additional benefits for this role may include: equity, company bonus or sales commissions/bonuses; 401(k) plan; medical, dental, and vision benefits; and wellness stipends. CA89 #LI-DNI",
-    "url": "https://stripe.com/jobs/search?gh_jid=8421387",
-    "source": "Greenhouse:stripe",
-    "posted_date": "2026-11-27T14:57:35-05:00",
-    "deadline": "",
-    "internship": false,
-    "sponsorship_text": "",
-    "score": 0,
-    "score_reasons": [
-      "+15 business / economics context",
-      "+5 data / analytics skills",
-      "+0 visa support unclear",
-      "-25 technical role is a secondary preference",
-      "-10 internship not confirmed",
-      "-25 no clear student / entry-level signal",
-      "Score clamped to 0 (raw -40)"
-    ],
-    "employment_type": ""
-  },
-  {
     "title": "Software Engineer, Core Technology",
     "company": "Stripe",
     "location": "Bangalore",
@@ -19519,30 +19609,6 @@
       "-25 technical role is a secondary preference",
       "-25 requires 7+ years experience (source wording; verify)",
       "Score clamped to 0 (raw -18)"
-    ],
-    "employment_type": ""
-  },
-  {
-    "title": "Software Engineer, Full Stack Atlas",
-    "company": "Stripe",
-    "location": "South San Francisco, CA",
-    "country": "United States",
-    "category": "Global Operations",
-    "description": "Who we are About Stripe Stripe, LLC. is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career. What you’ll do Responsibilities Design, build, and maintain user-facing experiences, services, APIs, and systems. Make effective tradeoffs that consider business priorities, user experiences, and a sustainable technical foundation. Scrutinize, reason clearly, and make decisions about the technology and architecture choices we make in building these products. Discuss and learn from users and startup founders during their initial company start. Debug production issues across services and multiple levels of the stack. Who you are Minimum requirements Must have a Bachelor's Degree or foreign equivalent degree in Computer Science, Computer Engineering, or a related field, plus two (2) years of related work experience in Software Engineering. Must also have two (2) years of experience in each of the following: Owning full product lifecycle from requirements through production including defining product requirements, designing system architecture, implementing features, running rollouts, and measuring results; Designing APIs, implementing backend and frontend changes, coordinating QA, and deploying with observability and rollback strategies; Designing and executing production rollouts using feature flags and exit/rollback criteria; Translating product hypotheses into experiments and measurable success metrics and analyzing results to drive product decisions; Maintaining backlog in Jira, participating in sprint planning, stand-ups, and retrospectives; Designing and implementing RESTful APIs (JSON), SOAP-based services, and designing API contracts, versioning, and backward compatibility strategies; and Implementing production monitoring, logging, tracing, including: Prometheus, Grafana and set SLOs/SLIs. Salary: $156,800 - $235,200 This salary range represents the base salary range for the role and any sales commissions/sales bonuses targets, if applicable, would be in addition to the base salary. 40 hrs/week 100% Telecommuting permitted. Multiple Positions Available. Additional benefits for this role may include: equity, company bonus or sales commissions/bonuses; 401(k) plan; medical, dental, and vision benefits; and wellness stipends. CA86 #LI-DNI",
-    "url": "https://stripe.com/jobs/search?gh_jid=8421000",
-    "source": "Greenhouse:stripe",
-    "posted_date": "2026-11-27T11:39:02-05:00",
-    "deadline": "",
-    "internship": false,
-    "sponsorship_text": "",
-    "score": 0,
-    "score_reasons": [
-      "+15 business / economics context",
-      "+0 visa support unclear",
-      "-25 technical role is a secondary preference",
-      "-10 internship not confirmed",
-      "-25 no clear student / entry-level signal",
-      "Score clamped to 0 (raw -45)"
     ],
     "employment_type": ""
   },
@@ -19675,35 +19741,10 @@
     "location": "NYC-Privy",
     "country": "",
     "category": "9001 Privy - R&D",
-    "description": "Who we are About Privy Our mission is to make privacy and user ownership the default online. To do so, we build simple, flexible APIs and tools for developers that make it easy to build new products on crypto rails. Privy owns the abstractions and infrastructure layer above wallets, integrating across chains, third-party providers, and Stripe products like Treasury and Link. We get to solve hard technical problems while leveraging Stripe's distribution to reach customers like Ramp, Klarna, Deel, Kraken, Hyperliquid, and Fomo — powering experiences for both mainstream users and crypto natives. Learn more about Privy: Privy and Stripe: Bringing crypto to everyone About the team Engineering at Privy is distinguished by: High urgency: Shipping very small iterations, very fast, to learn very quickly. Product taste: Our customers are developers, and to build effective products for them requires technical knowledge - you will often be \"the PM\". Security mindset: A great portion of our product is trust. While we have a dedicated security team, every engineer brings security to their designs from the start. In practice, we use boring technology like Node, React, and AWS so we can focus our engineering energy entirely on pushing the boundaries of Privy's core product, e.g. through hardware enclaves, multi-region low latency APIs, and blockchain abstractions that are accessible to mainstream developers. What you'll do Design and build the backend systems that power wallets, identity, and onchain infrastructure at scale Create platform primitives and APIs that enable teams across Privy and Stripe to build faster Lead complex technical initiatives across architecture, data, and distributed systems Improve the scalability, reliability, and performance of our core platform Help shape our technical direction through high-leverage engineering work Who you are Minimum requirements Deep experience building and maintaining a production system at scale An understanding of modern API development best practices and design Experience in building data models, managing database migrations and best practices, and infrastructure configuration An ability to thrive in a fast-paced environment A growth mindset, a constant curiosity, and fearlessness to dive into the unknown An ability to write maintainable, well-tested, modular code, but also be pragmatic about moving fast Excellent written and verbal communication skills, including the ability to write clear technical documentation Preferred qualifications Experience in an API-driven business within payments, fintech, or crypto Built or contributed to open-source developer tooling Published work (open source code, talks, blog posts, etc.) Experience working with blockchain protocols and designing or interacting with smart contracts Experience in authentication, identity, or security",
+    "description": "Who we are About Privy Our mission is to make privacy and user ownership the default online. To do so, we build simple, flexible APIs and tools for developers that make it easy to build new products on crypto rails. Privy owns the abstractions and infrastructure layer above wallets, integrating across chains, third-party providers, and Stripe products like Treasury and Link. We get to solve hard technical problems while leveraging Stripe's distribution to reach customers like Ramp, Klarna, Deel, Kraken, Hyperliquid, and Fomo — powering experiences for both mainstream users and crypto natives. About the team Engineering at Privy is distinguished by: High urgency: Shipping very small iterations, very fast, to learn very quickly. Product taste: Our customers are developers, and to build effective products for them requires technical knowledge - you will often be \"the PM\". Security mindset: A great portion of our product is trust. While we have a dedicated security team, every engineer brings security to their designs from the start. In practice, we use boring technology like Node, React, and AWS so we can focus our engineering energy entirely on pushing the boundaries of Privy's core product, e.g. through hardware enclaves, multi-region low latency APIs, and blockchain abstractions that are accessible to mainstream developers. What you'll do Design and build the backend systems that power wallets, identity, and onchain infrastructure at scale Create platform primitives and APIs that enable teams across Privy and Stripe to build faster Lead complex technical initiatives across architecture, data, and distributed systems Improve the scalability, reliability, and performance of our core platform Help shape our technical direction through high-leverage engineering work Who you are Minimum requirements Deep experience building and maintaining a production system at scale An understanding of modern API development best practices and design Experience in building data models, managing database migrations and best practices, and infrastructure configuration An ability to thrive in a fast-paced environment A growth mindset, a constant curiosity, and fearlessness to dive into the unknown An ability to write maintainable, well-tested, modular code, but also be pragmatic about moving fast Excellent written and verbal communication skills, including the ability to write clear technical documentation Preferred qualifications Experience in an API-driven business within payments, fintech, or crypto Built or contributed to open-source developer tooling Published work (open source code, talks, blog posts, etc.) Experience working with blockchain protocols and designing or interacting with smart contracts Experience in authentication, identity, or security",
     "url": "https://stripe.com/jobs/search?gh_jid=7235875",
     "source": "Greenhouse:stripe",
     "posted_date": "2025-09-11T17:19:58-04:00",
-    "deadline": "",
-    "internship": false,
-    "sponsorship_text": "",
-    "score": 0,
-    "score_reasons": [
-      "+15 business / economics context",
-      "+5 data / analytics skills",
-      "+0 visa support unclear",
-      "-25 technical role is a secondary preference",
-      "-10 internship not confirmed",
-      "-25 no clear student / entry-level signal",
-      "Score clamped to 0 (raw -40)"
-    ],
-    "employment_type": ""
-  },
-  {
-    "title": "Software Engineer, Reporting Platform",
-    "company": "Stripe",
-    "location": "New York, NY",
-    "country": "United States",
-    "category": "Global Operations",
-    "description": "Who we are About Stripe Stripe, LLC. is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career. What you’ll do Responsibilities Deliver cutting-edge infrastructure and product platforms that scale to users’ needs, with a focus on reliability and efficiency. Drive the execution of key reporting features for the company, oversee the entire development lifecycle from planning to delivery while maintaining high standards of quality and timely completion. Build APIs that back reporting experiences, and provide a seamless integration between frontend components and backing data stores. Design, develop, and own data pipelines, models, and products that power different teams across the company. Build tools to ensure high-quality data is ingested and served from the Reporting Data Warehouse. Integrate different data stores including: Trino, Pinot, ElasticSearch and transformation layers including: Airflow, that back reporting. Interface with product teams at the company to understand the reporting needs within their products. Communicate with company users to understand how they utilize reporting. Who you are Minimum requirements Must have a Bachelor's degree or foreign equivalent degree in Computer Science, Software Engineering, or a related field, plus two (2) years of related Software Engineering experience. Must also have two (2) years of experience in each of the following: Programming in Java, Ruby, Scala or Spark; Data platforms, including: Data warehouses (Pinot, Trinio, or ElasticSearch), Orchestration systems, (Airflow), and Transformation technologies (Spark or Hadoop); Delivering reporting and analytical experiences to users in web clients; Reviewing data inconsistencies to pinpoint issues and resolve deep-rooted data quality issues; Implementing APIs that power frontend experiences; and Delivering reporting and analytics experience to users. Salary: $190,400 - $285,600/yr. This salary range represents the base salary range for the role and any sales commissions/sales bonuses targets, if applicable, would be in addition to the base salary. 40 hrs/week 50% Telecommuting permitted. Multiple Positions Available. Additional benefits for this role may include: equity, company bonus or sales commissions/bonuses; 401(k) plan; medical, dental, and vision benefits; and wellness stipends. NY90 #LI-DNI",
-    "url": "https://stripe.com/jobs/search?gh_jid=8421367",
-    "source": "Greenhouse:stripe",
-    "posted_date": "2026-11-27T14:44:36-05:00",
     "deadline": "",
     "internship": false,
     "sponsorship_text": "",
