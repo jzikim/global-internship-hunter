@@ -140,7 +140,6 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 32 | Guidepoint | [Client Service Associate (January Start)](https://job-boards.greenhouse.io/guidepoint/jobs/8715999002) | United States | Phoenix, Arizona, United States | Greenhouse:guidepoint |
 | 32 | Guidepoint | [Client Service Healthcare Associate (December 2026 Graduates)](https://job-boards.greenhouse.io/guidepoint/jobs/8715494002) | United States | New York, New York, United States | Greenhouse:guidepoint |
 | 32 | Guidepoint | [Client Service Intern](https://job-boards.greenhouse.io/guidepoint/jobs/8313583002) | Japan | 大阪市, Osaka, Japan; 東京都, Japan | Greenhouse:guidepoint |
-| 32 | Lalamove | [Associate, People Operations](https://jobs.lever.co/lalamove/e1d2c683-5988-4acd-9306-d1cd15a0738a) |  | Dhaka | Lever:lalamove |
 | 32 | Ninja Van | [B2B Sales Insights Intern](https://jobs.lever.co/ninjavan/4fd5e59c-4797-477e-b48e-b2f9e43cd7ae) |  | Subang Jaya, Selangor, Malaysia | Lever:ninjavan |
 | 32 | Ninja Van | [HR - Industrial Relations Intern](https://jobs.lever.co/ninjavan/e2369fbc-b138-45f9-83e1-d0162216b54b) |  | Subang Jaya, Selangor, Malaysia | Lever:ninjavan |
 | 32 | Ninja Van | [Intern - Retail Network Management](https://jobs.lever.co/ninjavan/c0b2b24f-d19d-44ef-b12e-2961009c4aa5) |  | Subang Jaya, Selangor, Malaysia | Lever:ninjavan |
