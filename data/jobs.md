@@ -179,7 +179,6 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 30 | Stripe | [Master's Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8333122) | Canada | Toronto | Greenhouse:stripe |
 | 30 | Stripe | [PhD Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8328664) | Canada | Toronto | Greenhouse:stripe |
 | 27 | Agoda | [\[Tech Cooperative Internship 2027\] Software Engineer in Back End intern (6 months)](https://job-boards.greenhouse.io/agoda/jobs/8416604) | Singapore | Singapore | Greenhouse:agoda |
-| 27 | AlphaSights | [AlphaSights Networking Night (Ho Chi Minh City)](https://www.alphasights.com/careers/open-roles?gh_jid=8352262) |  | Ho Chi Minh City, Viet Nam | Greenhouse:alphasights |
 | 27 | AlphaSights | [Associate (m/w/d), Client Service, German Speaker, 2027](https://www.alphasights.com/careers/open-roles?gh_jid=7942017) |  | Hamburg | Greenhouse:alphasights |
 | 27 | AlphaSights | [Associate (m/w/d), Client Service, Polish Speaker, 2027](https://www.alphasights.com/careers/open-roles?gh_jid=8009590) |  | Hamburg | Greenhouse:alphasights |
 | 27 | AlphaSights | [Associate, Client Service, 2027](https://www.alphasights.com/careers/open-roles?gh_jid=7785340) | United States | New York | Greenhouse:alphasights |
@@ -207,7 +206,6 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 27 | AlphaSights | [Associate, Client Service, Spanish Speaker, 2027](https://www.alphasights.com/careers/open-roles?gh_jid=7960350) | United Kingdom | London | Greenhouse:alphasights |
 | 27 | AlphaSights | [Associate, Client Service, Swedish Speaker, 2027](https://www.alphasights.com/careers/open-roles?gh_jid=7960486) | United Kingdom | London | Greenhouse:alphasights |
 | 27 | AlphaSights | [Associate, Client Service, Thai Speaker, 2027](https://www.alphasights.com/careers/open-roles?gh_jid=8027921) | Hong Kong | Hong Kong | Greenhouse:alphasights |
-| 27 | AlphaSights | [Associate, Client Service, Vietnamese Speaker, 2027](https://www.alphasights.com/careers/open-roles?gh_jid=8027975) | Hong Kong | Hong Kong  | Greenhouse:alphasights |
 | 27 | AlphaSights | [Coordinator, Campus Recruitment](https://www.alphasights.com/careers/open-roles?gh_jid=8179804) | United States | New York | Greenhouse:alphasights |
 | 27 | AlphaSights | [Insight Days Hamburg, German Speaker, March 2027](https://www.alphasights.com/careers/open-roles?gh_jid=8378511) |  | Hamburg | Greenhouse:alphasights |
 | 27 | AlphaSights | [Insight Days, Client Service, 2027](https://www.alphasights.com/careers/open-roles?gh_jid=8352186) | United Kingdom | London | Greenhouse:alphasights |
@@ -405,6 +403,7 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 2 | Stripe | [Software Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8130807) |  | Bucharest | Greenhouse:stripe |
 | 2 | Stripe | [Software Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8130867) | United Kingdom | London | Greenhouse:stripe |
 | 2 | Stripe | [Software Engineer, New Grad](https://stripe.com/jobs/search?gh_jid=8128744) | United States | San Francisco, Seattle, New York | Greenhouse:stripe |
+| 2 | Stripe | [Software Engineer, New Grad](https://stripe.com/jobs/search?gh_jid=8130876) | India | Bangalore | Greenhouse:stripe |
 | 2 | Stripe | [Software Engineer, New Grad](https://stripe.com/jobs/search?gh_jid=8130881) | Ireland | Dublin | Greenhouse:stripe |
 | 2 | Stripe | [Software Engineer, New Grad](https://stripe.com/jobs/search?gh_jid=8130922) |  | Bucharest | Greenhouse:stripe |
 | 2 | Stripe | [Software Engineer, New Grad](https://stripe.com/jobs/search?gh_jid=8130930) | United Kingdom | London | Greenhouse:stripe |
