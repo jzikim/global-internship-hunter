@@ -396,29 +396,6 @@
     "employment_type": ""
   },
   {
-    "title": "2027 Data Science Intern",
-    "company": "Schonfeld",
-    "location": "New York, New York, United States",
-    "country": "United States",
-    "category": "Internship",
-    "description": "The Role We are excited to offer an internship opportunity for a talented student to join the data science team at Schonfeld. The data science team is responsible for creating Schonfeld's proprietary curated and feature datasets, conducting data analytics and research, and ultimately add value to various investment strategies. What You’ll Do As a data scientist, you will work closely with the engineering teams to optimize data ingestion pipelines, ensuring high-quality data input. You will also collaborate with portfolio manager teams to extract insights from data and systematically generate features or signals that feed into the alpha generation process. Additionally, you will develop domain expertise across various financial asset classes and datasets, produce curated datasets to standardize research, conduct quantitative analysis to generate ideas and validate hypothesis through backtesting. The ideal candidate will possess both a passion for data science disciplines and a strong interest in financial markets. What You’ll Bring What you need: Knowledge of Python, SQL, or other programming languages Proficiency with statistical and machine learning packages for quantitative analysis Experience researching and analyzing financial datasets Attention to detail and strong communication skills Degree in quantitative field such as computer science, data science or financial engineering We’d love if you had: Strong passion for financial markets and related datasets Knowledge of deep learning models Familiarity with AI tools to accelerate work, with a focus on adding analysis and insight Experience with any of the following technologies: Spark, Kafka, Docker, Airflow Knowledge of financial asset classes such as equity, futures, and fixed Income Our Internship Kick-start your career in finance with the Schonfeld Summer Internship! Over the course of 10 action-packed weeks, you will have the opportunity to build solutions that tackle real-world challenges and leave a lasting impact on the firm. As an intern, you’ll join a close-knit team that is ready to support your growth and accelerate your career. We will pair you with a dedicated manager and a mentor who’ll guide your development over the course of the internship and beyond. Throughout the program, you will have the chance to connect with senior leaders through a series of learning sessions, attend hands-on skills workshops, network at social events and get a behind-the-scenes look at how various functions power the firm. We’ll empower you to bring your ideas to life and make an impact. Who We Are Schonfeld is a global multi-manager hedge fund that strives to deliver industry-leading risk-adjusted returns for our investors. We leverage both internal and external portfolio manager teams around the world, seeking to capitalize on inefficiencies and opportunities within the markets. We draw from decades of experience and a significant investment in proprietary technology, infrastructure and risk analytics to invest across four main strategies: Quant, Tactical, Fundamental Equity and Discretionary Macro & Fixed Income. Our Culture At Schonfeld, we’ll invest in you. Attracting and retaining top talent is at the heart of what we do, because we believe that exceptional outcomes begin with exceptional people. We foster a culture where talent is empowered to continually learn, innovate and pursue ambitious goals. We are teamwork-oriented, collaborative and encourage ideas—at all levels—to be shared. As an organization committed to investing in our people, we provide learning and educational offerings and opportunities to make an impact. We encourage community through internal networks, external partnerships and service initiatives that promote inclusion and purpose beyond the firm’s walls. The annual base pay for this role is expected to be between $100,000 and $110,000 which will be prorated based on internship start and end date. The expected base pay range is based on information at the time this post was generated. Actual compensation for the successful candidate will be determined based on a variety of factors such as skills, qualifications and experience and level of education.",
-    "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8171692",
-    "source": "Greenhouse:schonfeld",
-    "posted_date": "2026-09-04T12:42:57-04:00",
-    "deadline": "",
-    "internship": true,
-    "sponsorship_text": "",
-    "score": 75,
-    "score_reasons": [
-      "+40 preferred role: data science",
-      "+15 summer internship",
-      "+15 business / economics context",
-      "+5 data / analytics skills",
-      "+0 visa support unclear"
-    ],
-    "employment_type": ""
-  },
-  {
     "title": "Data Analyst, Intern",
     "company": "Stripe",
     "location": "New York, Seattle, South San Francisco HQ",
@@ -1674,6 +1651,31 @@
     "employment_type": ""
   },
   {
+    "title": "Product Designer, Revenue",
+    "company": "Stripe",
+    "location": "US / Canada",
+    "country": "Canada; United States",
+    "category": "8811 Product Design",
+    "description": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career. About the team Product Designers at Stripe are strategic partners to Engineering and Product Management. Together, we define user-facing experiences, then translate that thinking into complete products that can be tested, shipped, and refined. We’re responsible for creating powerful, well-crafted, beautiful products that users love and are eager to recommend to others. Stripe Invoicing helps businesses get paid faster and spend less time on manual work. Businesses can create and send invoices in minutes from the Stripe Dashboard or automate invoicing through the API. They can track what’s outstanding, send automatic reminders, and reconcile payments. Their customers can review what they owe and pay online on a Stripe-hosted invoice page. We design for businesses sending their first invoice and finance teams managing collections across markets. In both cases, an invoice is more than a request for payment: it reflects what a business and its customer agreed to. As software takes on more of the work, our job is to make invoicing easier while preserving that shared understanding. Both sides should know what changed, why it changed, and when they need to step in. Protecting that trust matters as much as helping businesses get paid faster. What you’ll do As a Product Designer on the Invoicing team, you’ll design for both the business sending an invoice and the customer paying it. Your work will span the Stripe Dashboard and the customer-facing invoice experience. You’ll partner with Product and Engineering to make routine tasks faster and bring clarity to more complex workflows, from following up on overdue invoices to matching payments to the right invoice. Responsibilities Own design for Invoicing projects, from defining the problem and exploring ideas through launch and iteration. Design workflows that help businesses create and send accurate invoices, see what’s been paid, and prioritize overdue balances. Make invoices easy to pay by helping customers understand what they owe, when it’s due, and which payment options are available. Use research, product data, and prototypes to test assumptions and guide decisions. Work with designers across Stripe to make related workflows feel consistent, and partner closely with engineers through implementation. Share work early, explain your design decisions and trade-offs, and use feedback to improve the work. Who you are We’re looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement. Minimum requirements Have 6+ years of relevant product design experience at a technology, product-driven company. A portfolio of shipped product work that demonstrates strong interaction and visual design and shows how your decisions addressed user needs. Experience simplifying complex workflows while preserving the information and control users need. Experience owning design from problem definition through launch in partnership with product managers and engineers. Ability to make progress when requirements are still taking shape and communicate your decisions through flows, prototypes, and clear rationale. Experience designing within an established design system and working closely with engineers to deliver accessible experiences. Preferred qualifications Experience designing for billing, invoicing, payments, accounting, or other business operations. Experience designing workflows that vary across markets or need to handle complex global states and exceptions.",
+    "url": "https://stripe.com/jobs/search?gh_jid=8448104",
+    "source": "Greenhouse:stripe",
+    "posted_date": "2026-12-08T14:43:53-05:00",
+    "deadline": "",
+    "internship": false,
+    "sponsorship_text": "",
+    "score": 45,
+    "score_reasons": [
+      "+40 preferred role: product",
+      "+20 preferred country (no city weighting)",
+      "+15 business / economics context",
+      "+5 data / analytics skills",
+      "+0 visa support unclear",
+      "-10 internship not confirmed",
+      "-25 no clear student / entry-level signal"
+    ],
+    "employment_type": ""
+  },
+  {
     "title": "Product Integration Reliability Engineer, Money Management",
     "company": "Stripe",
     "location": "Toronto",
@@ -1806,6 +1808,30 @@
     "url": "https://stripe.com/jobs/search?gh_jid=7980578",
     "source": "Greenhouse:stripe",
     "posted_date": "2026-06-04T14:34:56-04:00",
+    "deadline": "",
+    "internship": false,
+    "sponsorship_text": "",
+    "score": 40,
+    "score_reasons": [
+      "+40 preferred role: product",
+      "+20 preferred country (no city weighting)",
+      "+15 business / economics context",
+      "+0 visa support unclear",
+      "-10 internship not confirmed",
+      "-25 no clear student / entry-level signal"
+    ],
+    "employment_type": ""
+  },
+  {
+    "title": "Product Designer, Design AI",
+    "company": "Stripe",
+    "location": "US / Canada",
+    "country": "Canada; United States",
+    "category": "8811 Product Design",
+    "description": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career. About the team Design AI builds tools that help Stripe designers explore ideas, build prototypes, and improve the products they ship. We work with designers and engineers across Stripe to find where AI makes the work better, then turn the experiments that prove useful into tools people can use every day. What you’ll do You’ll design AI-powered tools for people who design and build products at Stripe. You might make it easier to turn an idea into a working prototype, or design how someone reviews and edits a change an AI tool suggests. You’ll bring strong visual and interaction design to workflows that can be complex or unpredictable, making it clear what happened, what needs attention, and what the user can do next. Responsibilities Own the design of a workflow or feature from early exploration through implementation and iteration. Turn complex workflows into clear, well-crafted interfaces. Sweat the details of typography, layout, hierarchy, interaction states, and accessibility. Build interactive prototypes to compare directions, test ideas with users, and make design decisions tangible for partners. Work closely with engineers to refine the experience in the browser and carry the design intent through to what ships. Share work early, explain your tradeoffs, and use feedback and observed usage to improve the design. Who you are We’re looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement. Minimum requirements 8+ years of product design experience, with a portfolio that demonstrates strong UX thinking, clear visual craft, and an ability to navigate ambiguity A portfolio of digital product work that shows strong visual UI craft, clear interaction design, and the reasoning behind your decisions. Experience taking a product feature from an open-ended problem through design, testing, and implementation with engineers. Ability to build interactive prototypes that go beyond static screens, using design tools, code, AI-assisted tools, or a combination. Experience using AI tools in your design or prototyping workflow and exercising judgment about what to keep, change, or discard. Ability to communicate design decisions clearly and incorporate feedback without losing sight of the user’s needs. Preferred qualifications Experience designing creative tools, productivity tools, design systems, or other workflow-heavy products. Experience designing interactions that make AI-generated work easy to inspect, edit, or undo. A strength in motion, interaction prototyping, or designing reusable UI patterns.",
+    "url": "https://stripe.com/jobs/search?gh_jid=8464591",
+    "source": "Greenhouse:stripe",
+    "posted_date": "2026-12-08T15:11:12-05:00",
     "deadline": "",
     "internship": false,
     "sponsorship_text": "",
@@ -4601,7 +4627,7 @@
     "location": "Hamburg",
     "country": "",
     "category": "Client Service",
-    "description": "Location: Hamburg Start date & duration: September 2027 for 6 months Looking for an internship with commercial frontline responsibility and the opportunity to work on live client projects? Do you seek to have immediate personal impact? If so, our Client Service Internship program is the right choice for you. Consider the Client Service Internship program if: You thrive in a fast-paced, results-oriented environment. You possess a client-first mindset. You excel under pressure and enjoy using tech-enabled workflows to meet tight deadlines. You are gritty, resilient and ready to roll up your sleeves to make things happen. You enjoy the opportunity to regularly upskill on new tools and workflows, including those powered by AI, to improve your professional output. A day in the life of a Client Service Intern As an intern in the Client Service team, you’ll be the link between our clients and the expert knowledge they seek. Throughout your workday, you’ll work on multiple projects from investors, strategists and dealmakers at top-tier client organizations seeking expert insights to inform their decision-making. This is a communications-intense frontline role requiring you to multitask across parallel workstreams. Your responsibilities will include: Owning end-to-end client-expert communications , spending a significant part of your day on the phone screening and negotiating with relevant experts to position the best possible matches for your clients’ requests. Leveraging AI-powered sourcing tools to map complex industry value chains and identify and engage with relevant experts. Understanding the project and market context and the legal and regulatory environment in which your clients and experts operate. Ensuring success for our Client Service Interns means: Giving you an introduction to the business world without being pigeonholed into any one industry or profession. Helping you develop transferable commercial and client management skills spanning professional communications, negotiation, persuasion, project and time management. Providing you with a mentor, dedicated time with senior leadership , and the opportunity to deliver a business-related project to our co-founder and Region Head. Opportunity to receive a full-time employment offer to return post-graduation. Learn more about our commercial career paths here. A unique training curriculum and intense on-the-job coaching , helping you develop highly transferable commercial and managerial skills. An inspiring, high-energy, merit-based environment with ambitious peers. Requirements Currently pursuing a Bachelor's or Master's degree or doing a gap year Available to undertake a six month internship starting in September 2027 Internship or working student experience along with extracurricular achievement throughout school and/or university is highly valued Experience evidencing an interest in business A self-starter mindset: enthusiasm, drive for success, strong initiative as well as excellent communication skills Fluent written and verbal English and German skills at C1 level or above is required; experience living or working abroad is desired Compensation and benefits 30.000€ annual base salary (pro rated for six months) plus commission based on performance 28 vacation days per year Pension plan from Signal Iduna Germany Our fast-growing office, right across the Elbphilharmonie, has a special flair: with around 60 employees, we’re at the size where everyone knows each other and appreciates working together (Monday to Thursday in the office, Fridays home office) Monthly team events, free breakfast and snacks, subsidy for local public transport and lunch, iPhone and MacBook Pro complete our modern, professional working atmosphere.",
+    "description": "Location: Hamburg Start date & duration: September 2027 for 6 months Looking for an internship with commercial frontline responsibility and the opportunity to work on live client projects? Do you seek to have immediate personal impact? If so, our Client Service Internship program is the right choice for you. Consider the Client Service Internship program if: You thrive in a fast-paced, results-oriented environment. You possess a client-first mindset. You excel under pressure and enjoy using tech-enabled workflows to meet tight deadlines. You are gritty, resilient and ready to roll up your sleeves to make things happen. You enjoy the opportunity to regularly upskill on new tools and workflows, including those powered by AI, to improve your professional output. A day in the life of a Client Service Intern As an intern in the Client Service team, you’ll be the link between our clients and the expert knowledge they seek. Throughout your workday, you’ll work on multiple projects from investors, strategists and dealmakers at top-tier client organizations seeking expert insights to inform their decision-making. This is a communications-intense frontline role requiring you to multitask across parallel workstreams. Your responsibilities will include: Owning end-to-end client-expert communications , spending a significant part of your day on the phone screening and negotiating with relevant experts to position the best possible matches for your clients’ requests. Leveraging AI-powered sourcing tools to map complex industry value chains and identify and engage with relevant experts. Understanding the project and market context and the legal and regulatory environment in which your clients and experts operate. Ensuring success for our Client Service Interns means: Giving you an introduction to the business world without being pigeonholed into any one industry or profession. Helping you develop transferable commercial and client management skills spanning professional communications, negotiation, persuasion, project and time management. Providing you with a mentor, dedicated time with senior leadership , and the opportunity to deliver a business-related project to our co-founder and Region Head. Opportunity to receive a full-time employment offer to return post-graduation. Learn more about our commercial career paths here. A unique training curriculum and intense on-the-job coaching , helping you develop highly transferable commercial and managerial skills. An inspiring, high-energy, merit-based environment with ambitious peers. Requirements Currently pursuing a Bachelor's or Master's degree or doing a gap year Available to undertake a six month internship starting in September 2027 Internship or working student experience along with extracurricular achievement throughout school and/or university is highly valued Experience evidencing an interest in business A self-starter mindset: enthusiasm, drive for success, strong initiative as well as excellent communication skills Fluent written and verbal English and German skills at C1 level or above is required; experience living or working abroad is desired Compensation and benefits 2.600€ monthly base salary plus commission based on performance 28 vacation days per year Pension plan from Signal Iduna Germany Our fast-growing office, right across the Elbphilharmonie, has a special flair: with around 60 employees, we’re at the size where everyone knows each other and appreciates working together (Monday to Thursday in the office, Fridays home office) Monthly team events, free breakfast and snacks, subsidy for local public transport and lunch, iPhone and MacBook Pro complete our modern, professional working atmosphere.",
     "url": "https://www.alphasights.com/careers/open-roles?gh_jid=8074520",
     "source": "Greenhouse:alphasights",
     "posted_date": "2026-07-20T10:19:30-04:00",
@@ -7384,31 +7410,6 @@
     "employment_type": ""
   },
   {
-    "title": "Data Scientist, Fraud",
-    "company": "Stripe",
-    "location": "Toronto",
-    "country": "Canada",
-    "category": "7112 Data Science",
-    "description": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world's largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career. About the team Our Data Science team partners deeply with teams across Stripe to ensure that our users, our products, and our business have the models, data products, and insights needed to make decisions and grow responsibly. We're looking for data scientists with a passion for analyzing data, building machine learning and statistical models, and running experiments to drive impact. Our Fraud, Losses, and Financial Crime Data Science team builds the models and data products that protect Stripe and its users from fraud, account takeover, and financial crime. We own the full fraud and loss modeling stack - from account takeover detection and card fraud classification to merchant-level loss estimation, unsupervised anomaly detection, and financial crime risk modeling. We partner with Fraud Engineering, Financial Crimes Engineering, and Risk Operations to bring these systems into production and ensure they have measurable impact on Stripe's financial integrity and user trust. What you'll do We're looking for a Data Scientist to join the Fraud Data Science team. In this role, you'll build and improve the models that power Stripe's fraud detection and loss management systems. You'll work closely with Fraud Engineering and Risk Operations to move models from research to production, and you'll use data to surface insights that shape fraud strategy across the business. Data scientists on this team apply supervised and unsupervised machine learning, statistical modeling, causal inference, optimization, and experimentation to some of the most consequential risk problems in global payments. Who you are We're looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement. Minimum requirements PhD with 1-3 years, MS or MA with 2-6 years, or BS or BA with 4-8 years of data science or quantitative modeling experience Experience with Fraud, Risk or Financial Crimes Proficiency in SQL and a computing language such as Python or R Experience in working with cross-functional teams to deliver results Ability to communicate results clearly and a focus on driving impact A demonstrated ability to manage and deliver on multiple projects with a high attention to detail Strong business acumen and experience in synthesizing complex analyses into actionable recommendations Proficiency with AI tools to accelerate model development, analysis, and coding Preferred qualifications Strong knowledge and hands-on experience in several of the following areas: machine learning, statistics, optimization, causal inference, and experimentation Experience deploying models in production and adjusting model thresholds to improve performance Experience designing, running, and analyzing complex experiments or leveraging causal inference designs A builder's mindset with a willingness to question assumptions and conventional wisdom Experience with distributed tools such as Spark, Hadoop, etc. A PhD or MS in a quantitative field (e.g., Statistics, Engineering, Mathematics, Economics, Quantitative Finance, Sciences, Operations Research)",
-    "url": "https://stripe.com/jobs/search?gh_jid=8113100",
-    "source": "Greenhouse:stripe",
-    "posted_date": "2026-08-06T16:31:14-04:00",
-    "deadline": "",
-    "internship": false,
-    "sponsorship_text": "",
-    "score": 21,
-    "score_reasons": [
-      "+16 relevant department; role uncertain",
-      "+20 preferred country (no city weighting)",
-      "+15 business / economics context",
-      "+5 data / analytics skills",
-      "+0 visa support unclear",
-      "-10 internship not confirmed",
-      "-25 no clear student / entry-level signal"
-    ],
-    "employment_type": ""
-  },
-  {
     "title": "Data Scientist, FX Quantitative Research",
     "company": "Stripe",
     "location": "Toronto",
@@ -8819,30 +8820,6 @@
     "employment_type": ""
   },
   {
-    "title": "Technical Support Engineer, Metronome",
-    "company": "Stripe",
-    "location": "Singapore",
-    "country": "Singapore",
-    "category": "9014 Metronome - R&D",
-    "description": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career. About the team Metronome, now part of Stripe, is the leading usage-based billing platform built for modern software companies. With Metronome, companies can launch products faster, offer any pricing model, and streamline finance workflows without writing code. Our platform computes millions of invoices per billing period and is scaling rapidly to accommodate new customers, saving them hours of development time and manual invoicing and enabling them to use consumption data to better serve their customers. Our customers love our product and approach, and we’re humbled to work with amazing companies like OpenAI, NVIDIA, Confluent, and Anthropic. What you’ll do As a member of our technical support engineering team, you will be on the front lines providing world-class customer service. As part of our engineering organization, you will become an expert on our product and partner closely with Metronome's engineers, customer success, solutions architecture, and growth teams, as well as our customers' developers. Your primary responsibilities will include handling customer escalations through our ticketing system, using internal observability tools to diagnose and scope customer-facing issues, collaborating directly with customers via Slack and other channels, and developing internal tools and documentation to improve the support experience. Since we view every support escalation as an opportunity to learn, both as individuals and as a company, you will play a critical role in providing feedback to our product team on common challenges and influencing our product roadmap. Through your interactions with individual customers, you will help improve our product for everyone. Your work will play a crucial role in ensuring our customers' success and the continued effectiveness of their integration with Metronome. Responsibilities Provide technical guidance to customers’ developers on best practices for integrating with our APIs and utilizing our functionality. Troubleshoot any issues that arise from customers and diagnose any blockers. Escalate issues with customer context to the engineering team. Develop internal tools to automate customer workflows that are currently unavailable in our product. Provide feedback on recurring patterns and advocate for addressing feature gaps in the product. Design and assist in implementing a comprehensive knowledge base to assist customers with using our product. Who you are We're looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement. Minimum requirements 2+ years of work experience in a B2B customer-facing technical support organization or in engineering Experience working closely with engineering teams and providing technical feedback on customer issues Ability to debug and triage bugs and escalations from customers Can communicate technical capabilities of the product to customers Experience writing scripts or internal tools using APIs, and functional knowledge of SQL Strong written and verbal communication skills, with the ability to break down complex technical concepts clearly A mindset of customer empathy and ability to solve challenging problems Preferred qualifications Experience as an early or founding member of a support team, including building processes from scratch Startup experience and familiarity with scaling a support team Programming experience in one or more of Typescript, Python, or Ruby You have worked on modern enterprise software which is business critical Experience creating knowledge base articles and internal documentation Familiarity with at least one ticketing system, such as Pylon, Zendesk, Front, or similar",
-    "url": "https://stripe.com/jobs/search?gh_jid=8171220",
-    "source": "Greenhouse:stripe",
-    "posted_date": "2026-09-17T12:36:21-04:00",
-    "deadline": "",
-    "internship": false,
-    "sponsorship_text": "",
-    "score": 5,
-    "score_reasons": [
-      "+20 preferred country (no city weighting)",
-      "+15 business / economics context",
-      "+5 data / analytics skills",
-      "+0 visa support unclear",
-      "-10 internship not confirmed",
-      "-25 no clear student / entry-level signal"
-    ],
-    "employment_type": ""
-  },
-  {
     "title": "Salesforce Engineer",
     "company": "Xendit",
     "location": "Singapore, Singapore",
@@ -8936,6 +8913,29 @@
     "employment_type": ""
   },
   {
+    "title": "Specialist, Supply Operation (5-month contract) - Bangkok based",
+    "company": "Agoda",
+    "location": "Bangkok, Thailand",
+    "country": "",
+    "category": "Supply",
+    "description": "About Agoda At Agoda, we bridge the world through travel. Our story began in 2005, when two lifelong friends and entrepreneurs, driven by their passion for travel, launched Agoda to make it easier for everyone to explore the world. Today, we are part of Booking Holdings [NASDAQ: BKNG], with a diverse team of over 7,000 people from 90 countries, working together in offices around the globe. Every day, we connect people to destinations and experiences, with our great deals across our millions of hotels and holiday properties, flights, and experiences worldwide. No two days are the same at Agoda. Data and technology are at the heart of our culture, fueling our curiosity and innovation. If you’re ready to begin your best journey and help build travel for the world, join us. Get to Know our Team: One Supply is a team of creative entrepreneurs which design tailored business and product solutions for our partners and help them generate incremental value. Members of our team are empowered and supported to grow their market(s) or accounts. We develop win-win relationships and leverage Agoda’s unique accommodations portfolio and tech solutions to bring our partners the advantages they seek. Utilizing our strong brand and resources, we roll out new products to increase the visibility of Agoda, introduce more travelers to our great products and services and deliver significant revenues to the overall business. In this Role, you'll get to: Build, support, and optimize the backend office tools the Supply team uses to intake, route, handle, and report operational work Identify and resolve operational issues — and turn recurring ones into lasting process or tool fixes Optimize workflows and collaboration - work closely with Supply, Operation, Support teams, and other cross functional departments to improve how work moves between teams and markets Design and develop reporting, lists, and workflows for internal use (Power Apps, Power Automate, SQL, Python where needed) Share and seek out best practices and knowledge Drive end-to-end project initiatives – run your own strategic operational initiatives from initial idea through final launch, taking complete ownership of outcomes, timelines and stakeholder management What You’ll Need To Succeed: Excellent problem solving and prioritization skills — you can take a messy SOP and turn it into a highly structured, scalable and automated working tool Strong numerical and analytical skills; comfortable with hotel, booking, payment, and performance data Ability to communicate technical concepts and operational requirements clearly with multiple and varied stakeholders across the business Adaptable to new technologies and a quick learner (low-code and code) Professional “get it done” attitude and work ethic, highly disciplined work habits Strong attention to detail, especially on mapping workflow routing, status, and edge cases Energetic and driven personality who is motivated by and adapts well to rapid business and product changes Creative and innovative with a mindset for continuous improvement, always seeking creative and innovative ways to solve operational challenges. New graduates with relevant skills and experience are welcome It’s great if you have: Experience using SQL Hands-on Power Apps and Power Automate Python for data cleaning, automation, and report generation Understanding of APIs or data integration Comfort using data visualization tools such as Superset, Tableau, Power BI, or Excel charts Experience owning a live internal tool or operational workflow Please review our Hiring Process Guidelines before your interview — click here to learn how interviewing at Agoda works. Discover more about working at Agoda Agoda Careers https://careersatagoda.com Facebook https://www.facebook.com/agodacareers/ LinkedIn https://www.linkedin.com/company/agoda YouTube https://www.youtube.com/agodalife Equal Opportunity Employer At Agoda, we pride ourselves on being a company represented by people of all different backgrounds and orientations. We prioritize attracting diverse talent and cultivating an inclusive environment that encourages collaboration and innovation. Employment at Agoda is based solely on a person’s merit and qualifications. We are committed to providing equal employment opportunity regardless of sex, age, race, color, national origin, religion, marital status, pregnancy, sexual orientation, gender identity, disability, citizenship, veteran or military status, and other legally protected characteristics. We will keep your application on file so that we can consider you for future vacancies and you can always ask to have your details removed from the file. For more details please read our privacy policy . Disclaimer We do not accept any terms or conditions, nor do we recognize any agency’s representation of a candidate, from unsolicited third-party or agency submissions. If we receive unsolicited or speculative CVs, we reserve the right to contact and hire the candidate directly without any obligation to pay a recruitment fee.",
+    "url": "https://job-boards.greenhouse.io/agoda/jobs/8436960",
+    "source": "Greenhouse:agoda",
+    "posted_date": "2026-12-08T03:39:09-05:00",
+    "deadline": "",
+    "internship": false,
+    "sponsorship_text": "",
+    "score": 2,
+    "score_reasons": [
+      "+12 student / early-career signal: new graduates",
+      "+15 business / economics context",
+      "+5 data / analytics skills",
+      "+0 visa support unclear",
+      "-30 senior/manager role"
+    ],
+    "employment_type": ""
+  },
+  {
     "title": "Academy Senior Recruiter",
     "company": "Point72",
     "location": "New York, NY",
@@ -8955,6 +8955,28 @@
       "+5 data / analytics skills",
       "+0 visa support unclear",
       "-30 senior/manager role"
+    ],
+    "employment_type": ""
+  },
+  {
+    "title": "Software Engineer, Differentiated Onboarding",
+    "company": "Stripe",
+    "location": "Dublin",
+    "country": "Ireland",
+    "category": "8216 Risk Onboarding and Trusted Users",
+    "description": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world's largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career. About the team The Risk Engineering organization develops products that minimize financial and regulatory risks while ensuring a seamless user experience, thereby safeguarding Stripe's brand and financial stability. The Differentiated Onboarding team helps organizations with complex onboarding needs get enabled and stay enabled on Stripe. Our users include large enterprises, public companies, government entities, and businesses that run many Stripe accounts across multiple countries. Their structures and obligations rarely fit a standard self-serve flow, and many of them work with Stripe’s account teams to get started. We build the experiences, APIs, and backend systems that get these organizations live quickly and compliantly. That includes onboarding flows designed for public companies and government entities, ways to reuse verified business and representative information across accounts, onboarding plans that adapt requirements to a user’s risk profile, and tools that help Stripe’s account and support teams resolve exceptions. Our goal is to make onboarding for complex organizations faster and more predictable in every market, with fewer manual steps for users and for Stripe. What you'll do We're looking for software engineers who are interested in building software services and platforms that impact thousands of employees and millions of Stripe users, regardless of whether they're an end user, developer, or partner. Responsibilities Work with a wide range of systems, processes, and technologies to own and solve problems from end-to-end Work closely with engineers, designers, and product managers to build new features and products Uphold our high engineering standards and bring consistency to the many codebases and processes you encounter Build elegant APIs and user experiences that enable merchants to run and scale their businesses on top of Stripe Contribute to the design and architecture of the next generation of Stripe's infrastructure, to meet the high-growth needs of our company and customers for years to come Who you are We're looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement. Minimum requirements 2 – 6 years of industry software engineering experience (does not include internships or co-ops) You work effectively across the stack from top to bottom, comfortably navigating codebases with different languages and tools You're equally comfortable shipping user-facing experiences as you are writing custom queries to analyze experiment results Strong coding skills in any programming language (we understand new languages can be learned on the job, so our interview process is language-agnostic) Strong collaboration skills, with the ability to work across workstreams within your team and contribute to your peers' success Ability to thrive on a high level of autonomy and responsibility, and think of yourself as entrepreneurial Interest in working as a generalist across varying technologies and stacks to solve problems and delight both internal and external users Preferred qualifications Experience working in high-growth teams similar to Stripe Experience building financial systems or tools for financial experts",
+    "url": "https://stripe.com/jobs/search?gh_jid=8419657",
+    "source": "Greenhouse:stripe",
+    "posted_date": "2026-12-08T12:54:24-05:00",
+    "deadline": "",
+    "internship": false,
+    "sponsorship_text": "",
+    "score": 2,
+    "score_reasons": [
+      "+12 student / early-career signal: internships",
+      "+15 business / economics context",
+      "+0 visa support unclear",
+      "-25 technical role is a secondary preference"
     ],
     "employment_type": ""
   },
@@ -9078,28 +9100,6 @@
     "url": "https://stripe.com/jobs/search?gh_jid=8130922",
     "source": "Greenhouse:stripe",
     "posted_date": "2026-08-31T19:03:34-04:00",
-    "deadline": "",
-    "internship": false,
-    "sponsorship_text": "",
-    "score": 2,
-    "score_reasons": [
-      "+12 student / early-career signal: new grad, internship, internships",
-      "+15 business / economics context",
-      "+0 visa support unclear",
-      "-25 technical role is a secondary preference"
-    ],
-    "employment_type": ""
-  },
-  {
-    "title": "Software Engineer, New Grad",
-    "company": "Stripe",
-    "location": "London",
-    "country": "United Kingdom",
-    "category": "5112 General University",
-    "description": "Who we are About Stripe Stripe is a technology company focused on improving the conditions for economic growth and prosperity. We build programmable financial infrastructure, rethinking from first principles how financial services should work, to make it easier and cheaper for any business to start and scale. More than 10 million businesses build on Stripe, spanning the economic frontier—from solo founders to established enterprises—united by a practical focus on growth. The most ambitious companies in the world use Stripe as core infrastructure to grow faster. They process trillions of dollars a year on Stripe, equivalent to around 1.6% of global GDP. While economic growth makes everyone better off, open markets also enable greater variety. When any business can easily serve a global customer base, the quality and diversity of products in the world increase, and craft and creativity are unleashed into the smallest niches. Our own growth is wholly contingent on the success of the businesses building on Stripe. We therefore invest back into our technology at an unusual rate. We make upgrades to our products every single day to deliver compounding gains to our customers. We maintain some of the most reliable APIs on the internet. We build entirely new pieces of financial infrastructure to enable new ideas. And our significant advances in risk and fraud infrastructure over many years are making the internet economy safer and more accessible. Though people at Stripe don’t tend to take themselves seriously, Stripe is a fairly serious place: our customers are depending on us for their livelihoods. We admire ambition, intensity, curiosity, humility, and rigor. The most effective people become knowledgeable about many domains besides their own. Any company is an applied exercise in understanding some aspect of society or the market. In working with so many (especially the new and innovative ones), we think that Stripe is one of the very best places to learn about how the world works. Your role Stripe is large enough that individual products and projects can be rapidly deployed to a meaningful fraction of the world’s businesses, but small enough that individual agency still has outsized impact. Small teams can impact how millions of businesses grow. Right now the global economy is replatforming around AI, creating new opportunities for growth. We’re at the center of this, and we think the best work is still in front of us. To meet this moment, we’re looking for people who move with urgency, like hard problems, and want their work to matter at a time of great change. If that’s you, there’s no better place to build your career. Who you are Ambitious builder: You’re energized by building solutions without clear precedent and solving problems with far-reaching consequences. Successful Stripes are deeply curious, and prefer the joy of discovery to the comfort of certainty. Rigorous thinker: You appreciate that things worth doing are rarely simple. You enjoy working on problems that have never been tackled before. Adaptable problem solver: You adapt quickly and treat obstacles as opportunities. At Stripe we embrace kindness while encouraging Stripes to take measured risks and act boldly, even in the absence of consensus. Minimum requirements A Bachelor’s or Master’s degree in computer science or a directly related field, obtained by summer 2027, or equivalent work experience; New grad candidates should have no more than 18 months of professional experience (excluding internship experience). Experience and familiarity with programming, either through side projects or classwork. We work mostly in Java, Ruby, JavaScript, Scala, and Go. We believe new programming languages can be learned if the fundamentals and general knowledge are present. Experience from either previous internships or working collaboratively on multi-person coding projects (in a university or professional setting). Ability to learn unfamiliar systems and form an understanding of those systems, through independent research and working with a mentor or subject matter experts. Clear written communication skills, with the ability to explain your work to stakeholders, team members, and other Stripes. Ability to leverage AI tools to accelerate development while applying rigorous critical thinking and professional judgement to review, refine, and validate all outputs. Preferred qualifications One or more areas of specialized knowledge (frontend, backend, infrastructure or other technologies) balanced with general skills and knowledge. Experience in code review practices, and an understanding of how to safely update production systems. Familiarity with navigating and managing work in large code bases. Experience leading small projects independently, and contributing to larger projects alongside peers. Ability to operate with high agency in navigating complex technical obstacles independently, knowing precisely when to unblock oneself and when to ask for help.",
-    "url": "https://stripe.com/jobs/search?gh_jid=8130930",
-    "source": "Greenhouse:stripe",
-    "posted_date": "2026-08-31T18:32:53-04:00",
     "deadline": "",
     "internship": false,
     "sponsorship_text": "",
@@ -10955,30 +10955,6 @@
     "employment_type": ""
   },
   {
-    "title": "Transformation Consultant – Corporate & Institutional Banking and Lending",
-    "company": "Capco",
-    "location": "UK - London",
-    "country": "United Kingdom",
-    "category": "Business Consulting",
-    "description": "Transformation Consultant – Corporate & Institutional Banking and Lending Location: London (Hybrid) | Practice Area: Banking | Type: Permanent Shape the future of Corporate & Institutional Banking and Lending by delivering strategic, technology-enabled transformation and measurable client outcomes. The Role Capco is seeking an experienced Transformation Consultant to join our Banking practice in London, specialising in Corporate & Institutional Banking and Lending. You will work with leading financial institutions to address complex strategic challenges, modernise banking operations and deliver high-impact business and technology transformation. Drawing on your industry expertise, you will help clients transform banking products, lending propositions, customer journeys, operating models and technology platforms. Your work will span corporate and commercial lending, transaction banking, trade finance, cash management, credit and front-to-back banking transformation. As a trusted client adviser, you will combine deep domain knowledge with commercial insight, structured problem-solving and constructive challenge to help senior stakeholders make informed decisions and translate strategic ambitions into practical, measurable business outcomes. Depending on your experience, you will lead workstreams or engagements, develop senior client relationships, support and mentor colleagues, and contribute to the continued growth of Capco's Corporate & Institutional Banking and Lending capabilities. What You'll Do Shape and deliver complex business and technology transformation programmes across Corporate & Institutional Banking and Lending, leading workstreams or engagements spanning business, technology, operations, risk, data and regulatory change, with accountability for delivery quality and measurable client outcomes. Partner with senior stakeholders to define strategic priorities, challenge existing approaches and develop executable transformation roadmaps, applying deep industry expertise across corporate and commercial lending, transaction banking, trade finance, cash management, credit, client lifecycle management and front-to-back transformation. Lead the modernisation of lending propositions, operating models, processes and platforms, supporting transformation across loan origination, credit assessment and decisioning, credit approval and underwriting, post-approval operations and servicing, portfolio management and restructuring. Evaluate solution options and delivery trade-offs to improve efficiency, controls, customer experience and business performance. Identify and shape practical AI-enabled transformation opportunities, including Generative AI and Agentic AI applications in credit analysis, lending operations, relationship management, client servicing and operational processes. Help clients progress opportunities from concept to execution, assessing business value, data readiness, technology, process redesign, operating model impacts, risk and controls, while applying responsible AI governance, human oversight and appropriate validation. Build trusted client relationships and lead structured analysis and problem-solving, translating complex challenges into clear recommendations and high-quality deliverables. Mentor junior consultants, support multidisciplinary teams and contribute to practice growth through propositions, proposals, thought leadership and new client opportunities. What We're Looking For Strong experience within Corporate & Institutional Banking and/or Lending, with expertise in one or more areas such as corporate and commercial lending, transaction banking, trade finance, cash management, credit, client lifecycle management or front-to-back banking transformation. Management consulting experience or significant experience delivering complex transformation within a leading bank or financial institution, with a strong understanding of corporate and institutional banking products, processes, operating models and supporting technology. Proven experience delivering business, technology, operational, digital, data or regulatory change within complex banking environments, including leading workstreams, teams or engagements and delivering high-quality outcomes. Excellent analytical, problem-solving and senior stakeholder management skills, with the ability to structure complex challenges, constructively challenge assumptions, influence business and technology stakeholders and translate analysis into clear, actionable recommendations. Strong commercial awareness and a proactive, client-focused consulting mindset, with an interest in identifying opportunities and contributing to practice growth, alongside an understanding of how AI is reshaping banking and lending, including practical use cases, business opportunities, risks and adoption considerations. Bonus Points For Deep expertise in corporate, commercial, syndicated, structured, asset-based or other forms of institutional lending, or experience in transaction banking, cash management, trade and working capital finance or related corporate banking products. Experience delivering loan origination, lending platform, credit or servicing transformation, including knowledge of front-to-back Corporate & Institutional Banking processes and supporting technology platforms. Experience with platform modernisation, cloud adoption, data transformation, intelligent automation or emerging financial technologies, including hands-on exposure to AI-enabled transformation, Generative AI, Agentic AI or AI-supported banking and lending propositions. Knowledge of UK and/or international banking regulation and its implications for Corporate & Institutional Banking, alongside experience working across multi-jurisdictional or global banking transformation programmes. Experience developing propositions, responding to RFPs, supporting sales activity or growing existing client relationships. Why Join Capco Deliver high-impact transformation for leading Corporate & Institutional Banking and Lending organisations Work on some of the most important strategic, operational, and technology challenges facing the banking industry Help clients shape and deliver the next generation of AI-infused banking, credit, and lending capabilities Work in a collaborative, flat, and entrepreneurial consulting culture Access continuous learning, training, and industry certifications Build your consulting career through exposure to senior clients, complex transformation, and opportunities to lead Help shape the future of Corporate & Institutional Banking and Lending Benefits We offer a competitive, people-first benefits package designed to support every aspect of your life: Core Benefits: Discretionary bonus, competitive pension, health insurance, life insurance and critical illness cover. Mental Health: Easy access to CareFirst, Unmind, Aviva consultations, and in-house first aiders. Family-Friendly: Maternity, adoption, shared parental leave, plus paid leave for sickness, pregnancy loss, fertility treatment, menopause, and bereavement. Holiday Flexibility: 5 weeks of annual leave with the option to buy or sell holiday days based on your needs. Continuous Learning: Minimum 40 Hours of Training Annually: Take your pick—workshops, certifications, e-learning—your growth, your way. Also, Business Coach assigned from Day One: Get one-on-one guidance to fast-track your goals and accelerate your development. Healthcare Access: Convenient online GP services. Extra Perks: Gympass (Wellhub), travel insurance, Tastecard, season ticket loans, Cycle to Work, and dental insurance. Inclusion at Capco We’re committed to making our recruitment process accessible and straightforward for everyone. If you need any adjustments at any stage, just let us know – we’ll be happy to help. We value each person’s unique perspective and contribution. At Capco, we believe that being yourself is your greatest strength. Our #BeYourselfAtWork culture encourages individuality and collaboration – a mindset that shapes how we work with clients and each other every day.",
-    "url": "https://job-boards.greenhouse.io/capco/jobs/8303213",
-    "source": "Greenhouse:capco",
-    "posted_date": "2026-10-20T10:19:19-04:00",
-    "deadline": "",
-    "internship": false,
-    "sponsorship_text": "",
-    "score": 1,
-    "score_reasons": [
-      "+16 relevant department; role uncertain",
-      "+15 business / economics context",
-      "+5 data / analytics skills",
-      "+0 visa support unclear",
-      "-10 internship not confirmed",
-      "-25 no clear student / entry-level signal"
-    ],
-    "employment_type": ""
-  },
-  {
     "title": "Ad Creative Strategist (AIGC Creative Producer)",
     "company": "OKX",
     "location": "Hong Kong, Hong Kong SAR",
@@ -11219,6 +11195,30 @@
     "employment_type": ""
   },
   {
+    "title": "Financial Operations Associate",
+    "company": "Xendit",
+    "location": "Bangkok, Thailand",
+    "country": "",
+    "category": "Finance & Fin Auto",
+    "description": "Xendit is an enterprise payments platform powering complex financial operations across Southeast Asia and global markets. We provide a unified API layer combining payment processing, global payouts, localized FX, identity compliance, and fraud protection. As a trusted financial partner backed by top-tier global investors, Xendit processes high-throughput transaction flows for leading global platforms including Meta, Traveloka, ByteDance, Wise, and Grab, building resilient payment infrastructure to drive regional commerce forward. About the Job You are looking for a challenge, eager for a fast-paced startup environment that will push you out of your comfort zone, where learning happens. Most importantly, you’re a problem solver with exquisite attention to detail , unafraid to get technical to understand the root cause of an issue. As a Financial Operations Associate, you will be part of the Financial Operations team responsible for ensuring the seamless flow of funds for the countless transactions happening on the Xendit platform daily. It is a wide ranging role. For example, you can be helping to execute daily operations, designing processes operationally for new products, building relationships with banking partners, working with product and tech teams as we automate recons or operations, and touching base with regional teams as we grow in other regions in Southeast Asia. You will also be owning reconciliations across the entire organisation, driving high impact across the region by ensuring all funds are moving as they should and we have full oversight over all movements. If you can be accurate and detail-oriented under pressure, are always reliable, collaborative, and love the dynamic environment of operations, we want to hear from you. Bonus points for those who love challenging the status quo. Minimum Qualifications Fresh graduate of Management, Accounting, Finance, or a similar course, or 1-3 years of relevant experience in a start-up/fast paced environment or within the payments, fintech, or financial services spaces Excellent verbal and written communication skills in English Working knowledge of Microsoft Office Suite and Google Suite Comfortable dealing with large datasets and data analysis You are detail oriented, can see patterns in data/information or notice when something is amiss Based in Thailand Preferred Qualifications Experience working in or dealing with banks or large financial institutions You have the initiative to continually ask questions and look for answers You have a discerning ability to prioritize workload in line with tight deadlines and work effectively under pressure while maintaining quality work You are a team player and communicate well with internal and external stakeholders You have great ownership mentality and have proven you can push towards a goal by yourself You pick up new skills quickly using a combination of self-exploration and relationship building You are a creative thinker who considers problems from a customer perspective while being pragmatic and solutions oriented when solving them You have fun in learning and always seeking to improve Experience with SQL or visualization tools (e.g. Looker) is nice to have Responsibilities Own & execute Xendit’s day-to-day financial operations and its reconciliations Support Xendit’s daily shift operations, which includes processing customer transactions across the region, liaising with banking partners, executing bank requirements, and coordinating with internal teams to resolve customer issues Be willing and able to work shift on weekends and/or holidays, if assigned/required Conduct and own periodic reconciliations to verify the accuracy of financial transactions for Xendit products across the region, ensuring that all funds are moving as expected and Xendit does not have any exposure or incorrect transactions Support on automating recons across products and the region to ensure no gaps in the process and Xendit is protected against money loss Have the flexibility to move across roles within Finops team depending on business needs Have the opportunity to learn how Xendit operates from the ground up and make a real impact on the future of the organization Coordinate with internal and external stakeholders Solve complex problems by working across partner, product, sales, legal and compliance teams to deliver tailored solutions for our customers Solve for unreconciled transactions by working with product, partners, partnerships and finance to identify and resolve root causes Onboarding new recons, products or regions Understand how our products and services work and be able to create processes to support Xendit’s expansion in Southeast Asia As new products are launched and we expand to new markets, set up and own the reconciliation processes to ensure that at all points, Xendit recons are operating at best in class standards Do whatever it takes to make Xendit succeed",
+    "url": "https://job-boards.greenhouse.io/xendit/jobs/8034311003",
+    "source": "Greenhouse:xendit",
+    "posted_date": "2026-10-20T04:07:34-04:00",
+    "deadline": "",
+    "internship": false,
+    "sponsorship_text": "",
+    "score": 1,
+    "score_reasons": [
+      "+16 relevant department; role uncertain",
+      "+15 business / economics context",
+      "+5 data / analytics skills",
+      "+0 visa support unclear",
+      "-10 internship not confirmed",
+      "-25 no clear student / entry-level signal"
+    ],
+    "employment_type": ""
+  },
+  {
     "title": "FinOps Recons Associate",
     "company": "Xendit",
     "location": "Bangkok, Thailand",
@@ -11267,30 +11267,6 @@
     "employment_type": ""
   },
   {
-    "title": "Financial Risk Analyst",
-    "company": "Adyen",
-    "location": "São Paulo",
-    "country": "",
-    "category": "Merchant Operations",
-    "description": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Financial Risk Analyst As a Financial Risk Analyst located in São Paulo, you will be part of a team of high-performing professionals that evaluates and manages financial risk (i.e. chargebacks) arising from a portfolio of enterprise merchants, as well as assessing the risk of new products. As a member of our team, you will help us scale and innovate our financial risk management framework and processes. You will be working closely with the Commercial, Product and Legal teams while collaborating with some of the biggest merchants processing on the Adyen platform, all with one overarching goal: limiting Adyen’s exposure to credit losses. Our team is highly motivated, extremely innovative, and thrives on shared success. As we operate globally, our team is part of an international team with diverse backgrounds and skill sets. Our ideal new team member has a proven track record of solving problems, is a great communicator with an affinity for technology and a passion for finance. What you’ll be doing: You will work closely with our very diverse merchant portfolio, to assess and analyse their business model and financial health, and provide clear and concise credit risk advice to the Adyen credit risk committee. You will drive continuous improvement of our risk management framework, including policies, tools and processes, to further improve the quality and scalability of our risk management objectives. You will lead projects from beginning to end, and help us to find optimal solutions for our merchants by collaborating with various teams and ensuring we are aligned with our risk management framework. You will share your credit risk knowledge to Product,Legal and Compliance teams to ensure credit risk is properly considered in new commercial product development. You will share Adyen’s approach to credit risk management to merchants, commercial teams, and regulators. Who you are: 1-3 years of working experience in a financial risk environment and a keen interest in business and financial markets. You are an excellent communicator, able to share ideas and collaborate with our merchants, other team members and colleagues across cultures and time zones. You are innovative, with strong problem-solving capabilities and able to define efficient and effective processes and procedures. You are able to lead projects by working closely with different teams and setting clear goals and deadlines. You thrive in an evolving, fast-paced environment, challenging the status-quo with a ‘can-do’ mentality. Payments or Fintech experience is not required, but you must be able to communicate your interest in this space. Strong data and analytic skills, which you capitalize to improve our risk management framework such as experience in: SQL, Python, R is not required but considered a strong plus. You have strong communication skills (fluent in English). Our Diversity, Equity and Inclusion commitments Our unique approach is a product of our diverse perspectives. This diversity of backgrounds and cultures is essential in helping us maintain our momentum. Our business and technical challenges are unique, and we need as many different voices as possible to join us in solving them - voices like yours. No matter who you are or where you’re from, we welcome you to be your true self at Adyen. Studies show that women and members of underrepresented communities apply for jobs only if they meet 100% of the qualifications. Does this sound like you? If so, Adyen encourages you to reconsider and apply. We look forward to your application! What’s next? Ensuring a smooth and enjoyable candidate experience is critical for us. We aim to get back to you regarding your application within 5 business days. Our interview process tends to take about 4 weeks to complete, but may fluctuate depending on the role. Learn more about our hiring process here . Don’t be afraid to let us know if you need more flexibility. This role is based in our São Paulo office. We are an office-first company and value in-person collaboration; we do not offer remote-only roles.",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/7842667",
-    "source": "Greenhouse:adyen",
-    "posted_date": "2026-04-22T11:01:24-04:00",
-    "deadline": "",
-    "internship": false,
-    "sponsorship_text": "",
-    "score": 0,
-    "score_reasons": [
-      "+15 business / economics context",
-      "+5 data / analytics skills",
-      "+0 visa support unclear",
-      "-10 internship not confirmed",
-      "-25 no clear student / entry-level signal",
-      "Score clamped to 0 (raw -15)"
-    ],
-    "employment_type": ""
-  },
-  {
     "title": "IT Internal Control Officer",
     "company": "Adyen",
     "location": "Mumbai",
@@ -11315,15 +11291,15 @@
     "employment_type": ""
   },
   {
-    "title": "Salesforce Developer",
+    "title": "Software Engineer (Full-Stack)",
     "company": "Adyen",
     "location": "Amsterdam",
     "country": "",
     "category": "Development",
-    "description": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Salesforce Developer, Service Cloud We build the Salesforce platform our Operations and Support teams use every day. We are early in rolling out Service Cloud across a complex, global business and IT environment, and we are looking for a developer who wants to shape how it is built. This is a hands-on engineering role. Most of your time goes into designing and writing code: Apex, Lightning Web Components and integrations with Adyen's back-office systems. Because the team is small, you will also own a share of the admin work, from building Flows and configuring objects to managing permissions and fixing user issues. We are looking for someone who sees that as part of owning the platform, not as a distraction from it. What you'll do Design, build and maintain Service Cloud features using Apex, triggers, LWC and SOQL. Leverage AI-assisted development to improve engineering productivity, code quality and delivery efficiency. Build integrations between Salesforce and Adyen's in-house middleware and back-office systems using REST, SOAP and Pub/Sub APIs. Configure the platform declaratively where that is the better choice: Flows, validation rules, page layouts, record types, case management setup. Manage users, profiles, permission sets and sharing rules together with Security and Compliance. Refine user stories with Operations specialists and the team, and propose the right balance between configuration and code. Review code, approve pull requests, and resolve merge conflicts in our CI/CD pipeline (Gearset, GitHub). Refactor existing Apex classes and Flows for performance and maintainability. Who you are You have 3-6 years of hands-on Salesforce development experience, ideally including Service Cloud. You write solid Apex, triggers, SOQL and Lightning Web Components, and know Salesforce design patterns, governor limits and testing best practices. You have built integrations using REST/SOAP APIs or platform events. You are comfortable with declarative tools (Flows, configuration, security model) and happy to pick up admin tasks when needed. You are comfortable with Git, branching and resolving merge conflicts, and have worked with a CI/CD tool such as Gearset or Copado. You can explain technical trade-offs to non-technical stakeholders. Our Diversity, Equity and Inclusion commitments Our unique approach is a product of our diverse perspectives. This diversity of backgrounds and cultures is essential in helping us maintain our momentum. Our business and technical challenges are unique, and we need as many different voices as possible to join us in solving them - voices like yours. No matter who you are or where you’re from, we welcome you to be your true self at Adyen. Studies show that women and members of underrepresented communities apply for jobs only if they meet 100% of the qualifications. Does this sound like you? If so, Adyen encourages you to reconsider and apply. We look forward to your application! What’s next? Ensuring a smooth and enjoyable candidate experience is critical for us. We aim to get back to you regarding your application within 5 business days. Our interview process tends to take about 4 weeks to complete, but may fluctuate depending on the role. Learn more about our hiring process here . Don’t be afraid to let us know if you need more flexibility. This role is based out of our Amsterdam office. We are an office-first company (3-days hybrid) and value in-person collaboration; we do not offer remote-only roles.",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/8355381",
+    "description": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. About Our Team As a Fullstack Engineer in the Merchant Fraud Prevention group, you will build and maintain fraud detection and mitigation features across both frontend and backend systems. Working alongside product managers, designers, and data teams, you will turn product requirements into merchant-facing interfaces and backend services. You will deliver end-to-end features, write clean code across the full stack, and help improve the overall fraud prevention platform. What You'll Do: Design, build, and deploy frontend features across the Merchant Fraud Prevention group, including risk profile configuration, rule builders, analytics dashboards and case management tools. Work across the full stack, with backend work focused on small features, bug fixes, and implementing and exposing APIs for frontend consumption. Design, implement and maintain component libraries as part of a comprehensive design system. Ensure web applications meet accessibility standards and support a global customer base providing the best possible user experience. Who You Are: You’re a Software Engineer with 4 or more years of experience in JavaScript and TypeScript; deep familiarity with Vue.js is strongly preferred. Experience in fullstack environments, including reading and contributing to backend API layers and writing performant SQL queries; familiarity with Java or other statically-typed backend languages, and with database schema changes, including larger migrations requiring team alignment, is a plus. Expertise in designing and using component libraries, including defining and implementing design systems. Working experience with micro-frontend architectures and building highly scalable frontend solutions. Strong understanding of Software Engineering fundamentals, including testing practices (unit, integration, and end-to-end), CI/CD pipelines, and an interest in building reliable, maintainable systems Our Diversity, Equity and Inclusion commitments Our unique approach is a product of our diverse perspectives. This diversity of backgrounds and cultures is essential in helping us maintain our momentum. Our business and technical challenges are unique, and we need as many different voices as possible to join us in solving them - voices like yours. No matter who you are or where you’re from, we welcome you to be your true self at Adyen. Studies show that women and members of underrepresented communities apply for jobs only if they meet 100% of the qualifications. Does this sound like you? If so, Adyen encourages you to reconsider and apply. We look forward to your application! What’s next? Ensuring a smooth and enjoyable candidate experience is critical for us. We aim to get back to you regarding your application within 5 business days. Our interview process tends to take about 4 weeks to complete, but may fluctuate depending on the role. Learn more about our hiring process here . Don’t be afraid to let us know if you need more flexibility. This role is based out of our Amsterdam office. We are an office-first company and value in-person collaboration; we do not offer remote-only roles.",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8105757",
     "source": "Greenhouse:adyen",
-    "posted_date": "2026-11-25T08:42:05-05:00",
+    "posted_date": "2026-10-09T08:15:10-04:00",
     "deadline": "",
     "internship": false,
     "sponsorship_text": "",
@@ -11332,9 +11308,10 @@
       "+15 business / economics context",
       "+5 data / analytics skills",
       "+0 visa support unclear",
+      "-25 technical role is a secondary preference",
       "-10 internship not confirmed",
       "-25 no clear student / entry-level signal",
-      "Score clamped to 0 (raw -15)"
+      "Score clamped to 0 (raw -40)"
     ],
     "employment_type": ""
   },
@@ -11360,6 +11337,30 @@
       "-10 internship not confirmed",
       "-25 no clear student / entry-level signal",
       "Score clamped to 0 (raw -40)"
+    ],
+    "employment_type": ""
+  },
+  {
+    "title": "[GSD] Analyst, GSD Identity & Access Management (Bangkok Based)",
+    "company": "Agoda",
+    "location": "Bangkok, Thailand",
+    "country": "",
+    "category": "Information Technology",
+    "description": "About Agoda At Agoda, we bridge the world through travel. Our story began in 2005, when two lifelong friends and entrepreneurs, driven by their passion for travel, launched Agoda to make it easier for everyone to explore the world. Today, we are part of Booking Holdings [NASDAQ: BKNG], with a diverse team of over 7,000 people from 90 countries, working together in offices around the globe. Every day, we connect people to destinations and experiences, with our great deals across our millions of hotels and holiday properties, flights, and experiences worldwide. No two days are the same at Agoda. Data and technology are at the heart of our culture, fueling our curiosity and innovation. If you’re ready to begin your best journey and help build travel for the world, join us. About the role You'll run access operations for Agoda's external payment gateway (PSP) portals, and your main goal is to automate that work. Using AI, you'll build services and web automations that replace manual processes and make access management at Agoda faster, more accurate, and scalable. Responsibilities Design and build services and web automations, using AI, for PSP access intake, provisioning, deprovisioning, and user access reviews Automate interactions with external gateway portals, including browser-based and API-driven workflows where no integration exists Run day-to-day access operations (joiner/mover/leaver, role changes, account removal) while replacing manual steps over time Automate user access review preparation, reviewer follow-up, and evidence collection Document processes and playbooks per gateway, and onboard new portals into the automated workflows Partner with Compliance, FinTech, Payments, and CEG to keep processes audit-ready Monitor, maintain, and improve the automations you build Must-have Hands-on experience using AI tools to build or automate real work (e.g., AI-assisted coding, LLM-based workflows, agents) Ability to build web or service automations (scripting, APIs, browser automation, or low-code tools) Comfortable with manual operational work while building toward automation Strong documentation and communication Nice-to-have Identity lifecycle experience (joiner/mover/leaver) Working knowledge of access management: provisioning, deprovisioning, and access reviews Compliance or audit evidence exposure (e.g., SOX) Role management or RBAC experience Okta/SSO, Power Automate, or Python/JavaScript Payments or fintech background Please review our Hiring Process Guidelines before your interview — click here to learn how interviewing at Agoda works. Discover more about working at Agoda Agoda Careers https://careersatagoda.com Facebook https://www.facebook.com/agodacareers/ LinkedIn https://www.linkedin.com/company/agoda YouTube https://www.youtube.com/agodalife Equal Opportunity Employer At Agoda, we pride ourselves on being a company represented by people of all different backgrounds and orientations. We prioritize attracting diverse talent and cultivating an inclusive environment that encourages collaboration and innovation. Employment at Agoda is based solely on a person’s merit and qualifications. We are committed to providing equal employment opportunity regardless of sex, age, race, color, national origin, religion, marital status, pregnancy, sexual orientation, gender identity, disability, citizenship, veteran or military status, and other legally protected characteristics. We will keep your application on file so that we can consider you for future vacancies and you can always ask to have your details removed from the file. For more details please read our privacy policy . Disclaimer We do not accept any terms or conditions, nor do we recognize any agency’s representation of a candidate, from unsolicited third-party or agency submissions. If we receive unsolicited or speculative CVs, we reserve the right to contact and hire the candidate directly without any obligation to pay a recruitment fee.",
+    "url": "https://job-boards.greenhouse.io/agoda/jobs/8445979",
+    "source": "Greenhouse:agoda",
+    "posted_date": "2026-12-07T22:10:24-05:00",
+    "deadline": "",
+    "internship": false,
+    "sponsorship_text": "",
+    "score": 0,
+    "score_reasons": [
+      "+15 business / economics context",
+      "+5 data / analytics skills",
+      "+0 visa support unclear",
+      "-10 internship not confirmed",
+      "-25 no clear student / entry-level signal",
+      "Score clamped to 0 (raw -15)"
     ],
     "employment_type": ""
   },
@@ -11395,7 +11396,7 @@
     "location": "Bangkok, Gurgaon, Singapore",
     "country": "Singapore",
     "category": "Information Technology",
-    "description": "About Agoda At Agoda, we bridge the world through travel. Our story began in 2005, when two lifelong friends and entrepreneurs, driven by their passion for travel, launched Agoda to make it easier for everyone to explore the world. Today, we are part of Booking Holdings [NASDAQ: BKNG], with a diverse team of over 7,000 people from 90 countries, working together in offices around the globe. Every day, we connect people to destinations and experiences, with our great deals across our millions of hotels and holiday properties, flights, and experiences worldwide. No two days are the same at Agoda. Data and technology are at the heart of our culture, fueling our curiosity and innovation. If you’re ready to begin your best journey and help build travel for the world, join us. *** Build travel tech that millions of people use every day You may have seen Sushmi Shrestha's LinkedIn Post about what's next at Agoda Tech. We're working on several high-impact initiatives, and we're hiring experienced Backend Engineers, Frontend Engineers and Engineering Managers to build them with us. What you'll get End-to-end ownership. You own features from idea to production. Real autonomy. You make the calls on technical and architectural decisions. Impact at scale. At Agoda's scale, even early versions reach millions of travelers worldwide. Where Bangkok, Singapore and Gurugram. We welcome applications from anywhere, and Bangkok-based roles come with full relocation support for you and your dependents . What happens next We'll get back to every profile that matches the role within 5 business days of application deadline set to Tuesday, December 1, 2026 at 5:00 PM Bangkok time. 👉 If working at scale and on complex and innovative product problems is something you are excited about, apply here . Please review our Hiring Process Guidelines before your interview — click here to learn how interviewing at Agoda works. Discover more about working at Agoda Agoda Careers https://careersatagoda.com Facebook https://www.facebook.com/agodacareers/ LinkedIn https://www.linkedin.com/company/agoda YouTube https://www.youtube.com/agodalife Equal Opportunity Employer At Agoda, we pride ourselves on being a company represented by people of all different backgrounds and orientations. We prioritize attracting diverse talent and cultivating an inclusive environment that encourages collaboration and innovation. Employment at Agoda is based solely on a person’s merit and qualifications. We are committed to providing equal employment opportunity regardless of sex, age, race, color, national origin, religion, marital status, pregnancy, sexual orientation, gender identity, disability, citizenship, veteran or military status, and other legally protected characteristics. We will keep your application on file so that we can consider you for future vacancies and you can always ask to have your details removed from the file. For more details please read our privacy policy . Disclaimer We do not accept any terms or conditions, nor do we recognize any agency’s representation of a candidate, from unsolicited third-party or agency submissions. If we receive unsolicited or speculative CVs, we reserve the right to contact and hire the candidate directly without any obligation to pay a recruitment fee.",
+    "description": "About Agoda At Agoda, we bridge the world through travel. Our story began in 2005, when two lifelong friends and entrepreneurs, driven by their passion for travel, launched Agoda to make it easier for everyone to explore the world. Today, we are part of Booking Holdings [NASDAQ: BKNG], with a diverse team of over 7,000 people from 90 countries, working together in offices around the globe. Every day, we connect people to destinations and experiences, with our great deals across our millions of hotels and holiday properties, flights, and experiences worldwide. No two days are the same at Agoda. Data and technology are at the heart of our culture, fueling our curiosity and innovation. If you’re ready to begin your best journey and help build travel for the world, join us. *** Build travel tech that millions of people use every day You may have seen Sushmi Shrestha's LinkedIn Post about what's next at Agoda Tech. We're working on several high-impact initiatives, and we're hiring experienced Backend Engineers, Frontend Engineers and Engineering Managers to build them with us. What you'll get End-to-end ownership. You own features from idea to production. Real autonomy. You make the calls on technical and architectural decisions. Impact at scale. At Agoda's scale, even early versions reach millions of travelers worldwide. Where Bangkok, Singapore and Gurugram. We welcome applications from anywhere, and Bangkok-based roles come with full relocation support for you and your dependents . What happens next We'll get back to every profile that matches the role within 5 business days of application deadline set to Friday, December 11, 2026 at 5:00 PM Bangkok time. 👉 If working at scale and on complex and innovative product problems is something you are excited about, apply here . Please review our Hiring Process Guidelines before your interview — click here to learn how interviewing at Agoda works. Discover more about working at Agoda Agoda Careers https://careersatagoda.com Facebook https://www.facebook.com/agodacareers/ LinkedIn https://www.linkedin.com/company/agoda YouTube https://www.youtube.com/agodalife Equal Opportunity Employer At Agoda, we pride ourselves on being a company represented by people of all different backgrounds and orientations. We prioritize attracting diverse talent and cultivating an inclusive environment that encourages collaboration and innovation. Employment at Agoda is based solely on a person’s merit and qualifications. We are committed to providing equal employment opportunity regardless of sex, age, race, color, national origin, religion, marital status, pregnancy, sexual orientation, gender identity, disability, citizenship, veteran or military status, and other legally protected characteristics. We will keep your application on file so that we can consider you for future vacancies and you can always ask to have your details removed from the file. For more details please read our privacy policy . Disclaimer We do not accept any terms or conditions, nor do we recognize any agency’s representation of a candidate, from unsolicited third-party or agency submissions. If we receive unsolicited or speculative CVs, we reserve the right to contact and hire the candidate directly without any obligation to pay a recruitment fee.",
     "url": "https://job-boards.greenhouse.io/agoda/jobs/7737436",
     "source": "Greenhouse:agoda",
     "posted_date": "2026-03-20T01:00:06-04:00",
@@ -11679,6 +11680,32 @@
       "-30 senior/manager role",
       "-25 requires 3+ years experience (source wording; verify)",
       "Score clamped to 0 (raw -23)"
+    ],
+    "employment_type": "full-time"
+  },
+  {
+    "title": "Sales Director, Israel",
+    "company": "Airwallex",
+    "location": "IL - Tel Aviv, Israel",
+    "country": "",
+    "category": "SME & Growth Business; Sales, SME & Growth",
+    "description": "ABOUT AIRWALLEX Airwallex is the AI-native financial operating system for a real-time, intelligent economy. More than 675,000 businesses, including McLaren Racing, Qantas, SHEIN, and TikTok, use us, directly or through our platform partners, to run their financial operations or build and monetize financial products of their own. We started in Melbourne in 2015 to build the infrastructure global commerce runs on. We're the regulated backbone behind global payments: not by accident, but by design. A decade plus, 85+ licenses, and a financial infrastructure spanning North America, Europe, the Middle East, and Asia-Pacific. We're co-headquartered in San Francisco and Singapore, with more than 2,700 people across 27 offices. We hire builders with founder-level energy, people who move fast with good judgment, dig in with real curiosity, and make calls from first principles rather than waiting to be told what to do. Read our operating principles https://www.airwallex.com/en-us/operating-principles to see it in full. HOW YOU'LL MAKE IMPACT Israel is an important market for Airwallex’s commercial growth across the Middle East and globally. You’ll join the commercial leadership team for the ME & Growth Business, helping shape strategic decisions and align Israel’s growth with broader regional objectives. - Lead a mid-sized SME team in Israel, setting direction across new customer acquisition, existing customer growth, upsells and cross-sells. - Drive the go-to-market strategy across Sales Development and Inbound/Outbound Sales, using data, market insight and key revenue channels to deliver annual OKRs. - Manage commercial contribution margin, budgets and investments while strengthening execution across the team. - Partner directly with customers and prospects on strategic deals, and work with the global Product organisation to shape customer-focused strategies. - Build a high-performing team culture, strengthen Airwallex’s brand across Israel and the wider region, represent the company at key events, and collaborate with regional and global teams on commercial strategies and campaigns. You’ll work from our Tel Aviv office five days a week. WHAT WE'RE LOOKING FOR Essentials - At least 8 years’ experience in sales, revenue growth or go-to-market leadership, including leading cross-functional teams to achieve ambitious targets. - A track record of building and scaling high-performing teams in dynamic, high-growth environments, and fostering team engagement and performance. - A strong analytical, data-led approach to setting and executing strategy, using market and customer insights to improve commercial outcomes. - Excellent communication and stakeholder-management skills, with the ability to collaborate across diverse teams, influence global product strategies and represent the organisation externally. Preferred - A strong academic background, ideally from a top-tier university, complemented by early-career success in consulting or another strategic role. - Experience scaling go-to-market teams in high-growth startups, particularly in fintech or payments. - The ability to navigate ambiguity and adapt to changing market conditions, with resilience and innovative problem-solving skills. YOU'LL THRIVE HERE IF - You have a track record of hitting your numbers, and you’re motivated by stretch goals. - You’re comfortable making decisions with incomplete information and moving quickly anyway. - You enjoy working closely with people across multiple countries and time zones as part of one connected, global team, including flexing your hours occasionally to make that connection work. - You value in-person collaboration and are happy being in the office five days a week. - You’re motivated by working alongside people whose ambition pushes you to raise your own bar. LEARN MORE ABOUT YOUR TEAM SME & Growth at Airwallex is about more than closing deals. We help small and mid-market businesses solve real financial challenges across borders: getting paid globally, managing multi-currency accounts, paying suppliers, and running spend across markets from a single platform. You're not selling a feature. You're helping founders and finance leaders replace fragmented financial operations with one global system that actually scales. It's a function for sellers who like to build, not follow a script: curious, resourceful, and comfortable figuring things out in markets that are still wide open. You get real autonomy to create value, build relationships, and move opportunities forward. If you want to sell a serious product, solve real problems for ambitious businesses, and build your career fast, this is a place to do it. APPLICANT SAFETY POLICY: FRAUD AND THIRD-PARTY RECRUITERS To protect you from recruitment scams, please be aware that Airwallex will not ask for bank details, sensitive ID numbers (i.e. passport), or any form of payment during the application or interview process. All official communication will come from an @airwallex.com http://airwallex.com email address. Please apply only through careers.airwallex.com http://careers.airwallex.com or our official LinkedIn page. Airwallex does not accept unsolicited resumes from search firms/recruiters. Airwallex will not pay any fees to search firms/recruiters if a candidate is submitted by a search firm/recruiter unless an agreement has been entered into with respect to specific open position(s). Search firms/recruiters submitting resumes to Airwallex on an unsolicited basis shall be deemed to accept this condition, regardless of any other provision to the contrary. EQUAL OPPORTUNITY Airwallex is proud to be an equal opportunity employer. We value diversity and anyone seeking employment at Airwallex is considered based on merit, qualifications, competence and talent. We don’t regard color, religion, race, national origin, sexual orientation, ancestry, citizenship, sex, marital or family status, disability, gender, or any other legally protected status when making our hiring decisions. If you have a disability or special need that requires accommodation, please let us know.",
+    "url": "https://jobs.ashbyhq.com/airwallex/d894f6dd-8a5b-4b70-9a6a-ef0c76da1ba2",
+    "source": "Ashby:Airwallex",
+    "posted_date": "2026-11-23T13:09:32.360+00:00",
+    "deadline": "",
+    "internship": false,
+    "sponsorship_text": "",
+    "score": 0,
+    "score_reasons": [
+      "+16 relevant department; role uncertain",
+      "+12 student / early-career signal: early-career",
+      "+15 business / economics context",
+      "+5 data / analytics skills",
+      "+0 visa support unclear",
+      "-30 senior/manager role",
+      "-25 requires 8+ years experience (source wording; verify)",
+      "Score clamped to 0 (raw -7)"
     ],
     "employment_type": "full-time"
   },
@@ -12076,6 +12103,29 @@
     "employment_type": ""
   },
   {
+    "title": "Analista de Operações - Hibrido",
+    "company": "Capco",
+    "location": "Brazil",
+    "country": "",
+    "category": "Business Consulting",
+    "description": "EXPERIÊNCIA experiência, comprovada em Carteira de Trabalho (ou outro tipo de contrato de trabalho), atuando na área de suprimentos ou correlatas, em empresas de médio ou grande porte. ESCOLARIDADE Grau de Instrução: Nível Superior. Formação: Qualquer área, com diploma (ou certificado) devidamente registrado, fornecido por instituição de nível superior reconhecida pelo Ministério da Educação (MEC). CONHECIMENTOS Domínio da língua vernácula e habilidade de redação técnica; Pacote Office Avançado (Word, Excel e Power Point); Sistema SAP e suas derivações (Ariba, 4HANA, YARD, etc); Correio eletrônico; Portal Petronect. Complementares: Conhecimento básico de Power BI. Estatística (saiba produzir e interpretar medidas de dispersão, análise descritiva e gráficos). ATRIBUIÇÕES Receber, analisar e reportar às áreas responsáveis o status dos contratos recebidos; Verificar e corrigir e/ou reportar às áreas responsáveis questões relacionadas a tributos e impostos, condições de entrega e pagamento, especificação técnica dos materiais e demais condições contratuais; Acompanhar, analisar e apresentar relatório mensal com a situação dos contratos (histórico de ocorrências, consumo, saldo, áreas atendidas, desempenho do fornecedor, pleitos); Realizar tempestivamente as alterações contratuais que se fizerem necessárias, tais como: atualização de PPU, reajustes de preços, recomposição de saldo, aditivos de prazo, aditivos de valor e/ou outros aditivos que se fizerem necessários, tanto em documentos, relatórios e planilhas quanto no SAP e demais sistemas; Conferir e aprovar as atividades para as quais definir dupla ou tripla checagem, tais como: reajuste de preços, aditivos e outros; Receber, analisar e controlar solicitações e pleitos, bem como levantar histórico e documentos/evidências; executar as ações necessárias para atendimento à solicitação e/ou pleito e minutar respostas para validação e posterior envio aos fornecedores e/ou áreas demandantes, tais como: diligenciamento, auditoria, órgãos de controle e outras; Manter atualizadas e organizadas as informações e registros de ocorrências sobre os contratos; Apoiar nas negociações contratuais junto aos fornecedores; Organizar, participar, intermediar e registrar reuniões com fornecedores e/ou áreas demandantes, bem como acompanhar e/ou executar plano de ação definido; Minutar consultas e solicitações às áreas Jurídica, Financeira, Tributária, de Orientação e outras, referentes aos contratos; Revisar pedidos de compras com referência a contrato; Garantir a disponibilidade dos contratos; Apoio na execução das atividades referentes ao encerramento do contrato, bem como no arquivamento de sua documentação; Estabelecer ações de integração com as áreas de planejamento, com o objetivo de subsidiar os novos contratos com os pontos de melhoria identificados no processo de gestão contratual; Apoiar e participar de visitas técnicas presenciais a fornecedores e áreas demandantes, quando requisitado Monitorar, controlar e atuar para que vasilhames, embalagens, cilindros, skids, caixas metálicas, bobinas, conteineres e/ou outros equipamentos de movimentação de carga e/ou materiais sejam entregues no local de destino e devolvidos ao fornecedor tempestivamente, bem realizar os controles necessários na operação, inclusive o de pagamento ao fornecedor; Demais atividades necessárias ao suporte à gestão de contratos de bens de operação e/ou de investimento. REGIME DE TRABALHO Remoto Sobre a CAPCO: Na Capco promovemos uma cultura inclusiva. Valorizamos a diversidade em todas as suas expressões. Pensamos, em conjunto , sempre em ações diversas de inclusão e de responsabilidade social através de comitês internos geridos pela nossa comunidade interna, como os grupo de Mulheres, Pessoas Com Deficiência, Pessoas Negras, LGBTQIAPN+, Parentalidade, Gerações, entre outros. Nossas oportunidades são trabalhadas para todos(as)!!! #LifeAtCapco PRÓXIMOS PASSOS: Se você está ansioso(a) para progredir sua carreira conosco, candidate-se e aguarde o contato de um de nossos recrutadores!",
+    "url": "https://job-boards.greenhouse.io/capco/jobs/8463904",
+    "source": "Greenhouse:capco",
+    "posted_date": "2026-12-08T12:56:35-05:00",
+    "deadline": "",
+    "internship": false,
+    "sponsorship_text": "",
+    "score": 0,
+    "score_reasons": [
+      "+16 relevant department; role uncertain",
+      "+0 visa support unclear",
+      "-10 internship not confirmed",
+      "-25 no clear student / entry-level signal",
+      "Score clamped to 0 (raw -19)"
+    ],
+    "employment_type": ""
+  },
+  {
     "title": "Analista de Operações / Híbrido - Macaé",
     "company": "Capco",
     "location": "Brazil - Rio de Janeiro",
@@ -12377,6 +12427,31 @@
     "employment_type": ""
   },
   {
+    "title": "Backend Java Engineer (Mid-Level)",
+    "company": "Capco",
+    "location": "UK - Glasgow ",
+    "country": "United Kingdom",
+    "category": "Tech & Engineering",
+    "description": "Backend Java Engineer (Mid-Level) Location: Glasgow (Hybrid) | Practice Area: Technology & Engineering | Type: Permanent Power the platforms behind modern finance. Build scalable, cloud-native solutions with Java at their core. The Role Join Capco’s growing Engineering team and build scalable backend services that solve complex challenges across financial services. You’ll design and develop cloud-native solutions, contribute to architectural decisions and deliver reliable software that makes a meaningful difference to our clients. Working alongside talented engineers, product managers and clients, you’ll take ownership of your engineering deliverables, contribute ideas and develop solutions that balance technical quality with business objectives. You’ll have access to industry-leading training and opportunities to broaden your expertise across multiple platforms and industry domains. What You’ll Do Build and deliver scalable backend services, taking ownership of code quality, reliability and maintainability. Design and implement APIs and microservices that address complex enterprise challenges and deliver meaningful client outcomes. Deploy cloud-native solutions using engineering best practices, balancing performance, security and operational reliability. Contribute to architecture discussions and solution design, constructively challenging approaches and evaluating technical trade-offs. Collaborate with clients, product managers and engineers in agile teams. Use approved AI tools and automation to accelerate development, testing and documentation, validating outputs through human review, following security and responsible AI guardrails, and escalating concerns where appropriate. What We’re Looking For Hands-on backend engineering experience and a commitment to delivering high-quality, maintainable software. Strong analytical and problem-solving skills, with the ability to translate complex requirements into practical engineering solutions. Sound technical judgement, balancing delivery priorities with long-term reliability, security and performance. A collaborative approach, with the confidence to communicate technical decisions and constructively challenge ideas. A proactive approach to continuous learning, taking ownership of your development and understanding how your work contributes to client outcomes. Technical Skills & Experience Proficiency in Java (11, 17+) and Spring Boot. Experience developing APIs and implementing microservices, with an understanding of microservices, cloud-native architecture or event-driven design. Experience deploying solutions into cloud environments, preferably AWS. Strong grasp of SQL and NoSQL databases. Solid experience with CI/CD pipelines and DevOps tools. Bonus Points For Terraform, CloudFormation or other infrastructure-as-code tools. Experience with serverless functions (AWS Lambda, Azure Functions). Messaging systems such as Kafka or RabbitMQ. Familiarity with security protocols such as OAuth2 and SAML. QA automation and integration with third-party platforms. Why Join Capco Deliver high-impact technology solutions for Tier 1 financial institutions Work in a collaborative, flat, and entrepreneurial consulting culture Access continuous learning, training, and industry certifications Be part of a team shaping the future of digital financial services Help shape the future of digital transformation across FS & Energy. Benefits We offer a competitive, people-first benefits package designed to support every aspect of your life: Core Benefits: Discretionary bonus, competitive pension, health insurance, life insurance and critical illness cover. Mental Health: Easy access to CareFirst, Unmind, Aviva consultations, and in-house first aiders. Family-Friendly: Maternity, adoption, shared parental leave, plus paid leave for sickness, pregnancy loss, fertility treatment, menopause, and bereavement. Holiday Flexibility: 5 weeks of annual leave with the option to buy or sell holiday days based on your needs. Continuous Learning: Minimum 40 Hours of Training Annually: Take your pick—workshops, certifications, e-learning—your growth, your way. Also, Business Coach assigned from Day One: Get one-on-one guidance to fast-track your goals and accelerate your development. Healthcare Access: Convenient online GP services. Extra Perks: Gympass (Wellhub), travel insurance, Tastecard, season ticket loans, Cycle to Work, and dental insurance. Inclusion at Capco We’re committed to making our recruitment process accessible and straightforward for everyone. If you need any adjustments at any stage, just let us know – we’ll be happy to help. We value each person’s unique perspective and contribution. At Capco, we believe that being yourself is your greatest strength. Our #BeYourselfAtWork culture encourages individuality and collaboration – a mindset that shapes how we work with clients and each other every day. #LI-DNI",
+    "url": "https://job-boards.greenhouse.io/capco/jobs/8462188",
+    "source": "Greenhouse:capco",
+    "posted_date": "2026-12-08T04:16:04-05:00",
+    "deadline": "",
+    "internship": false,
+    "sponsorship_text": "",
+    "score": 0,
+    "score_reasons": [
+      "+15 business / economics context",
+      "+5 data / analytics skills",
+      "+0 visa support unclear",
+      "-25 technical role is a secondary preference",
+      "-10 internship not confirmed",
+      "-25 no clear student / entry-level signal",
+      "Score clamped to 0 (raw -40)"
+    ],
+    "employment_type": ""
+  },
+  {
     "title": "Biólogo - Presencial - Seropédica - RJ",
     "company": "Capco",
     "location": "Brazil - Rio de Janeiro",
@@ -12488,6 +12563,32 @@
       "-10 internship not confirmed",
       "-25 no clear student / entry-level signal",
       "Score clamped to 0 (raw -19)"
+    ],
+    "employment_type": ""
+  },
+  {
+    "title": "Data Engineer",
+    "company": "Capco",
+    "location": "India - Bengaluru",
+    "country": "India",
+    "category": "Data & Analytics",
+    "description": "Job Title: Data Engineer About Us “Capco, a Wipro company, is a global technology and management consulting firm. Awarded with Consultancy of the year in the British Bank Award and has been ranked Top 100 Best Companies for Women in India 2022 by Avtar & Seramount . With our presence across 32 cities across globe, we support 100+ clients across banking, financial and Energy sectors. We are recognized for our deep transformation execution and delivery. WHY JOIN CAPCO? You will work on engaging projects with the largest international and local banks, insurance companies, payment service providers and other key players in the industry. The projects that will transform the financial services industry. MAKE AN IMPACT Innovative thinking, delivery excellence and thought leadership to help our clients transform their business. Together with our clients and industry partners, we deliver disruptive work that is changing energy and financial services. #BEYOURSELFATWORK Capco has a tolerant, open culture that values diversity, inclusivity, and creativity. CAREER ADVANCEMENT With no forced hierarchy at Capco, everyone has the opportunity to grow as we grow, taking their career into their own hands. DIVERSITY & INCLUSION We believe that diversity of people and perspective gives us a competitive advantage. Location - Bangalore Experience - 8+ yrs Design, develop, and maintain data pipelines and workflows using AWS EventBridge, Step and Lambda Functions, and Secrets Manager. Utilize Python as the primary programming language to develop and maintain data applications. Implement and manage REST API calls to integrate various data sources and services. Collaborate with stakeholders to understand data requirements and deliver solutions. Optimize data workflows for performance, scalability, and reliability. Ensure data security and compliance by managing secrets and sensitive information using AWS Secrets Manager. Monitor and troubleshoot data pipelines to ensure smooth operation and timely data delivery.\" \"Proven experience as a Data/Integration Engineer or in a similar role. Strong knowledge of AWS services, particularly EventBridge, Step Functions, S3, AWS Lambda and Secrets Manager. Proficiency in Python and experience with REST APIs Expertise in writing and optimizing SQL queries to detecting changes in source data Experience with data modeling and transformation to meet required web service contracts. Excellent problem-solving skills and attention to detail. Strong communication and collaboration skills.",
+    "url": "https://job-boards.greenhouse.io/capco/jobs/8348966",
+    "source": "Greenhouse:capco",
+    "posted_date": "2026-11-03T02:15:06-05:00",
+    "deadline": "",
+    "internship": false,
+    "sponsorship_text": "",
+    "score": 0,
+    "score_reasons": [
+      "+16 relevant department; role uncertain",
+      "+15 business / economics context",
+      "+5 data / analytics skills",
+      "+0 visa support unclear",
+      "-25 technical role is a secondary preference",
+      "-10 internship not confirmed",
+      "-25 no clear student / entry-level signal",
+      "Score clamped to 0 (raw -24)"
     ],
     "employment_type": ""
   },
@@ -13268,6 +13369,31 @@
     "employment_type": ""
   },
   {
+    "title": "Frontend Developer - Angular / React (Mid-Level)",
+    "company": "Capco",
+    "location": "UK - Glasgow ",
+    "country": "United Kingdom",
+    "category": "Tech & Engineering",
+    "description": "Frontend Developer – Angular / React (Mid-Level) Location: Glasgow (Hybrid) | Practice Area: Technology & Engineering | Type: Permanent Bring modern web applications to life. Shape seamless digital experiences for the world of financial services. The Role Join Capco’s growing Engineering team and build responsive, secure and high-performing web applications that transform digital experiences for global financial clients. Working with Angular or React and modern JavaScript technologies, you’ll turn complex requirements into intuitive, maintainable frontend solutions. You’ll work alongside engineers, designers, product teams and clients in an agile environment, taking ownership of your deliverables and contributing to engineering best practices. You’ll have opportunities to influence technical decisions, broaden your expertise and deliver solutions that balance user needs, engineering quality and client objectives. What You’ll Do Build and deliver performant, maintainable user interfaces, taking ownership of code quality, reliability and the end-user experience. Develop responsive, cross-browser-compatible applications, translating design concepts into intuitive and consistent digital experiences. Optimise application performance and security, constructively challenging technical approaches and balancing immediate delivery needs with long-term maintainability. Collaborate with backend engineers, designers, product teams and clients to shape user journeys and deliver solutions aligned with business objectives. Contribute to team development through code reviews, mentoring and knowledge sharing. Use approved AI tools and automation to accelerate component development, testing and debugging, validating outputs through human review, following security and responsible AI guardrails, and escalating concerns where appropriate. What We’re Looking For Hands-on frontend engineering experience and a commitment to delivering clean, reliable and maintainable software. Strong analytical and problem-solving skills, with the ability to translate complex requirements into practical, user-focused solutions. Sound technical judgement, balancing application performance, security, usability and long-term maintainability. A collaborative approach, with the ability to communicate technical decisions clearly and constructively challenge ideas. A proactive approach to continuous learning, taking ownership of your development and understanding how your work contributes to client outcomes. Technical Skills & Experience Strong proficiency in JavaScript (ES5/ES6+) and TypeScript, with hands-on experience building production applications using Angular or React. Solid understanding of state management using Context API, Redux Toolkit or similar, alongside experience consuming RESTful APIs and handling asynchronous data using modern patterns. Strong responsive, cross-browser-compatible CSS development skills, including Flexbox, Grid, CSS pre-processors such as SASS/LESS, CSS-in-JS or modular CSS, and libraries such as MUI or Tailwind. Familiarity with modern build tools such as Vite, Webpack or similar, and experience with frontend testing using Jest, React Testing Library, Cypress or Playwright. Experience with performance optimisation techniques, including code-splitting, memoisation and lazy loading, alongside secure application development following OAuth2, OpenID Connect and JWT principles. Bonus Points For Exposure to Vue or Next.js in production environments. Broader understanding of secure application design and frontend performance optimisation. Experience deploying applications in CI/CD pipelines. Working knowledge of design systems, component-driven development and tools like Storybook. Strong debugging skills, experience working in agile teams, and curiosity for new technologies and experimentation. Why Join Capco Deliver high-impact technology solutions for Tier 1 financial institutions Work in a collaborative, flat, and entrepreneurial consulting culture Access continuous learning, training, and industry certifications Be part of a team shaping the future of digital financial services Help shape the future of digital transformation across FS & Energy. Benefits We offer a competitive, people-first benefits package designed to support every aspect of your life: Core Benefits: Discretionary bonus, competitive pension, health insurance, life insurance and critical illness cover. Mental Health: Easy access to CareFirst, Unmind, Aviva consultations, and in-house first aiders. Family-Friendly: Maternity, adoption, shared parental leave, plus paid leave for sickness, pregnancy loss, fertility treatment, menopause, and bereavement. Holiday Flexibility: 5 weeks of annual leave with the option to buy or sell holiday days based on your needs. Continuous Learning: Minimum 40 Hours of Training Annually: Take your pick—workshops, certifications, e-learning—your growth, your way. Also, Business Coach assigned from Day One: Get one-on-one guidance to fast-track your goals and accelerate your development. Healthcare Access: Convenient online GP services. Extra Perks: Gympass (Wellhub), travel insurance, Tastecard, season ticket loans, Cycle to Work, and dental insurance. Inclusion at Capco We’re committed to a barrier-free, inclusive recruitment process. If you need any adjustments at any stage, just let us know – we’ll be happy to help. We welcome applicants from all backgrounds. At Capco, we value the difference you make, and the differences that make you. Our #BeYourselfAtWork culture champions diversity, equity and inclusivity, and we bring a collaborative mindset to our partnerships with clients and colleagues. #BeYourselfAtWork is the cornerstone of our success and a value that our employees live and breathe every day. #LI-DNI",
+    "url": "https://job-boards.greenhouse.io/capco/jobs/8462240",
+    "source": "Greenhouse:capco",
+    "posted_date": "2026-12-08T04:25:38-05:00",
+    "deadline": "",
+    "internship": false,
+    "sponsorship_text": "",
+    "score": 0,
+    "score_reasons": [
+      "+15 business / economics context",
+      "+5 data / analytics skills",
+      "+0 visa support unclear",
+      "-25 technical role is a secondary preference",
+      "-10 internship not confirmed",
+      "-25 no clear student / entry-level signal",
+      "Score clamped to 0 (raw -40)"
+    ],
+    "employment_type": ""
+  },
+  {
     "title": "Frontend Developer - React/Node.js",
     "company": "Capco",
     "location": "Canada - Toronto",
@@ -13681,7 +13807,7 @@
     "employment_type": ""
   },
   {
-    "title": "Líder Técnico de Operações - Híbrido - Santos/SP",
+    "title": "Líder Técnico de Operações - Híbrido - Macaé/RJ",
     "company": "Capco",
     "location": "Brazil - Rio de Janeiro",
     "country": "",
@@ -13724,6 +13850,29 @@
       "-10 internship not confirmed",
       "-25 no clear student / entry-level signal",
       "Score clamped to 0 (raw -15)"
+    ],
+    "employment_type": ""
+  },
+  {
+    "title": "Nutricionista - Offshore",
+    "company": "Capco",
+    "location": "Brazil",
+    "country": "",
+    "category": "Business Consulting",
+    "description": "EXPERIENCIA experiência em atividades semelhantes ao escopo dos serviços (cozinha industrial: rede hoteleira, industrias, hospitais ou escolas) ou experiência em atividades semelhantes ao escopo dos serviços (cozinha industrial: rede hoteleira, industrias, hospitais ou escolas) e pós graduação em área correlata (controle de qualidade e segurança de alimentos, tecnologia de alimentos ou alimentação coletiva). ATRIBUIÇÕES Executam a fiscalização técnico-operacional Offshore dos contratos de hotelaria marítima e fornecimento de alimentação, visando garantir pleno atendimento dos requisitos previstos no contrato de prestação dos serviços, padrões e legislação sanitária vigente; Inspecionam o recebimento e organizam o armazenamento e movimentação de insumos; Verificam conformidade de processos; liberam produtos e serviços; Trabalham de acordo com normas e procedimentos técnicos, de qualidade e de segurança e demonstram domínio de conhecimentos técnicos específicos da área. INFORMAÇÕES ADICIONAIS : Embarques fixos de 14 x14, jornada de 12h/dia. Embarques podem ser realizados por Farol de São Thomé, Jacarepaguá, Macaé ou Vitória.* Sobre a CAPCO: Na Capco promovemos uma cultura inclusiva. Valorizamos a diversidade em todas as suas expressões. Pensamos, em conjunto , sempre em ações diversas de inclusão e de responsabilidade social através de comitês internos geridos pela nossa comunidade interna, como os grupo de Mulheres, Pessoas Com Deficiência, Pessoas Negras, LGBTQIAPN+, Parentalidade, Gerações, entre outros. Nossas oportunidades são trabalhadas para todos(as)!!! #LifeAtCapco PRÓXIMOS PASSOS: Caso tenha interesse em desenvolver sua carreira conosco, convidamos você a se candidatar e aguardar o contato de um de nossos recrutadores",
+    "url": "https://job-boards.greenhouse.io/capco/jobs/8463989",
+    "source": "Greenhouse:capco",
+    "posted_date": "2026-12-08T14:33:02-05:00",
+    "deadline": "",
+    "internship": false,
+    "sponsorship_text": "",
+    "score": 0,
+    "score_reasons": [
+      "+16 relevant department; role uncertain",
+      "+0 visa support unclear",
+      "-10 internship not confirmed",
+      "-25 no clear student / entry-level signal",
+      "Score clamped to 0 (raw -19)"
     ],
     "employment_type": ""
   },
@@ -13856,30 +14005,6 @@
     "url": "https://job-boards.greenhouse.io/capco/jobs/8420308",
     "source": "Greenhouse:capco",
     "posted_date": "2026-12-05T06:04:57-05:00",
-    "deadline": "",
-    "internship": false,
-    "sponsorship_text": "",
-    "score": 0,
-    "score_reasons": [
-      "+16 relevant department; role uncertain",
-      "+15 business / economics context",
-      "+0 visa support unclear",
-      "-10 internship not confirmed",
-      "-25 no clear student / entry-level signal",
-      "Score clamped to 0 (raw -4)"
-    ],
-    "employment_type": ""
-  },
-  {
-    "title": "PMO - Remediation",
-    "company": "Capco",
-    "location": "India - Bengaluru",
-    "country": "India",
-    "category": "Business Consulting",
-    "description": "Job Title: PMO About Us “Capco, a Wipro company, is a global technology and management consulting firm. Awarded with Consultancy of the year in the British Bank Award and has been ranked Top 100 Best Companies for Women in India 2022 by Avtar & Seramount . With our presence across 32 cities across globe, we support 100+ clients across banking, financial and Energy sectors. We are recognized for our deep transformation execution and delivery. WHY JOIN CAPCO? You will work on engaging projects with the largest international and local banks, insurance companies, payment service providers and other key players in the industry. The projects that will transform the financial services industry. MAKE AN IMPACT Innovative thinking, delivery excellence and thought leadership to help our clients transform their business. Together with our clients and industry partners, we deliver disruptive work that is changing energy and financial services. #BEYOURSELFATWORK Capco has a tolerant, open culture that values diversity, inclusivity, and creativity. CAREER ADVANCEMENT With no forced hierarchy at Capco, everyone has the opportunity to grow as we grow, taking their career into their own hands. DIVERSITY & INCLUSION We believe that diversity of people and perspective gives us a competitive advantage. Key responsibilities: Supporting remediation workshops and working sessions Scheduling meetings, managing invites and coordinating attendees preparing agenda , materials and capturing actions and decisions Maintain action tracker and follow up proactively with owners on outstanding items supporting programme documentation, reporting and general remediation admin helping ensure key activities , actions and deliverables remain on track Ideal candidate: Highly organized and proactive, with strong attention to detail, good stakeholder communication and experience supporting projects, remediation programme or similar change.",
-    "url": "https://job-boards.greenhouse.io/capco/jobs/8410973",
-    "source": "Greenhouse:capco",
-    "posted_date": "2026-11-23T13:49:06-05:00",
     "deadline": "",
     "internship": false,
     "sponsorship_text": "",
@@ -14999,6 +15124,32 @@
     "employment_type": ""
   },
   {
+    "title": "Data Engineer, Guidepoint Labs",
+    "company": "Guidepoint",
+    "location": "Toronto, Ontario, Canada",
+    "country": "Canada",
+    "category": "Data & AI",
+    "description": "About Guidepoint Labs: Frontier models have already absorbed most of the public internet and generalist tasks, but they still lack the tacit judgment of experts who do complex professional work for a living. Bridging this gap requires identifying, verifying, and engaging a significant number of experts across many, often niche, domains over an extended period of time. And the specificity matters: not a physician, but an investigator who has actually run a Phase III oncology trial; not a generalist consultant, but a reimbursement lead who has negotiated with payers. Guidepoint Labs' human data team is leading the way to solve exactly that problem for frontier model builders and researchers building frontier models, having access on day one to millions of vetted experts across effectively every industry and deep into the sub-specialties, along with mature governance, compliance, and confidentiality infrastructure. The role: Labs runs on several systems that each do one job: a sourcing platform that finds and vets experts, a contributor management tool that onboards them, an annotation platform where they do the work, and payment systems that pay them. Today those systems barely talk to each other. You will fix that. As our first Data Engineer, you own the data layer that ties Labs together. Every expert, task, review and payout should resolve to one clean record. Every dataset we ship to a lab should trace back to who made it, how it was checked and what it cost. This is a build role. You’ll build Labs’ data function from the ground up and the choices you make in your first six months become the foundation the business runs on. You will report to the Labs engineering lead and work closely with delivery, quality and central ops, and with Guidepoint's core technology team. What you'll do: Connect the platforms. Build and own the integrations and pipelines across our annotation platform, sourcing platform, contributor management tool, payment systems and Guidepoint's core expert network, so data moves without manual exports. Build one view of the expert. Create a single expert identity across systems, , quality scores and earnings in one place. Make delivery repeatable. Build the pipelines that turn raw task output into customer-ready datasets: schema validation, deduplication, versioning, format conversion and secure handoff to each lab's spec. Close the loop on payments. Reconcile accepted work against expert payouts so every dollar out maps to a unit of work that passed QA. Partner with central ops on payout accuracy and audit trails. Power quality and ops metrics. Give the quality team and project leads the data they run on: throughput, review rates, agreement scores, cost per task and project margin. Stand up the warehouse and dashboards leadership uses to run the business. Own data quality and governance. Monitoring, alerting, lineage and access controls across the stack. Handle sensitive data (PII, health and financial content, customer-confidential material) with the rigor frontier labs expect. Media types. Projects can be text, image, audio or video. The delivery pipeline bullet only implies text. What you have: 5-7+ years in data engineering, with a record of owning production pipelines end to end. Bachelor’s Degree in Computer Science, Engineering or related field. Strong SQL and Python, and comfort reading application code. You’ll work alongside our Fast API and Postgres services and should have an understanding of how applications work and interconnect to one another. Hands-on experience with a modern data stack: a cloud warehouse (Databricks, BigQuery, Redshift or Postgres at scale), orchestration (Airflow, Dagster or similar) and transformation (dbt or similar). Experience integrating internal and third-party systems through APIs, webhooks and event streams, including messy sources with no clean schema. Data modeling that holds up as the business changes. Comfort working directly with non-technical operators and turning a fuzzy ops problem into a working data system. You see a broken handoff and fix it without waiting for a ticket. Nice to have: Experience at a human data, data labeling or AI training data company, or a marketplace with a large contractor workforce. Familiarity with how post-training data is structured and consumed: SFT, preference data, rubrics, evals, RL environments. Experience with payments data, contractor payouts or financial reconciliation Experience with security and compliance frameworks such as SOC 2 or HIPAA. Experience as the first or only data engineer at a company or business unit. What We Offer: The annual base salary range for this position is 125,000-145,000 CAD . Additionally, this position is eligible for an annual discretionary bonus based on performance. You will also be eligible for the following benefits: Paid Time Off Comprehensive benefits plan Company RRSP Match Development opportunities through the LinkedIn Learning platform About Guidepoint Guidepoint powers end-to-end research workflows for the world’s best research teams. Backed by a global network of more than 2 million experts and over 1,600 employees, Guidepoint delivers real-time access to expertise, primary research, and actionable knowledge that help organizations make informed decisions. Through consultations, surveys, events, proprietary content, and AI-enabled tools, we support every stage of the decision-making process—from developing hypotheses and gathering insights to validating assumptions and building conviction for critical decisions. At Guidepoint, our success relies on the diversity of our employees, experts, and clients, which enables us to foster meaningful connections and a broad range of perspectives. We are committed to creating an inclusive and welcoming environment where individuals of all backgrounds, identities, and experiences can contribute and succeed. #LI-AP1 #LI-HYBRID This job posting is for an existing vacancy. The salary offered will be based on the successful candidate’s skills, experience, qualifications, and location. Compensation $125,000 — $145,000 CAD",
+    "url": "https://job-boards.greenhouse.io/guidepoint/jobs/8971453002",
+    "source": "Greenhouse:guidepoint",
+    "posted_date": "2026-12-08T09:13:30-05:00",
+    "deadline": "",
+    "internship": false,
+    "sponsorship_text": "",
+    "score": 0,
+    "score_reasons": [
+      "+20 preferred country (no city weighting)",
+      "+15 business / economics context",
+      "+5 data / analytics skills",
+      "+0 visa support unclear",
+      "-25 technical role is a secondary preference",
+      "-10 internship not confirmed",
+      "-25 no clear student / entry-level signal",
+      "Score clamped to 0 (raw -20)"
+    ],
+    "employment_type": ""
+  },
+  {
     "title": "Facilities Coordinator",
     "company": "Guidepoint",
     "location": "Shanghai Shi, China",
@@ -15079,6 +15230,29 @@
     "url": "https://job-boards.greenhouse.io/guidepoint/jobs/8939423002",
     "source": "Greenhouse:guidepoint",
     "posted_date": "2026-11-12T09:59:07-05:00",
+    "deadline": "",
+    "internship": false,
+    "sponsorship_text": "",
+    "score": 0,
+    "score_reasons": [
+      "+15 business / economics context",
+      "+0 visa support unclear",
+      "-10 internship not confirmed",
+      "-25 no clear student / entry-level signal",
+      "Score clamped to 0 (raw -20)"
+    ],
+    "employment_type": ""
+  },
+  {
+    "title": "Research Associate",
+    "company": "Guidepoint",
+    "location": "Gurugram, Haryana, India",
+    "country": "India",
+    "category": "Insights ",
+    "description": "Overview Guidepoint has launched a centralized Centre for Expert Acquisition (CEA) team to build and scale expert coverage across priority sectors, particularly within Private Markets.This team will operate differently from traditional recruiting. Instead of reacting to individual client requests, the CEA team builds proactive, programmatic pipelines - mapping markets, identifying priority companies and personas, and continuously recruiting high-value experts aligned to Guidepoint’s long-term strategy. This is a high-execution, outbound role with significant time spent on phone-based outreach and engagement with senior industry professionals. The role is fully in-office during US hours and is part of a new, high-visibility team being built from the ground up. Shift: US Hours (approx. 6:00 PM - 2:30 AM IST) What You’ll Do: As a Research Associate, you will play a key role in expanding Guidepoint’s expert network in targeted industries and functions. Identify and recruit senior industry professionals (executives, operators, customers, investors, subject matter experts) aligned to priority sectors Execute high-volume outbound outreach daily via phone, LinkedIn, and email Engage and communicate with senior professionals, clearly articulating Guidepoint’s value proposition Screen and qualify experts for relevance, depth of experience, and suitability Build and maintain accurate profiles in Guidepoint’s CRM systems Work closely with internal stakeholders to understand sector priorities and coverage gaps Meet and exceed weekly and monthly recruiting KPIs in a performance-driven environment Continuously refine outreach strategies based on response rates and conversion trends Support onboarding and early activation of newly recruited experts What You Have: Bachelor’s degree or higher with strong academic performance 0-2 years of experience in recruitment, B2B sales, inside sales, business development, lead generation, or similar roles Comfort with cold calling and outbound outreach as a core daily activity Strong written and verbal English communication skills Willingness and ability to work a fixed US-hours night shift from office (mandatory) Results-oriented mindset with a track record of meeting or exceeding targets Strong attention to detail and organizational skills Intellectual curiosity and willingness to learn about new industries Ability to work independently while collaborating closely within a team Who Thrives in This Role: Individuals who enjoy fast-paced, target-driven environments People comfortable speaking with senior professionals daily Self-starters who take ownership and operate with high accountability Candidates motivated by performance, growth, and building something from scratch What Makes This Role Unique: Direct exposure to senior executives, investors, and industry leaders globally Opportunity to help build a new, centralized recruiting engine from the ground up High visibility within Guidepoint’s global research and operations leadership Clear, KPI-driven performance structure with measurable impact Strong career progression into recruiting, strategic sourcing, and research roles What We Offer: Competitive base compensation with performance-linked incentives Comprehensive medical coverage Structured training and onboarding Collaborative, high-energy team environment Fast-paced, merit-driven growth opportunities About Guidepoint Guidepoint powers end-to-end research workflows for the world’s best research teams. Backed by a global network of more than 2 million experts and over 1,600 employees, Guidepoint delivers real-time access to expertise, primary research, and actionable knowledge that help organizations make informed decisions. Through consultations, surveys, events, proprietary content, and AI-enabled tools, we support every stage of the decision-making process - from developing hypotheses and gathering insights to validating assumptions and building conviction for critical decisions. At Guidepoint, our success relies on the diversity of our employees, experts, and clients, which enables us to foster meaningful connections and a broad range of perspectives. We are committed to creating an inclusive and welcoming environment where individuals of all backgrounds, identities, and experiences can contribute and succeed.",
+    "url": "https://job-boards.greenhouse.io/guidepoint/jobs/8958256002",
+    "source": "Greenhouse:guidepoint",
+    "posted_date": "2026-12-08T00:14:52-05:00",
     "deadline": "",
     "internship": false,
     "sponsorship_text": "",
@@ -15654,32 +15828,6 @@
       "+0 visa support unclear",
       "-10 internship not confirmed",
       "-25 no clear student / entry-level signal"
-    ],
-    "employment_type": ""
-  },
-  {
-    "title": "Software Engineer, Card",
-    "company": "OKX",
-    "location": "San Jose, California, United States",
-    "country": "United States",
-    "category": "AI-Native Product & Engineering Center",
-    "description": "Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and decentralized crypto applications (dApps). OKX is also a trusted brand by hundreds of large institutions seeking access to crypto markets. We are safe and reliable, backed by our Proof of Reserves. Across our multiple offices globally, we are united by our core principles: We Before Me , Do the Right Thing , and Get Things Done . These shared values drive our culture, shape our processes, and foster a friendly, rewarding, and diverse environment for every OK-er. OKX is part of OKG, a group that brings the value of Blockchain to users around the world, through our leading products OKX, OKX Wallet, OKLink and more. About the Opportunity The OKX Card Team builds the payment infrastructure connecting digital assets to global commerce. Partnering with major card networks like Visa and Mastercard, we power the OKX crypto card platform. Our team handles the full card lifecycle and payment stack—from instant issuance and real-time transaction authorization (Auth) to settlement, ledger management, and card growth engines. We also actively embrace AI-assisted development to build fast, scale cleanly, and maximize engineering velocity. What You’ll Be Doing Core Card Services: Develop and maintain reliable backend microservices in Java for card issuing, authorization pipelines, and settlement clearing. Workflow Orchestration: Utilize Temporal to manage complex, multi-step transaction lifecycles and resilient distributed state machines. Data & Ledgers: Design and optimize SQL schemas and queries to ensure exactness and speed across high-concurrency transaction ledgers. AI-Enhanced Velocity: Integrate modern AI development tools into your daily workflow to speed up coding, unit testing, and problem-solving. Growth & Features: Deliver features for promotional campaigns, rewards, and card lifecycle management to support user growth. Collaborate directly with Mandarin-speaking partners, vendors, and clients to manage daily communications, gather project requirements, and resolve operational issues. What We Look For In You Technical Core: 1–3 years of backend engineering experience proficient in Java (Spring Boot) and relational databases via SQL. Workflow Management: Direct experience or solid understanding of distributed workflow tools like Temporal (or Cadence). Card & Fintech Domain : Strong background in Fintech with a solid grasp of card transaction mechanics (Visa/Mastercard networks, Auth, clearing, and issuing workflows). AI Tooling Mindset : Proactive in using AI development tools (e.g., Copilot, AI assistants) to boost output and maintain high code quality. Soft Skills : Highly self-driven, quick learner, and excited to build secure financial products. Nice to Have Experience working directly with Card Issuing processors or Payment Service Providers (PSPs). Broad understanding of Web3 concepts or crypto-to-fiat conversion flows. Exposure to cloud-native stacks (Docker, Kubernetes, AWS/GCP). Professional working proficiency in both English and Mandarin (verbal and written) to effectively communicate with Mandarin-speaking stakeholders and review Chinese-language business documents. Perks & Benefits Competitive total compensation package L&D programs and Education subsidy for employees' growth and development Various team building programs and company events Wellness and meal allowances Comprehensive healthcare schemes for employees and dependants More that we love to tell you along the process! The base salary range for this position is $133,752 to $200,628. The salary offered depends on a variety of factors, including job-related knowledge, skills, experience, and market location. In addition to the salary, a performance bonus and long-term incentives may be provided as part of the compensation package, as well as a full range of medical, financial, and/or other benefits, dependent on the position offered. Applicants should apply via OKX internal or external careers site. OKX is committed to equal employment opportunities regardless of race, color, genetic information, creed, religion, sex, sexual orientation, gender identity, lawful alien status, national origin, age, marital status, and non-job related physical or mental disability, or protected veteran status. Pursuant to the San Francisco Fair Chance Ordinance, we will consider employment-qualified applicants with arrest and conviction records. #LI-HYBRID #LI-ED1 Notice: All official OKX vacancies are published on this website. While roles may appear on selected third-party platforms from time to time, information on other sites may be inaccurate or outdated. If in doubt, please apply directly through our official careers website. Information collected and processed as part of the recruitment process of any job application you choose to submit is subject to OKX 's Candidate Privacy Notice .",
-    "url": "https://job-boards.greenhouse.io/okx/jobs/8209722003",
-    "source": "Greenhouse:okx",
-    "posted_date": "2026-11-19T17:00:52-05:00",
-    "deadline": "",
-    "internship": false,
-    "sponsorship_text": "Partnering with major card networks like Visa and Mastercard, we power the OKX crypto card platform. Card & Fintech Domain : Strong background in Fintech with a solid grasp of card transaction mechanics (Visa/Mastercard networks, Auth, clearing, and issuing workflows).",
-    "score": 0,
-    "score_reasons": [
-      "+16 relevant department; role uncertain",
-      "+15 business / economics context",
-      "+5 data / analytics skills",
-      "+0 work authorization wording saved; eligibility not assessed",
-      "-25 technical role is a secondary preference",
-      "-10 internship not confirmed",
-      "-25 no clear student / entry-level signal",
-      "Score clamped to 0 (raw -24)"
     ],
     "employment_type": ""
   },
@@ -17133,31 +17281,6 @@
   {
     "title": "Software Engineer, Controllers Technology",
     "company": "Point72",
-    "location": "Bengaluru, India ",
-    "country": "India",
-    "category": "Technology",
-    "description": "JOB TITLE Software Engineer, Controller’s Technology A CAREER WITH POINT72’S TECHNOLOGY TEAM As Point72 reimagines the future of investing, our Technology group is constantly improving our company’s IT infrastructure, positioning us at the forefront of a rapidly evolving technology landscape. We’re a team of experts experimenting, discovering new ways to harness the power of open source solutions, and embracing enterprise agile methodology. We encourage professional development to ensure you bring innovative ideas to our products while satisfying your own intellectual curiosity. WHAT YOU’LL DO As a software engineer on the Controller’s Technology team, you will use your programming expertise to design, develop, and support ETL, data warehouse, process flow, PnL validation and adjustment tools, and PnL reporting framework to modernize the PnL reporting platform and streamline the business process. Build analytical tools on a next generation technology platform to facilitate understanding of performance for Firm management and portfolio managers as well the reporting requirements of our Finance, Operations, Audit, and Technology functions. Develop quantitative understanding of PnL process and data flow to anticipate new requirements Innovate and improve our capabilities to deliver high quality products to our business partners Solving complex and challenging problems through the application of creative and unique solutions using the latest technology WHAT’S REQUIRED Strong data engineering, analytics, ETL and reconciliation skills using T-SQL, Python, Airflow etc. Bachelor’s in computer science, or related technical field with 5 years of programming experience End-to-end system design, development, support, and user coordination experience Strong development skills using Python, or C#. Strong data visualization skills using JS/React etc. A plus to have prior experience in financial industry working with Risk, valuation or trading systems Team player with excellent written and verbal communication skills Commitment to the highest ethical standards WE TAKE CARE OF OUR PEOPLE We invest in our people, their careers, their health, and their well-being. When you work here, we provide: Health care benefits Maternity, Adoption & related leave policies Generous paternity and family care leave policies Employee Assistance Program & Mental wellness programs Transportation support Tuition assistance ABOUT POINT72 Point72 is a leading global alternative investment firm led by Steven A. Cohen. Building on more than 30 years of investing experience, Point72 seeks to deliver superior returns for its investors through fundamental and systematic investing strategies across asset classes and geographies. We aim to attract and retain the industry's brightest talent by cultivating an investor-led culture and committing to our people's long-term growth. For more information, visit https://point72.com/.",
-    "url": "https://boards.greenhouse.io/point72/jobs/8568265002?gh_jid=8568265002",
-    "source": "Greenhouse:point72",
-    "posted_date": "2026-06-25T04:20:13-04:00",
-    "deadline": "",
-    "internship": false,
-    "sponsorship_text": "",
-    "score": 0,
-    "score_reasons": [
-      "+15 business / economics context",
-      "+5 data / analytics skills",
-      "+0 visa support unclear",
-      "-25 technical role is a secondary preference",
-      "-10 internship not confirmed",
-      "-25 no clear student / entry-level signal",
-      "Score clamped to 0 (raw -40)"
-    ],
-    "employment_type": ""
-  },
-  {
-    "title": "Software Engineer, Controllers Technology",
-    "company": "Point72",
     "location": "Warsaw",
     "country": "",
     "category": "Technology",
@@ -17928,6 +18051,29 @@
     "employment_type": ""
   },
   {
+    "title": "Android Engineer, Terminal, US",
+    "company": "Stripe",
+    "location": "San Francisco, Seattle",
+    "country": "United States",
+    "category": "8512 Terminal - Eng",
+    "description": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world's largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career. About the team Stripe Terminal helps our users extend their online presence to the physical world. The Terminal team's mission is to make it as easy for businesses to accept in-person payments as the Stripe API has done for online payments. Stripe was founded to make it easier for developers to accept payments. We've solved a small part of that problem, but our ambition is to go much further. Android engineers on the Terminal team will build and enhance the Device Platform including the applications and services that run on the physical Terminal devices. This also includes building the frameworks for other engineers, both internal and external to Stripe, to develop on our custom platform with ease. What you'll do Responsibilities Design, build, and maintain Android apps and SDKs in Kotlin Develop Android payment applications for a variety of devices and form factors Work with engineers, product managers, designers, and stakeholders across the company to bring new features and products to Stripe's mobile users Collaborate with Android developers who work on the Stripe mobile apps and Stripe Terminal to set best practices for Android development across the company Work with user research and product design to understand users and address their needs Who you are We're looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement. Minimum requirements Have a strong technical background, with 2–6 years of experience in Android development. Listen well and internalize the best ideas from all over the organization. Prefer simple solutions and designs over complex ones, and have a good intuition for what is lasting and scalable. Thrive in a collaborative environment involving different stakeholders and subject matter experts. Put yourself in the shoes of your users and be a steward of crafting great developer and consumer experiences. Preferred qualifications Custom hardware experience on the Android platform Payments expertise or knowledge Backend infrastructure or services experience Based in the PST time zone",
+    "url": "https://stripe.com/jobs/search?gh_jid=8465328",
+    "source": "Greenhouse:stripe",
+    "posted_date": "2026-12-08T17:28:08-05:00",
+    "deadline": "",
+    "internship": false,
+    "sponsorship_text": "",
+    "score": 0,
+    "score_reasons": [
+      "+15 business / economics context",
+      "+0 visa support unclear",
+      "-10 internship not confirmed",
+      "-25 no clear student / entry-level signal",
+      "Score clamped to 0 (raw -20)"
+    ],
+    "employment_type": ""
+  },
+  {
     "title": "AR Analyst",
     "company": "Stripe",
     "location": "Bangalore",
@@ -18207,30 +18353,6 @@
     "url": "https://stripe.com/jobs/search?gh_jid=7967890",
     "source": "Greenhouse:stripe",
     "posted_date": "2026-07-22T15:16:54-04:00",
-    "deadline": "",
-    "internship": false,
-    "sponsorship_text": "",
-    "score": 0,
-    "score_reasons": [
-      "+15 business / economics context",
-      "+5 data / analytics skills",
-      "+0 visa support unclear",
-      "-10 internship not confirmed",
-      "-25 no clear student / entry-level signal",
-      "Score clamped to 0 (raw -15)"
-    ],
-    "employment_type": ""
-  },
-  {
-    "title": "Consumer Operations Associate",
-    "company": "Stripe",
-    "location": "Bengaluru",
-    "country": "India",
-    "category": "4199 Consumer Operations - SDC",
-    "description": "Who We Are Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career. About The Team Stripe was built with simplicity in mind, and Link extends that idea to consumers. Link lets people save their payment details once and pay quickly and securely wherever they shop. The Consumer Support Operations team makes sure that when something goes wrong, consumers get a fast, clear, and trustworthy resolution. Our mission is to give every Link consumer the best support experience possible. Consumers come to us about their money and their personal information, so the stakes are high and trust is easy to lose. Our team handles issues such as account access, identity verification, payments, and disputes. Doing this well takes an understanding of Link, of money movement and the financial industry, and of the consumer protections that apply. We build much of this support experience ourselves, from resolution paths to the processes behind them, and we treat operations as an enabler of Link's growth rather than a cost center. What You’ll Do Consumer Support Operations Associate is part of a global team that supports consumers who use Link (link.com). We are looking for dynamic and curious people who are passionate about solving consumer issues, building scalable resolution paths, and driving process improvements. In this role, you will play a front-line part in our Tier 2 support team, resolving escalated cases and helping Link earn consumers' trust as it grows. If you like challenging, high-volume problems and are an amazing teammate, we want to hear from you! Responsibilities: Independently investigate and resolve escalated consumer cases for Link, including complex issues that don't have a step-by-step workflow Build confidence handling sensitive issues, such as account access, identity verification, payment disputes, and consumer-protection concerns, and become a go-to resource for specific Link workflows and products Use data to analyze case trends, quantify impact, and own your personal performance metrics, proactively finding ways to improve them Build and improve resolution paths, and propose and implement workflow improvements that help scale Link support and improve the consumer experience Who You Are We’re looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement. Minimum Requirements You have a user first mindset and are energized by the challenge of solving difficult problems You have excellent communication skills, both written and verbally You excel in analytical thinking and problem solving You might have prior experience in customer service or internal/external user facing operations You enjoy learning about technical products and processes, you are an organized, self-starter with passion for finding solutions to our consumer’s challenges You have a process-oriented mindset and ability to get things done You enjoy working in an in-office environment with strong cross team collaboration and support You are able to prioritize and enjoy working in a quick-moving environment You are humble and have a proven track record for working well across teams and with external partners You’re willing to work a weekend shift pattern of Sat-Sun and 3 week days, the SDC operates during daytime hours in 9 hour shifts (including 1 hour paid lunch break) scheduled to fall between the hours of 6am and 10pm. Preferred Qualifications: Prior experience or knowledge in user support in a medium-big sized tech company Prior experience working on projects or process improvement initiatives Consumer Day You're willing to periodically work a weekend day for which you will receive a weekday off in lieu; the SDC operates during daytime hours in 9 hour shifts (including 1 hour paid lunch break) scheduled to fall between the hours of 6am and 10pm. Consumer Weekend Day You’re willing to work a weekend shift pattern (either Sun-Thur (with Fri and Sat off) or Tue-Sat (with Sun and Mon off) the SDC operates during daytime hours in 9 hour shifts (including 1 hour paid lunch break) scheduled to fall between the hours of 6am and 10pm.",
-    "url": "https://stripe.com/jobs/search?gh_jid=8420283",
-    "source": "Greenhouse:stripe",
-    "posted_date": "2026-12-01T03:48:36-05:00",
     "deadline": "",
     "internship": false,
     "sponsorship_text": "",
@@ -18800,6 +18922,31 @@
     "employment_type": ""
   },
   {
+    "title": "Head of Startup Sales (Grower) - AMER",
+    "company": "Stripe",
+    "location": "San Francisco",
+    "country": "United States",
+    "category": "1170 GEO Sales HQ (NA)",
+    "description": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career. About the team The AMER Startups Sales team is responsible for Stripe's fastest-growing customer segment, the companies that will become the platforms, networks, and enterprises of the future. You will be tackling the \"founder's dilemma\" at scale: how do we maintain the intimacy of a 1:1 relationship with thousands of companies, while building highly intelligent systems that scale? Startups represent a disproportionate share of Stripe's long-term value, and this team ensures those relationships deepen over time. What you’ll do As Head of Startup Sales (Grower), you will lead the organization responsible for growing and expanding Stripe's relationships with thousands of startup accounts post-activation. This is an expansion engine for the highly strategic Startups segment. Your teams will drive multi-product adoption, identify and act on growth signals, and build coverage models calibrated for the unique economics of high-growth startups. You will be a second-line leader managing frontline managers across multiple specialized sub-teams, each with distinct operating rhythms and coverage ratios. You'll partner cross-functionally with product specialists, solutions architects, customer success, and marketing to build the motions that turn early-stage activations into deep, multi-product platform relationships. This role reports to the Head of Startups. Develop the long-term vision and operating model for Startup (Grower), building specialized sub-teams with distinct charters Drive multi-product expansion across a large portfolio of accounts at varying stages of growth, from pre-PMF through rapid scale Build and operationalize structured expansion cadences, ensuring every high-potential account has a product-attach strategy Design coverage models that balance high-touch investment on the highest-growth accounts with signal-driven, AI-augmented coverage at scale Partner with product specialist teams (billing, treasury, platform products) to build co-sell motions that compound revenue across the Stripe platform Create the systems that detect breakout accounts accelerating within the portfolio, and ensure they receive the right coverage at the right moment Make hiring decisions, refine ideal candidate profiles by sub-team, and build a team development engine that grows AEs from early-career through senior Design comp and incentive structures that reward expansion and product depth Own the forecasting and pipeline operating rhythm for a segment with unique leading and lagging indicators Work cross-functionally across Product, Engineering, Marketing, and Operations to shape Stripe's startup experience and influence roadmap priorities based on what you hear from customers Who you are We are looking for a candidate with proven success scaling tech sales teams, strong analytical and relationship-building skills, and a genuine passion for the startup ecosystem. Minimum requirements 10+ years of experience leading high-growth sales organizations, with 3+ years as a second-line manager, specifically building specialized sub-teams with distinct operating models. Proven success driving multi-product platform growth through value-based selling, structured expansion funnels, cross-sell motions, and customer lifecycle design. Strong systems thinker with quantitative skills to model portfolio economics, coverage ratios, and signal-driven investment decisions. Ability to hire and develop high-performance AEs across various seniority levels while managing long-horizon economics and compounding returns. Demonstrated success partnering cross-functionally with product, specialist overlays, and customer success teams in a complex platform environment. Preferred Qualifications Experience with startups as customers, understanding the nature of high-growth companies and require purpose-built coverage Prior experience at a high-growth technology or infrastructure company Familiarity with payments, fintech, or financial infrastructure Experience designing comp plans for expansion-focused teams Track record of building or leveraging AI/automation to scale coverage beyond linear headcount growth Leadership Style You are a \"player-coach\" who can zoom into the details of a specific startup’s strategy while simultaneously zooming out to shape our long-term operating rhythm. You ensure the customer remains the north star of everything that we do and that our growth motions genuinely deliver value at every stage of the startup lifecycle.You thrive in high-velocity environments and can lead through influence in a matrixed organization. You will embody Stripe’s core operating principles in your day-to-day leadership: User first: You will advocate for the startup founder’s experience, ensuring our growth motions and product expansions solve genuine business problems for our users. Stay curious: You will constantly seek to understand the evolving startup landscape, experimenting to improve how we serve our fastest-growing segment. Collaborate egolessly: You will work seamlessly across Stripe prioritizing the collective success of the Startups mission over individual or team-specific accolades.",
+    "url": "https://stripe.com/jobs/search?gh_jid=8110416",
+    "source": "Greenhouse:stripe",
+    "posted_date": "2026-08-11T17:12:37-04:00",
+    "deadline": "",
+    "internship": false,
+    "sponsorship_text": "",
+    "score": 0,
+    "score_reasons": [
+      "+12 student / early-career signal: early-career",
+      "+15 business / economics context",
+      "+5 data / analytics skills",
+      "+0 visa support unclear",
+      "-30 senior/manager role",
+      "-25 requires 10+ years experience (source wording; verify)",
+      "Score clamped to 0 (raw -23)"
+    ],
+    "employment_type": ""
+  },
+  {
     "title": "Infrastructure Engineer, Workflow Engine",
     "company": "Stripe",
     "location": "Seattle, WA ",
@@ -19227,30 +19374,6 @@
     "employment_type": ""
   },
   {
-    "title": "People Systems Administrator",
-    "company": "Stripe",
-    "location": "Mexico City",
-    "country": "",
-    "category": "6510 People Operations",
-    "description": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies, from the world’s largest enterprises to the most ambitious startups, use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career. About the team Recruiting depends on systems that work reliably for recruiters, hiring managers, interviewers, and candidates. The Recruiting Systems Operations Administrator helps keep those systems running and improves the support experience around them. You’ll work closely with Recruiting Operations, Global People Operations, and People Systems. This role supports a clear division of work between routine service delivery and the system governance, integrations, complex configuration, and strategic work owned by Recruiting Systems. What you’ll do Working CDMX business hours while partnering across Americas time zones, you’ll manage a defined Tier 2 Recruiting Systems portfolio. You’ll troubleshoot tool issues, resolve requests, track recurring problems, and partner with People Systems on improvements. This hands-on role is well suited to someone who enjoys working across systems, applying sound judgment within established processes, and making complex operations easier for others. Responsibilities Manage and resolve Tier 2 support requests through established channels, maintaining clear requester updates, case records, and handoff notes Troubleshoot recruiting systems, including DocuSign, Gem, LinkedIn Talent Insights, HackerRank, Harver, BrightHire, Qualtrics, Eightfold, Greenhouse, and related platforms Process recruiting workflow requests, including assessment updates, job-posting changes, candidate-record updates, approved offer amendments, requisition pooling and unpooling, and requests to keep jobs open temporarily or close inactive jobs Monitor request volume, aging, service-level expectations, and recurring issues to identify risks and opportunities to improve support Create and improve runbooks, templates, knowledge-base content, intake forms, and self-service guidance based on common request patterns Participate in release testing, validation, quality reviews, recurring Recruiting operations cycles, and reviews of queue trends, documentation gaps, and operational risks Partner with People Systems administrators on releases and support priorities, providing complete handoffs when requests require expertise in areas such as complex configuration, integrations, reporting, privacy, security, policy interpretation, or permissions Who you are We’re looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement. Minimum requirements Experience in recruiting operations, People operations, service delivery, systems support, customer support, or a similar operations environment, including managing a request queue, ticketing system, or case-management process Ability to troubleshoot system issues, follow defined processes, document work clearly, and identify when escalation is needed Strong attention to detail, organization, follow-through, and the ability to prioritize competing requests while providing clear, timely updates Experience handling confidential candidate, recruiting, or employee information with discretion, and comfort learning enterprise systems and working across multiple tools Experience with Jira, Salesforce, or a comparable ticketing or case-management tool, and professional fluency in English Preferred qualifications Experience with Greenhouse or another applicant tracking system Experience supporting recruiting technology such as BrightHire, LinkedIn Recruiter, LinkedIn Talent Insights, GoodTime, Gem, HackerRank, DocuSign, Qualtrics, Harver, or Eightfold Experience in Recruiting Operations, Talent Acquisition Coordination, People Systems, or software-as-a-service administration Experience supporting offer processes, job-posting management, interview operations, or recruiter onboarding Experience creating or maintaining standard operating procedures, runbooks, and knowledge articles Basic spreadsheet, reporting, or data-quality skills Familiarity with service-level agreements, queue metrics, audit controls, or release testing Spanish fluency What success looks like in your first six months Independently manage your Tier 2 support portfolio with prompt resolutions and clear status updates Provide reliable coverage across Americas time zones and set transparent escalation expectations for recruiters and partners Resolve standard issues across DocuSign, Gem, LinkedIn Talent Insights, HackerRank, Harver, and Greenhouse Escalate Tier 3 requests to the correct People Systems owner with complete context Maintain accurate ticket records, handoffs, runbooks, and knowledge-base guides that improve self-service Improve the reliability of recruiting technology for recruiters, hiring managers, interviewers, and candidates Build the platform knowledge needed to take on additional approved support responsibilities over time",
-    "url": "https://stripe.com/jobs/search?gh_jid=8227572",
-    "source": "Greenhouse:stripe",
-    "posted_date": "2026-09-24T15:48:47-04:00",
-    "deadline": "",
-    "internship": false,
-    "sponsorship_text": "",
-    "score": 0,
-    "score_reasons": [
-      "+15 business / economics context",
-      "+5 data / analytics skills",
-      "+0 visa support unclear",
-      "-10 internship not confirmed",
-      "-25 no clear student / entry-level signal",
-      "Score clamped to 0 (raw -15)"
-    ],
-    "employment_type": ""
-  },
-  {
     "title": "Processing Cost Analyst",
     "company": "Stripe",
     "location": "IN-Bengaluru",
@@ -19330,29 +19453,6 @@
     "url": "https://stripe.com/jobs/search?gh_jid=8351504",
     "source": "Greenhouse:stripe",
     "posted_date": "2026-11-04T08:57:16-05:00",
-    "deadline": "",
-    "internship": false,
-    "sponsorship_text": "",
-    "score": 0,
-    "score_reasons": [
-      "+15 business / economics context",
-      "+0 visa support unclear",
-      "-10 internship not confirmed",
-      "-25 no clear student / entry-level signal",
-      "Score clamped to 0 (raw -20)"
-    ],
-    "employment_type": ""
-  },
-  {
-    "title": "Recruiting Scheduler (SF)",
-    "company": "Stripe",
-    "location": "SF",
-    "country": "",
-    "category": "6523 Recruiting Enablement",
-    "description": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career. About the team At Stripe, we want to give every candidate a stellar experience, no matter the outcome of their interview. Our Recruiting Coordination team manages several aspects of recruiting administration to provide a great experience for our candidates, shepherding them through the entire process. Initially on a 11-month fixed term contract, this role will involve playing a key role in the coordination of the interview process across many regions, functions and role types. What you’ll do Responsibilities Schedule high volume interviews for Stripe candidates globally, with speed and efficiency Work closely with recruiters and interviewers in delivering a great candidate experience throughout the interview process Solve problems and adapt quickly as priorities change, while handling sensitive information with discretion Work closely with other coordinators and cross-functional partners to support hiring Own the onsite candidate experience, acting as their primary host in the office to ensure a seamless and welcoming experience Who you are We're looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement. Minimum requirements Highly organized with the ability to prioritize multiple stakeholders and tasks while managing their work time efficiently Excellent verbal and written communication skills, with an appropriate blend of professionalism and friendliness Preferred qualifications 1+ years of experience in an admin/coordination-based role in a fast-paced environment Ability to be a team player; adept at working with multiple people at any given time Incredible organizational skills; superb attention to detail Flexibility: able to shift tasks and priorities in a big way at the drop of a hat; comfortable working with ambiguity Creative and process-driven: you’re constantly looking for ways to make things work more efficiently Ability to connect and interact with different types of people Project management experience a plus",
-    "url": "https://stripe.com/jobs/search?gh_jid=8231145",
-    "source": "Greenhouse:stripe",
-    "posted_date": "2026-09-25T11:28:04-04:00",
     "deadline": "",
     "internship": false,
     "sponsorship_text": "",
@@ -19772,31 +19872,6 @@
       "-10 internship not confirmed",
       "-25 no clear student / entry-level signal",
       "Score clamped to 0 (raw -45)"
-    ],
-    "employment_type": ""
-  },
-  {
-    "title": "Software Engineer, Payments and Risk",
-    "company": "Stripe",
-    "location": "Dublin",
-    "country": "Ireland",
-    "category": "8511 PayIntel - Eng",
-    "description": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world's largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career. About the team The Payments organization focuses on developing products and platforms that enable users to accept payments from customers efficiently. This includes building APIs for processing payments, enabling regional, non-card payment options, and extending Stripe's capabilities to make it easy for businesses to accept in-person payments. The Risk Engineering organization develops products that minimize financial and regulatory risks while ensuring a seamless user experience, thereby safeguarding Stripe's brand and financial stability. The Payments Intelligence team is dedicated to simplifying and scaling online payments for merchants. Our primary objective is to maximize payment performance by optimizing conversion rates, minimizing costs, and managing fraud, regardless of whether a merchant processes payments via Stripe. We are responsible for developing products such as Radar, Authorization Boost and Authentication, focusing on the creation of high-performance services and seamless user experiences. Team matching—exact team matching for one of the subteams within this org will begin during final stages. Please note we may also consider you for different orgs based on your experience, location, etc. What you'll do We're looking for software engineers who are interested in building software services and platforms that impact thousands of employees and millions of Stripe users, regardless of whether they're an end user, developer, or partner. Responsibilities Work with a wide range of systems, processes, and technologies to own and solve problems from end-to-end Work closely with engineers, designers, and product managers to build new features and products Uphold our high engineering standards and bring consistency to the many codebases and processes you encounter Build elegant APIs and user experiences that enable merchants to run and scale their businesses on top of Stripe Contribute to the design and architecture of the next generation of Stripe's infrastructure, to meet the high-growth needs of our company and customers for years to come Who you are We're looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement. Minimum requirements 2–12+ years of industry software engineering experience (does not include internships or co-ops) You work effectively across the stack from top to bottom, comfortably navigating codebases with different languages and tools You're equally comfortable shipping user-facing experiences as you are writing custom queries to analyze experiment results Strong coding skills in any programming language (we understand new languages can be learned on the job, so our interview process is language-agnostic) Strong collaboration skills, with the ability to work across workstreams within your team and contribute to your peers' success Ability to thrive on a high level of autonomy and responsibility, and think of yourself as entrepreneurial Interest in working as a generalist across varying technologies and stacks to solve problems and delight both internal and external users Preferred qualifications Experience working in high-growth teams similar to Stripe Experience building financial systems or tools for financial experts",
-    "url": "https://stripe.com/jobs/search?gh_jid=8261012",
-    "source": "Greenhouse:stripe",
-    "posted_date": "2026-10-08T10:04:57-04:00",
-    "deadline": "",
-    "internship": false,
-    "sponsorship_text": "",
-    "score": 0,
-    "score_reasons": [
-      "+12 student / early-career signal: internships",
-      "+15 business / economics context",
-      "+5 data / analytics skills",
-      "+0 visa support unclear",
-      "-25 technical role is a secondary preference",
-      "-25 requires 12+ years experience (source wording; verify)",
-      "Score clamped to 0 (raw -18)"
     ],
     "employment_type": ""
   },
