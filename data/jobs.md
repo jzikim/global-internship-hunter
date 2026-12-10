@@ -57,7 +57,6 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 52 | Point72 | [2027 Economist Intern](https://boards.greenhouse.io/point72/jobs/8932491002?gh_jid=8932491002) | Singapore | Singapore | Greenhouse:point72 |
 | 52 | Stripe | [Integration Reliability Engineer Intern, Technical Operations](https://stripe.com/jobs/search?gh_jid=8186367) | Singapore | Singapore | Greenhouse:stripe |
 | 51 | Agoda | [\[Summer Internship 2027\] Thailand Government Affairs Intern](https://job-boards.greenhouse.io/agoda/jobs/8357802) |  | Bangkok, Thailand | Greenhouse:agoda |
-| 51 | Capco | [Capco Summer Internship Program - Sales - CHI 2027](https://job-boards.greenhouse.io/capco/jobs/8412194) | United States | US - Chicago | Greenhouse:capco |
 | 51 | Point72 | [Long/Short Equity Support Research Intern, Hong Kong](https://boards.greenhouse.io/point72/jobs/8899750002?gh_jid=8899750002) | Hong Kong | Hong Kong | Greenhouse:point72 |
 | 50 | AlphaSights | [Intern, Client Service, Arabic Speaker, 2027](https://www.alphasights.com/careers/open-roles?gh_jid=8196989) | United Arab Emirates | Dubai | Greenhouse:alphasights |
 | 50 | AlphaSights | [Intern, Client Service, English Speaker, 2027](https://www.alphasights.com/careers/open-roles?gh_jid=8196983) | United Arab Emirates | Dubai | Greenhouse:alphasights |
@@ -235,8 +234,10 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 27 | Guidepoint | [Strategic Research Associate](https://job-boards.greenhouse.io/guidepoint/jobs/8349319002) | Japan | 東京都, Japan | Greenhouse:guidepoint |
 | 27 | Guidepoint | [Talent Acquisition Intern](https://job-boards.greenhouse.io/guidepoint/jobs/8938678002) | Japan | 東京都, Japan | Greenhouse:guidepoint |
 | 27 | Guidepoint | [Tokyo Guidepoint Career Mixer 2027 /](https://job-boards.greenhouse.io/guidepoint/jobs/8949445002) | Japan | 東京都, Japan | Greenhouse:guidepoint |
+| 27 | Ninja Van | [Admin Intern](https://jobs.lever.co/ninjavan/ebebdaa7-c7a8-4b54-b667-08335b8db9bf) |  | Cabuyao, Laguna, Philippines | Lever:ninjavan |
 | 27 | Ninja Van | [Intern Route To Market](https://jobs.lever.co/ninjavan/ad601283-433c-4d04-89f7-2f9dc24c09a8) |  | Shah Alam, Selangor, Malaysia | Lever:ninjavan |
 | 27 | Ninja Van | [Internship Regional Crossborder](https://jobs.lever.co/ninjavan/c6c3013c-09cf-4d36-bc83-8b170d1d737d) |  | Subang Jaya, Selangor, Malaysia | Lever:ninjavan |
+| 27 | Point72 | [Point72 Academy Coffee Chats — Class of 2029 (EMEA)](https://boards.greenhouse.io/point72/jobs/8974521002?gh_jid=8974521002) | United Kingdom | United Kingdom | Greenhouse:point72 |
 | 25 | Adyen | [Enterprise Business Development Representative](https://job-boards.greenhouse.io/adyen/jobs/7645721) |  | Prague | Greenhouse:adyen |
 | 25 | Adyen | [Enterprise Business Development Representative](https://job-boards.greenhouse.io/adyen/jobs/7656959) | Germany | Berlin | Greenhouse:adyen |
 | 25 | Adyen | [Enterprise Business Development Representative](https://job-boards.greenhouse.io/adyen/jobs/8349157) |  | Stockholm | Greenhouse:adyen |
@@ -276,14 +277,12 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 25 | Capco | [Data Analyst with German language](https://job-boards.greenhouse.io/capco/jobs/5218045) |  | Czech Republic - Prague | Greenhouse:capco |
 | 25 | Capco | [Data Analyst with German language](https://job-boards.greenhouse.io/capco/jobs/6299628) |  | Czech Republic - Brno | Greenhouse:capco |
 | 25 | Capco | [Data Analyst – Python, SQL & PySpark (Financial Services)](https://job-boards.greenhouse.io/capco/jobs/8349196) |  | Poland - Warsaw | Greenhouse:capco |
-| 25 | Capco | [Data Business Analyst – GCP / Hadoop](https://job-boards.greenhouse.io/capco/jobs/8191034) |  | Poland - Cracow | Greenhouse:capco |
 | 25 | Capco | [Digital Business Analyst](https://job-boards.greenhouse.io/capco/jobs/8429751) |  | Poland - Cracow | Greenhouse:capco |
 | 25 | Capco | [Finance, Risk & Compliance](https://job-boards.greenhouse.io/capco/jobs/8266965) | India | India - Mumbai | Greenhouse:capco |
 | 25 | Capco | [Management Consultant - Finance Transformation](https://job-boards.greenhouse.io/capco/jobs/8416574) | United Kingdom | UK - London | Greenhouse:capco |
 | 25 | Capco | [Management Consultant – Commercial & Specialty Insurance](https://job-boards.greenhouse.io/capco/jobs/7658016) | United Kingdom | UK - London | Greenhouse:capco |
 | 25 | Capco | [MO - Business Analyst](https://job-boards.greenhouse.io/capco/jobs/8230038) | India | India | Greenhouse:capco |
 | 25 | Capco | [Product Analyst](https://job-boards.greenhouse.io/capco/jobs/8377532) | India | India | Greenhouse:capco |
-| 25 | Capco | [Product Owner (Commercial and Specialty Insurance)](https://job-boards.greenhouse.io/capco/jobs/7372278) |  | Poland | Greenhouse:capco |
 | 25 | Capco | [Product Owner – Payments](https://job-boards.greenhouse.io/capco/jobs/8185818) |  | Belgium - Brussels | Greenhouse:capco |
 | 25 | Capco | [Product Owner-Insurance](https://job-boards.greenhouse.io/capco/jobs/8420043) | India | India - Bengaluru | Greenhouse:capco |
 | 25 | Capco | [Strategy Consultant - Payment](https://job-boards.greenhouse.io/capco/jobs/8163981) |  | Malaysia - Kuala Lumpur | Greenhouse:capco |
@@ -300,7 +299,6 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 25 | Schonfeld | [AI Strategy Analyst](https://job-boards.greenhouse.io/schonfeld/jobs/8031499) | United Kingdom | London, England, United Kingdom | Greenhouse:schonfeld |
 | 25 | Schonfeld | [Product Controller](https://job-boards.greenhouse.io/schonfeld/jobs/8185693) | United Kingdom | London, England, United Kingdom | Greenhouse:schonfeld |
 | 25 | Schonfeld | [Systematic Portfolio Strategy and Risk Analyst (NYC or Miami)](https://job-boards.greenhouse.io/schonfeld/jobs/7402926) | United States | Miami, Florida, United States; New York, New York, United States | Greenhouse:schonfeld |
-| 25 | Stripe | [Americas Field Marketing, Velocity](https://stripe.com/jobs/search?gh_jid=8332884) | United States | US Remote | Greenhouse:stripe |
 | 25 | Stripe | [Analytics Engineer](https://stripe.com/jobs/search?gh_jid=8430938) | United States | New York or San Francisco | Greenhouse:stripe |
 | 25 | Stripe | [Bridge Product Accountant](https://stripe.com/jobs/search?gh_jid=8262032) | India | Bengaluru | Greenhouse:stripe |
 | 25 | Stripe | [Business Operations](https://stripe.com/jobs/search?gh_jid=8421413) | United States | San Francisco, CA  | Greenhouse:stripe |
@@ -325,7 +323,6 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 21 | OKX | [Ad Creative Strategist (AIGC Creative Producer)](https://job-boards.greenhouse.io/okx/jobs/8032284003) | Singapore | Singapore, Singapore | Greenhouse:okx |
 | 21 | OKX | [Design System Designer, OKDS](https://job-boards.greenhouse.io/okx/jobs/6246532003) | Singapore | Singapore, Singapore | Greenhouse:okx |
 | 21 | Stripe | [Data Scientist](https://stripe.com/jobs/search?gh_jid=5895430) | Canada | Toronto | Greenhouse:stripe |
-| 21 | Stripe | [Data Scientist, FX Quantitative Research](https://stripe.com/jobs/search?gh_jid=8346778) | Canada | Toronto | Greenhouse:stripe |
 | 21 | Stripe | [Designer, Web Presence & Platform](https://stripe.com/jobs/search?gh_jid=8397257) | Canada | Canada | Greenhouse:stripe |
 | 21 | Xendit | [UX Researcher](https://job-boards.greenhouse.io/xendit/jobs/7992382003) | Singapore | Bangkok, Thailand; Jakarta, Indonesia; Kuala Lumpur, Malaysia; Manila, Philippines; Singapore, Singapore | Greenhouse:xendit |
 | 20 | Capco | [Business Analyst* – Capital Markets (Middle & Back Office Operations)](https://job-boards.greenhouse.io/capco/jobs/8355144) | Germany | Germany - Frankfurt am Main | Greenhouse:capco |
@@ -405,6 +402,7 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 1 | Capco | [Accounting Analyst](https://job-boards.greenhouse.io/capco/jobs/8401798) | India | India | Greenhouse:capco |
 | 1 | Capco | [Aladdin platform consultant](https://job-boards.greenhouse.io/capco/jobs/8001028) | United Kingdom | UK - London | Greenhouse:capco |
 | 1 | Capco | [Alto Analyst](https://job-boards.greenhouse.io/capco/jobs/8411118) | India | India | Greenhouse:capco |
+| 1 | Capco | [Analista de Negócios Pleno - Ênfase em Planejamento de Contratos - Híbrido - Macaé/RJ](https://job-boards.greenhouse.io/capco/jobs/8468355) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
 | 1 | Capco | [Analista de Negócios Pleno - Ênfase em Planejamento de Contratos - Híbrido - Rio de Janeiro/RJ](https://job-boards.greenhouse.io/capco/jobs/8457028) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
 | 1 | Capco | [Analista de Operações Pleno - Híbrido - Santos-SP](https://job-boards.greenhouse.io/capco/jobs/8412507) |  | Brazil - Sao Paulo | Greenhouse:capco |
 | 1 | Capco | [Analista de Operações Sênior - Híbrido - Santos-SP](https://job-boards.greenhouse.io/capco/jobs/8414629) |  | Brazil - Sao Paulo | Greenhouse:capco |
@@ -419,6 +417,7 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 1 | Capco | [Business Process Analyst](https://job-boards.greenhouse.io/capco/jobs/8236409) |  | Belgium - Brussels | Greenhouse:capco |
 | 1 | Capco | [Change - BA- TITOS (trade settlements)](https://job-boards.greenhouse.io/capco/jobs/8418972) | India | India - Mumbai | Greenhouse:capco |
 | 1 | Capco | [Change Management Consultant – Banking & Wealth Transformation](https://job-boards.greenhouse.io/capco/jobs/8245092) |  | Malaysia - Kuala Lumpur | Greenhouse:capco |
+| 1 | Capco | [Consultant - Program/Project Management](https://job-boards.greenhouse.io/capco/jobs/8468596) | United States | US - New York | Greenhouse:capco |
 | 1 | Capco | [Consultor Especialista em Transformação Digital III- Híbrido - Rio de Janeiro](https://job-boards.greenhouse.io/capco/jobs/8306194) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
 | 1 | Capco | [Credit Analyst](https://job-boards.greenhouse.io/capco/jobs/8330501) | India | India | Greenhouse:capco |
 | 1 | Capco | [CRI/CRE Analyst](https://job-boards.greenhouse.io/capco/jobs/8401599) | India | India | Greenhouse:capco |
@@ -441,6 +440,7 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 1 | Capco | [Especialista de FP&A / Híbrido - Barueri - SP](https://job-boards.greenhouse.io/capco/jobs/8421300) |  | Brazil - Sao Paulo | Greenhouse:capco |
 | 1 | Capco | [FAST Configuration Analyst - Jan 2027](https://job-boards.greenhouse.io/capco/jobs/8402936) | United States | US - Orlando | Greenhouse:capco |
 | 1 | Capco | [GenAI Engineer](https://job-boards.greenhouse.io/capco/jobs/6896887) |  | Czech Republic - Brno | Greenhouse:capco |
+| 1 | Capco | [Gerente de Projetos - Ênfase em Gestão de Portfólio - Híbrido - Macaé/RJ](https://job-boards.greenhouse.io/capco/jobs/8468458) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
 | 1 | Capco | [Gerente de Projetos - Ênfase em Gestão de Portfólio - Híbrido - Rio de Janeiro/RJ](https://job-boards.greenhouse.io/capco/jobs/8457154) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
 | 1 | Capco | [ICT Risk Analyst](https://job-boards.greenhouse.io/capco/jobs/7731298) |  | Italy - Milan | Greenhouse:capco |
 | 1 | Capco | [Java Developer](https://job-boards.greenhouse.io/capco/jobs/5886720) |  | Italy - Milan | Greenhouse:capco |
@@ -461,10 +461,8 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 1 | Capco | [Management Consultant - Operational Resilience & Cyber](https://job-boards.greenhouse.io/capco/jobs/8416636) | United Kingdom | UK - Edinburgh | Greenhouse:capco |
 | 1 | Capco | [Management Consultant – Digital Banking Transformation](https://job-boards.greenhouse.io/capco/jobs/8242457) |  | Malaysia - Kuala Lumpur | Greenhouse:capco |
 | 1 | Capco | [Mid Business Analysis - Data Privacy](https://job-boards.greenhouse.io/capco/jobs/8382843) | India | India - Bengaluru; India - Chennai  | Greenhouse:capco |
-| 1 | Capco | [Mid QA Testing & Automation - Test Engineer](https://job-boards.greenhouse.io/capco/jobs/8455592) | India | India - Bengaluru | Greenhouse:capco |
 | 1 | Capco | [Operating Model BA - Credit Risk, Stress Testing](https://job-boards.greenhouse.io/capco/jobs/8416840) | India | India - Bengaluru | Greenhouse:capco |
 | 1 | Capco | [Operations Transformation Consultant with Spanish](https://job-boards.greenhouse.io/capco/jobs/8429791) |  | Poland - Cracow | Greenhouse:capco |
-| 1 | Capco | [Platform consultant - BA/PM](https://job-boards.greenhouse.io/capco/jobs/8102924) | United Kingdom | UK - London | Greenhouse:capco |
 | 1 | Capco | [PMO - Financial Services](https://job-boards.greenhouse.io/capco/jobs/5905839) |  | Italy - Milan | Greenhouse:capco |
 | 1 | Capco | [Proactive_BA Regulatory Reporting - GCB5](https://job-boards.greenhouse.io/capco/jobs/8345837) | India | India | Greenhouse:capco |
 | 1 | Capco | [Project Manager_TPRM](https://job-boards.greenhouse.io/capco/jobs/8079879) | India | India - Bengaluru | Greenhouse:capco |
@@ -480,7 +478,6 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 1 | OKX | [Quantitative Trader, Cash OTC](https://job-boards.greenhouse.io/okx/jobs/7714574003) | Hong Kong | Hong Kong, Hong Kong SAR | Greenhouse:okx |
 | 1 | Point72 | [Equity Financing Trader, Asia Pacific](https://boards.greenhouse.io/point72/jobs/8780028002?gh_jid=8780028002) | Hong Kong | Hong Kong | Greenhouse:point72 |
 | 1 | Schonfeld | [Strategist - Equity Risk](https://job-boards.greenhouse.io/schonfeld/jobs/7541293) | United Kingdom | London, England, United Kingdom | Greenhouse:schonfeld |
-| 1 | Stripe | [Data Scientist, FX Quantitative Research](https://stripe.com/jobs/search?gh_jid=8346831) | United States | New York, NY | Greenhouse:stripe |
 | 1 | Stripe | [EMEA Demand Generation, Platforms](https://stripe.com/jobs/search?gh_jid=8209626) | United Kingdom | London | Greenhouse:stripe |
 | 1 | Stripe | [FX Trading & Risk Management](https://stripe.com/jobs/search?gh_jid=8206733) | United States | New York | Greenhouse:stripe |
 | 1 | Stripe | [Social Media, Customer Support Associate (Includes Weekend Rotations)](https://stripe.com/jobs/search?gh_jid=7867328) |  | Mexico | Greenhouse:stripe |
@@ -503,6 +500,7 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 0 | Agoda | [Support Associate- 24/7 Japanese (Kuala Lumpur, requires relocation to Kuala Lumpur)](https://job-boards.greenhouse.io/agoda/jobs/8232498) |  | Kuala Lumpur  | Greenhouse:agoda |
 | 0 | Agoda | [Support Associate- Japanese Speaker 24/7 (Yokohama, requires relocation to Yokohama)](https://job-boards.greenhouse.io/agoda/jobs/8090218) |  | Yokohama | Greenhouse:agoda |
 | 0 | Agoda | [Talent Acquisition Coordinator (5-month contract)](https://job-boards.greenhouse.io/agoda/jobs/8467266) |  | Bangkok, Thailand | Greenhouse:agoda |
+| 0 | Agoda | [Workforce Management (WFM) - Capacity Planner](https://job-boards.greenhouse.io/agoda/jobs/8206831) |  | Bangkok, Malaysia | Greenhouse:agoda |
 | 0 | Airwallex | [Director, SME, Sweden](https://jobs.ashbyhq.com/airwallex/b2187af7-8fc3-4429-a866-1b45fa065349) |  | SE - Stockholm, Sweden | Ashby:Airwallex |
 | 0 | Airwallex | [Manager, Sales Development Enterprise UK](https://jobs.ashbyhq.com/airwallex/7fc0f49a-3fa4-4dec-8e92-bb167e484dc0) | United Kingdom | UK - London, United Kingdom | Ashby:Airwallex |
 | 0 | Airwallex | [Sales Director, Israel](https://jobs.ashbyhq.com/airwallex/d894f6dd-8a5b-4b70-9a6a-ef0c76da1ba2) |  | IL - Tel Aviv, Israel | Ashby:Airwallex |
@@ -517,9 +515,13 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 0 | Capco | [AI Engineer - COM INGLÊS](https://job-boards.greenhouse.io/capco/jobs/8179972) |  | Brazil - Sao Paulo | Greenhouse:capco |
 | 0 | Capco | [AI Security Consultant (Qatar location)](https://job-boards.greenhouse.io/capco/jobs/8273861) |  | Poland - Warsaw | Greenhouse:capco |
 | 0 | Capco | [Analista de Licitações - Energy / Híbrido / Rio de Janeiro - RJ](https://job-boards.greenhouse.io/capco/jobs/8411181) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
+| 0 | Capco | [Analista de Negócios Pleno - Ênfase em Gestão de Contratos - Híbrido - Macaé/RJ](https://job-boards.greenhouse.io/capco/jobs/8468425) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
 | 0 | Capco | [Analista de Negócios Pleno - Ênfase em Gestão de Contratos - Híbrido - Rio de Janeiro/RJ](https://job-boards.greenhouse.io/capco/jobs/8457107) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
+| 0 | Capco | [Analista de Negócios Pleno - Ênfase em Orçamentação - Híbrido - Macaé/RJ](https://job-boards.greenhouse.io/capco/jobs/8468337) |  | Brazil | Greenhouse:capco |
 | 0 | Capco | [Analista de Negócios Pleno - Ênfase em Orçamentação - Híbrido - Rio de Janeiro/RJ](https://job-boards.greenhouse.io/capco/jobs/8457586) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
+| 0 | Capco | [Analista de Negócios Pleno - Ênfase em Suporte à Gestão - Híbrido - Macaé/RJ](https://job-boards.greenhouse.io/capco/jobs/8468383) |  | Brazil | Greenhouse:capco |
 | 0 | Capco | [Analista de Negócios Pleno - Ênfase em Suporte à Gestão - Híbrido - Rio de Janeiro/RJ](https://job-boards.greenhouse.io/capco/jobs/8457680) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
+| 0 | Capco | [Analista de Negócios Sênior - Ênfase em Análise Técnica Contratual - Híbrido - Macaé/RJ](https://job-boards.greenhouse.io/capco/jobs/8468315) |  | Brazil | Greenhouse:capco |
 | 0 | Capco | [Analista de Negócios Sênior - Ênfase em Análise Técnica Contratual - Híbrido - Rio de Janeiro/RJ](https://job-boards.greenhouse.io/capco/jobs/8457156) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
 | 0 | Capco | [Analista de Operações - Estoque II/ Híbrido](https://job-boards.greenhouse.io/capco/jobs/8328669) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
 | 0 | Capco | [Analista de Operações - Hibrido](https://job-boards.greenhouse.io/capco/jobs/8463904) |  | Brazil | Greenhouse:capco |
@@ -543,7 +545,6 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 0 | Capco | [Consultor Especialista em Processos I- Híbrido - Rio de Janeiro](https://job-boards.greenhouse.io/capco/jobs/8306071) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
 | 0 | Capco | [Consultor Especialista em Projetos I - Rio de Janeiro/RJ \| Hibrído](https://job-boards.greenhouse.io/capco/jobs/8350047) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
 | 0 | Capco | [Data Engineer](https://job-boards.greenhouse.io/capco/jobs/8348966) | India | India - Bengaluru | Greenhouse:capco |
-| 0 | Capco | [Data Engineer H/F](https://job-boards.greenhouse.io/capco/jobs/8229981) |  | France - Paris | Greenhouse:capco |
 | 0 | Capco | [Data Engineer with Databricks](https://job-boards.greenhouse.io/capco/jobs/8419107) | India | India - Bengaluru; India - Chennai ; India - Gurugram; India - Hyderabad; India - Mumbai; India - Pune | Greenhouse:capco |
 | 0 | Capco | [Data Engineer/Analyst](https://job-boards.greenhouse.io/capco/jobs/8440941) |  | Switzerland - Zurich | Greenhouse:capco |
 | 0 | Capco | [Data Loss Protection Consultant (Qatar location)](https://job-boards.greenhouse.io/capco/jobs/8273850) |  | Poland - Warsaw | Greenhouse:capco |
@@ -558,6 +559,7 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 0 | Capco | [Engenharia ambiental/Geólogo - Canoas-RS](https://job-boards.greenhouse.io/capco/jobs/8352715) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
 | 0 | Capco | [Engenheiria Ambiental - Betim - MG](https://job-boards.greenhouse.io/capco/jobs/8352481) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
 | 0 | Capco | [Engenheiro de Operações - Presencial - Rio de Janeiro](https://job-boards.greenhouse.io/capco/jobs/8400698) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
+| 0 | Capco | [Engenheiro de Planejamento - Híbrido - Macaé/RJ](https://job-boards.greenhouse.io/capco/jobs/8468418) |  | Brazil | Greenhouse:capco |
 | 0 | Capco | [Engenheiro de Planejamento - Híbrido - Rio de Janeiro/RJ](https://job-boards.greenhouse.io/capco/jobs/8457073) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
 | 0 | Capco | [Engenheiro de Planejamento - Remoto](https://job-boards.greenhouse.io/capco/jobs/8420547) |  | Brazil - Sao Paulo | Greenhouse:capco |
 | 0 | Capco | [Engenheiro de Poços – Macaé/RJ - Hibrido](https://job-boards.greenhouse.io/capco/jobs/8331829) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
@@ -596,6 +598,7 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 0 | Capco | [Liquidity Testing](https://job-boards.greenhouse.io/capco/jobs/8280326) | India | India | Greenhouse:capco |
 | 0 | Capco | [Líder Técnico de Operações - Híbrido - Macaé/RJ](https://job-boards.greenhouse.io/capco/jobs/8457196) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
 | 0 | Capco | [Mid Level AI Engineer](https://job-boards.greenhouse.io/capco/jobs/8178266) | United States | US - Orlando | Greenhouse:capco |
+| 0 | Capco | [Mid QA Testing & Automation - Test Engineer](https://job-boards.greenhouse.io/capco/jobs/8428892) | India | India - Bengaluru | Greenhouse:capco |
 | 0 | Capco | [Nutricionista - Offshore](https://job-boards.greenhouse.io/capco/jobs/8463989) |  | Brazil | Greenhouse:capco |
 | 0 | Capco | [Oceanógrafo - Remoto](https://job-boards.greenhouse.io/capco/jobs/8355861) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
 | 0 | Capco | [Oficial de Náutica - Híbrido - Rio de Janeiro](https://job-boards.greenhouse.io/capco/jobs/8289359) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
@@ -618,12 +621,15 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 0 | Capco | [SQL Server Developer](https://job-boards.greenhouse.io/capco/jobs/8401847) | India | India - Bengaluru | Greenhouse:capco |
 | 0 | Capco | [Technical Recruiter - Energy Practice (Contract)](https://job-boards.greenhouse.io/capco/jobs/8401902) | United States | US - Dallas | Greenhouse:capco |
 | 0 | Capco | [Tecnóloga em Gestão Ambiental/Biólogo - Ibirité/MG](https://job-boards.greenhouse.io/capco/jobs/8352583) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
+| 0 | Capco | [Técnico de Conformidade Trabalhista e Previdenciária - Híbrido - Macaé/RJ](https://job-boards.greenhouse.io/capco/jobs/8468313) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
 | 0 | Capco | [Técnico de Conformidade Trabalhista e Previdenciária - Híbrido - Rio de Janeiro/RJ](https://job-boards.greenhouse.io/capco/jobs/8457192) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
 | 0 | Capco | [Técnico de Construção e Montagem - Presencial](https://job-boards.greenhouse.io/capco/jobs/8371390) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
 | 0 | Capco | [Técnico de Gestão Ambiental \| Presencial - Linhares/ES](https://job-boards.greenhouse.io/capco/jobs/8109557) |  | Brazil | Greenhouse:capco |
+| 0 | Capco | [Técnico de Gestão Contratual - Híbrido - Macaé/RJ](https://job-boards.greenhouse.io/capco/jobs/8468455) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
 | 0 | Capco | [Técnico de Gestão Contratual - Híbrido - Rio de Janeiro/RJ](https://job-boards.greenhouse.io/capco/jobs/8457102) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
 | 0 | Capco | [Técnico de Meio Ambiente/Técnico Administrativo - Betim - MG](https://job-boards.greenhouse.io/capco/jobs/8352642) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
 | 0 | Capco | [Técnico de Planejamento - Presencial - Itaboraí/RJ](https://job-boards.greenhouse.io/capco/jobs/8386126) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
+| 0 | Capco | [Técnico de Planejamento - Ênfase em Paradas de Manutenção - Híbrido - Macaé/RJ](https://job-boards.greenhouse.io/capco/jobs/8468260) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
 | 0 | Capco | [Técnico de Planejamento - Ênfase em Paradas de Manutenção - Híbrido - Rio de Janeiro/RJ](https://job-boards.greenhouse.io/capco/jobs/8457152) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
 | 0 | Capco | [Técnico de Planejamento e Controle - Offshore - 14x14](https://job-boards.greenhouse.io/capco/jobs/8359031) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
 | 0 | Capco | [Técnico de Planejamento e Programação da Manutenção - Offshore - 14x14](https://job-boards.greenhouse.io/capco/jobs/8233476) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
@@ -637,14 +643,15 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 0 | Capco | [Técnico de Segurança do Trabalho - Turno - Macaé](https://job-boards.greenhouse.io/capco/jobs/8457621) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
 | 0 | Capco | [Técnico de Segurança do Trabalho \| Remoto](https://job-boards.greenhouse.io/capco/jobs/8414216) |  | Brazil | Greenhouse:capco |
 | 0 | Capco | [Técnico em Administração - Presencial](https://job-boards.greenhouse.io/capco/jobs/8400370) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
-| 0 | Capco | [Técnico em segurança do trabalho - Presencial](https://job-boards.greenhouse.io/capco/jobs/8419183) |  | Brazil | Greenhouse:capco |
+| 0 | Capco | [Técnico em segurança do trabalho - Presencial](https://job-boards.greenhouse.io/capco/jobs/8468966) |  | Brazil | Greenhouse:capco |
+| 0 | Capco | [Técnico em Segurança do Trabalho - Presencial - Macaé/RJ](https://job-boards.greenhouse.io/capco/jobs/8468346) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
 | 0 | Capco | [Técnico em Segurança do Trabalho - Presencial - Rio de Janeiro/RJ](https://job-boards.greenhouse.io/capco/jobs/8457459) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
 | 0 | Capco | [Técnico em Segurança do Trabalho onshore - Presencial Catu/BA](https://job-boards.greenhouse.io/capco/jobs/8262011) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
 | 0 | Capco | [Técnico em Segurança do Trabalho onshore - Presencial Macaé](https://job-boards.greenhouse.io/capco/jobs/8261965) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
 | 0 | Capco | [Técnico em Segurança do Trabalho \| São José dos Campos/SP - Presencial](https://job-boards.greenhouse.io/capco/jobs/8318542) |  | Brazil | Greenhouse:capco |
+| 0 | Capco | [Vaga Modelo](https://job-boards.greenhouse.io/capco/jobs/8289332) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
 | 0 | Careem | [Software Engineer I - Backend \| NextGen Engineering](https://boards.greenhouse.io/careem/jobs/7107610002?gh_jid=7107610002) |  | Karachi, Pakistan; Lahore, Pakistan | Greenhouse:careem |
 | 0 | Careem | [Software Engineer II - Backend \| NextGen Engineering](https://boards.greenhouse.io/careem/jobs/7004825002?gh_jid=7004825002) |  | Lahore, Pakistan | Greenhouse:careem |
-| 0 | Geotab | [Solutions Engineering](https://job-boards.greenhouse.io/geotab/jobs/5376456008) | United Kingdom | London, England - United Kingdom | Greenhouse:geotab |
 | 0 | Guidepoint | [Associate Digital Copy Editor](https://job-boards.greenhouse.io/guidepoint/jobs/8977828002) | India | Mumbai, Maharashtra, India | Greenhouse:guidepoint |
 | 0 | Guidepoint | [Client Service Associate](https://job-boards.greenhouse.io/guidepoint/jobs/8767794002) | South Korea | Seoul, Seoul, South Korea | Greenhouse:guidepoint |
 | 0 | Guidepoint | [Client Service Associate](https://job-boards.greenhouse.io/guidepoint/jobs/8783614002) | Singapore | Singapore | Greenhouse:guidepoint |
@@ -687,6 +694,7 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 0 | OKX | [Software Engineer, Mobile, Web3](https://job-boards.greenhouse.io/okx/jobs/7777043003) | Singapore | Singapore, Singapore | Greenhouse:okx |
 | 0 | OKX | [Software Engineer, Mobile, Web3](https://job-boards.greenhouse.io/okx/jobs/7777044003) | Hong Kong | Hong Kong, Hong Kong SAR | Greenhouse:okx |
 | 0 | OKX | [Talent Acquisition](https://job-boards.greenhouse.io/okx/jobs/7977145003) | United States | New York, United States; San Jose, California, United States; United States (US) | Greenhouse:okx |
+| 0 | OKX | [台湾社群营销企划 / 资深社群运营（IG & Threads 双平台）](https://job-boards.greenhouse.io/okx/jobs/8229876003) |  | APAC | Greenhouse:okx |
 | 0 | Point72 | [Administrative Assistant](https://boards.greenhouse.io/point72/jobs/8634189002?gh_jid=8634189002) | Hong Kong | Hong Kong | Greenhouse:point72 |
 | 0 | Point72 | [Administrative Assistant, 12 months Fixed Term Contract](https://boards.greenhouse.io/point72/jobs/8931567002?gh_jid=8931567002) | Japan | Japan | Greenhouse:point72 |
 | 0 | Point72 | [Analyst, People Operations(Workday HCM)](https://boards.greenhouse.io/point72/jobs/8908560002?gh_jid=8908560002) | India | Bengaluru, India  | Greenhouse:point72 |
@@ -765,7 +773,7 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 0 | Schonfeld | [Talent Acquisition, Associate](https://job-boards.greenhouse.io/schonfeld/jobs/8256336) | United Kingdom | London, England, United Kingdom | Greenhouse:schonfeld |
 | 0 | Schonfeld | [Trading Assistant](https://job-boards.greenhouse.io/schonfeld/jobs/8285215) | United States | Miami, Florida, United States | Greenhouse:schonfeld |
 | 0 | Stripe | [Accounts Payable Analyst](https://stripe.com/jobs/search?gh_jid=8411217) | India | Bengaluru | Greenhouse:stripe |
-| 0 | Stripe | [Administrative Business Partner, Office of the President](https://stripe.com/jobs/search?gh_jid=8209639) |  | NYC, SF | Greenhouse:stripe |
+| 0 | Stripe | [Administrative Business Partner, Office of the President](https://stripe.com/jobs/search?gh_jid=8209639) |  | NYC | Greenhouse:stripe |
 | 0 | Stripe | [Administrative Coordinator](https://stripe.com/jobs/search?gh_jid=8435332) |  | Mexico City | Greenhouse:stripe |
 | 0 | Stripe | [Administrative Coordinator](https://stripe.com/jobs/search?gh_jid=8442867) | Ireland | Dublin, IE | Greenhouse:stripe |
 | 0 | Stripe | [Android BSP Engineer](https://stripe.com/jobs/search?gh_jid=8239006) |  | Taipei, Taiwan | Greenhouse:stripe |
@@ -854,6 +862,7 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 0 | Stripe | [Technical Operations Engineer](https://stripe.com/jobs/search?gh_jid=8325807) | United States | South San Francisco, CA | Greenhouse:stripe |
 | 0 | Stripe | [Technical Operations Engineer, Revenue](https://stripe.com/jobs/search?gh_jid=8379544) | United States | US | Greenhouse:stripe |
 | 0 | Stripe | [Technical Recruiter (Fixed Term Contract)](https://stripe.com/jobs/search?gh_jid=8154525) |  | SF, SEA, NYC, CHI, ATL | Greenhouse:stripe |
+| 0 | Stripe | [Technical Recruiter (Fixed Term Contract)](https://stripe.com/jobs/search?gh_jid=8163183) |  | TOR | Greenhouse:stripe |
 | 0 | Stripe | [Technical Recruiter, OpenRouter (Fixed Term)](https://stripe.com/jobs/search?gh_jid=8404144) | United States | SF, NYC, CHI, US-Remote | Greenhouse:stripe |
 | 0 | Stripe | [Technical Support Engineer (EMEA), Metronome](https://stripe.com/jobs/search?gh_jid=7737248) | United Kingdom; Ireland | London, Dublin | Greenhouse:stripe |
 | 0 | Xendit | [Merchant Underwriting Analyst](https://job-boards.greenhouse.io/xendit/jobs/8220137003) |  | Kuala Lumpur, Malaysia | Greenhouse:xendit |
