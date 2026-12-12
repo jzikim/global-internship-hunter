@@ -47,6 +47,7 @@
 55,Stripe,"PhD Data Scientist, Intern",Toronto,Canada,2026-10-01T11:05:33-04:00,,Greenhouse:stripe,https://stripe.com/jobs/search?gh_jid=8194285
 52,AlphaSights,"Recruiting Coordinator, Talent Acquisition",Seoul,South Korea,2026-12-01T04:11:02-05:00,,Greenhouse:alphasights,https://www.alphasights.com/careers/open-roles?gh_jid=8432763
 52,Capco,Talent Acquisition Partner - Technical,Canada - Toronto,Canada,2026-11-20T08:32:44-05:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/8405727
+52,Guidepoint,Client Service Intern,Singapore,Singapore,2026-12-11T10:25:14-05:00,,Greenhouse:guidepoint,https://job-boards.greenhouse.io/guidepoint/jobs/8973933002
 52,Point72,2027 Asia Economist (NUS Event),Singapore,Singapore,2026-11-24T04:31:28-05:00,,Greenhouse:point72,https://boards.greenhouse.io/point72/jobs/8959709002?gh_jid=8959709002
 52,Point72,2027 Economist Intern,Singapore,Singapore,2026-11-06T10:43:19-05:00,,Greenhouse:point72,https://boards.greenhouse.io/point72/jobs/8932491002?gh_jid=8932491002
 52,Stripe,"Integration Reliability Engineer Intern, Technical Operations",Singapore,Singapore,2026-09-22T15:33:06-04:00,,Greenhouse:stripe,https://stripe.com/jobs/search?gh_jid=8186367
@@ -300,7 +301,6 @@
 25,Stripe,Bridge Product Accountant,Bengaluru,India,2026-10-09T01:54:16-04:00,,Greenhouse:stripe,https://stripe.com/jobs/search?gh_jid=8262032
 25,Stripe,Business Operations,"San Francisco, CA ",United States,2026-11-27T15:16:14-05:00,,Greenhouse:stripe,https://stripe.com/jobs/search?gh_jid=8421413
 25,Stripe,Crypto Product Accounting,"San Francisco, Seattle, New York",United States,2026-04-02T10:32:31-04:00,,Greenhouse:stripe,https://stripe.com/jobs/search?gh_jid=7774312
-25,Stripe,Finance and Strategy Data Analyst,Bengaluru,India,2026-11-11T07:40:40-05:00,,Greenhouse:stripe,https://stripe.com/jobs/search?gh_jid=8364868
 25,Stripe,OpenRouter Product Accounting,"Seattle, San Francisco, New York, Chicago ",United States,2026-11-06T12:26:14-05:00,,Greenhouse:stripe,https://stripe.com/jobs/search?gh_jid=8348327
 25,Stripe,"Partner Marketing Leader, Alliances & Channel",Seattle or San Francisco,United States,2026-10-06T13:17:17-04:00,,Greenhouse:stripe,https://stripe.com/jobs/search?gh_jid=8257500
 25,Stripe,"Product Designer, Design Systems",Spain,,2026-09-23T03:09:25-04:00,,Greenhouse:stripe,https://stripe.com/jobs/search?gh_jid=7983076
@@ -416,6 +416,7 @@
 1,Capco,Change - BA- TITOS (trade settlements),India - Mumbai,India,2026-12-02T07:59:25-05:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/8418972
 1,Capco,Change Management Consultant – Banking & Wealth Transformation,Malaysia - Kuala Lumpur,,2026-09-30T22:19:48-04:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/8245092
 1,Capco,Consultant - Program/Project Management,US - New York,United States,2026-12-09T09:58:17-05:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/8468596
+1,Capco,Consultor Especialista em Transformação Digital II - Rio de Janeiro - Híbrido,Brazil - Rio de Janeiro,,2026-12-11T14:29:51-05:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/8477224
 1,Capco,Consultor Especialista em Transformação Digital III- Híbrido - Rio de Janeiro,Brazil - Rio de Janeiro,,2026-10-21T11:40:14-04:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/8306194
 1,Capco,Credit Analyst,India,India,2026-11-26T04:08:15-05:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/8330501
 1,Capco,CRI/CRE Analyst,India,India,2026-11-19T07:35:31-05:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/8401599
@@ -479,12 +480,13 @@
 1,Stripe,FX Trading & Risk Management,New York,United States,2026-09-16T15:59:38-04:00,,Greenhouse:stripe,https://stripe.com/jobs/search?gh_jid=8206733
 1,Stripe,"Social Media, Customer Support Associate (Includes Weekend Rotations)",Mexico,,2026-05-22T14:18:20-04:00,,Greenhouse:stripe,https://stripe.com/jobs/search?gh_jid=7867328
 1,Xendit,FinOps Recons Associate,"Bangkok, Thailand",,2026-10-20T04:18:58-04:00,,Greenhouse:xendit,https://job-boards.greenhouse.io/xendit/jobs/8034310003
+0,Adyen,Associate Payment Risk Operations Analyst,Amsterdam,,2026-12-11T10:00:12-05:00,"In this role you will be contributing to our sustainable business growth, ensuring that both Adyen and its customers remain aligned with Payment Networks’ (Visa, Mastercard, American Express) regulations and our internal risk appetite.",Greenhouse:adyen,https://job-boards.greenhouse.io/adyen/jobs/8456758
 0,Adyen,Collections Analyst,Chicago,United States,2026-10-22T15:32:28-04:00,,Greenhouse:adyen,https://job-boards.greenhouse.io/adyen/jobs/8301681
+0,Adyen,Financial Risk Analyst,São Paulo,,2026-04-22T11:01:24-04:00,,Greenhouse:adyen,https://job-boards.greenhouse.io/adyen/jobs/7842667
 0,Adyen,IT Internal Control Officer,Mumbai,India,2026-02-11T02:02:16-05:00,,Greenhouse:adyen,https://job-boards.greenhouse.io/adyen/jobs/7537535
 0,Adyen,Software Engineer (Java),Sao Jose dos Campos,,2025-08-01T12:14:31-04:00,"As a Senior Java Developer in Payments You'll have the opportunity to: Work in a platform which process tens of millions payments per day Be involved in solutions to provide payments solution to the world's leading companies such as: Facebook, Uber, Spotify, Dafiti, 99Taxis, Rappi and many more Integrate to mostly used payment methods in the world, ex.: Visa and Mastercard, but not limiting to those What you’ll do: Design, implement, test and monitor new features Identify and improve parts of the platform to make it more robust and scalable Collaborate across teams and time zones to make things happen, review code and be open to feedback Communicating with stakeholders and merchants and monitoring the impact of new features Who you are: High skilled with Java.",Greenhouse:adyen,https://job-boards.greenhouse.io/adyen/jobs/7095304
 0,Agoda,"[GSD] Analyst, GSD Identity & Access Management (Bangkok Based)","Bangkok, Thailand",,2026-12-07T22:10:24-05:00,,Greenhouse:agoda,https://job-boards.greenhouse.io/agoda/jobs/8445979
 0,Agoda,Account Manager-Japan market,"Tokyo, Japan",Japan,2026-12-03T00:17:01-05:00,,Greenhouse:agoda,https://job-boards.greenhouse.io/agoda/jobs/8436192
-0,Agoda,Agoda Tech - Software Engineering & Engineering Management roles (Sushmi),"Bangkok, Gurgaon, Singapore",Singapore,2026-03-20T01:00:06-04:00,,Greenhouse:agoda,https://job-boards.greenhouse.io/agoda/jobs/7737436
 0,Agoda,"Project Associate, Partner Excellence, Customer Experience Group (Based in Bangkok, Thailand | Relocation Provided)",Bangkok,,2026-11-22T21:44:44-05:00,"What we offer Competitive compensation package (relocation support and visa support provided for successful overseas candidates) Exciting, high‑impact career opportunity with a major global OTA, including potential moves between teams and global locations.",Greenhouse:agoda,https://job-boards.greenhouse.io/agoda/jobs/8410454
 0,Agoda,"Software Developer, DevOps (Bangkok-based, 10-month Contract)",Bangkok,,2025-05-14T00:37:34-04:00,,Greenhouse:agoda,https://job-boards.greenhouse.io/agoda/jobs/6883260
 0,Agoda,"Software Developer, Full Stack (Bangkok-based, 6-month Contract)",Bangkok,,2025-05-14T00:49:23-04:00,,Greenhouse:agoda,https://job-boards.greenhouse.io/agoda/jobs/6883264
@@ -522,6 +524,7 @@
 0,Capco,Analista de Negócios Sênior - Ênfase em Análise Técnica Contratual - Híbrido - Rio de Janeiro/RJ,Brazil - Rio de Janeiro,,2026-12-07T12:56:35-05:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/8457156
 0,Capco,Analista de Operações - Estoque II/ Híbrido,Brazil - Rio de Janeiro,,2026-10-27T15:24:20-04:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/8328669
 0,Capco,Analista de Operações - Hibrido,Brazil,,2026-12-08T12:56:35-05:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/8463904
+0,Capco,Analista de Operações - Híbrido,Brazil - Rio de Janeiro,,2026-12-11T15:51:29-05:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/8477536
 0,Capco,Analista de Operações / Híbrido - Macaé,Brazil - Rio de Janeiro,,2026-11-06T12:00:24-05:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/8359078
 0,Capco,Analista de Operações Pleno - Híbrido - Rio de Janeiro,Brazil - Sao Paulo,,2026-08-24T15:21:07-04:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/8153069
 0,Capco,Analista de Operações Pleno - Híbrido | Rio de Janeiro,Brazil,,2026-11-03T11:59:33-05:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/8350013
@@ -531,17 +534,18 @@
 0,Capco,Analista de SMS - Home Office,Brazil,,2026-10-20T11:22:11-04:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/8303510
 0,Capco,Analista Técnico de Operações - Home Office,Brazil,,2026-11-18T14:25:48-05:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/8399969
 0,Capco,Analytics I / Híbrido - Macaé,Brazil - Rio de Janeiro,,2026-11-11T11:51:34-05:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/8378924
+0,Capco,Arquiteto de Soluções AWS/Azure DevOps - COM INGLÊS | REMOTO,Brazil - Sao Paulo,,2026-12-11T13:39:18-05:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/8476363
 0,Capco,Asset Servicing - 100% Presencial Barueri/SP - COM Inglês,Brazil - Sao Paulo,,2026-09-23T11:30:28-04:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/8224410
 0,Capco,Assistente de Gestão Administrativa | Rio de Janeiro - Híbrido,Brazil - Rio de Janeiro,,2026-11-12T11:03:18-05:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/8383081
 0,Capco,Assistente de Planejamento e Operações - Híbrido/ São Paulo,Brazil - Sao Paulo,,2026-04-02T15:30:34-04:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/7776215
+0,Capco,AWS/Azure DevOps - COM INGLÊS | REMOTO,Brazil - Sao Paulo,,2026-12-11T08:41:39-05:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/8476297
 0,Capco,Backend Developer - Java/Spring Boot,Canada - Toronto,Canada,2026-11-26T13:54:13-05:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/8418203
 0,Capco,Backend Java Engineer (Mid-Level),UK - Glasgow ,United Kingdom,2026-12-08T04:16:04-05:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/8462188
 0,Capco,Biólogo - Presencial - Seropédica - RJ,Brazil - Rio de Janeiro,,2026-11-04T08:44:26-05:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/8352475
 0,Capco,Consultor Especialista em Conformidade III- Híbrido - Rio de Janeiro,Brazil - Rio de Janeiro,,2026-10-26T14:36:47-04:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/8325091
-0,Capco,Consultor Especialista em Gestão e Liderança - Híbrido/Rio de Janeiro,Brazil,,2026-08-26T16:28:31-04:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/8160382
+0,Capco,Consultor Especialista em Gestão e Liderança - Híbrido/Rio de Janeiro,Brazil,,2026-12-11T13:12:10-05:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/8476533
 0,Capco,Consultor Especialista em Processos I- Híbrido - Rio de Janeiro,Brazil - Rio de Janeiro,,2026-10-21T14:01:06-04:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/8306071
 0,Capco,Consultor Especialista em Projetos I - Rio de Janeiro/RJ | Hibrído,Brazil - Rio de Janeiro,,2026-11-03T11:59:21-05:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/8350047
-0,Capco,Data Engineer with Databricks,India - Bengaluru; India - Chennai ; India - Gurugram; India - Hyderabad; India - Mumbai; India - Pune,India,2026-11-26T08:16:45-05:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/8419107
 0,Capco,Data Engineer/Analyst,Switzerland - Zurich,,2026-12-03T02:29:35-05:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/8440941
 0,Capco,Data Loss Protection Consultant (Qatar location),Poland - Warsaw,,2026-10-12T09:25:44-04:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/8273850
 0,Capco,Desenhista Projetista - Híbrido - Santos/SP,Brazil - Rio de Janeiro,,2026-11-12T11:02:35-05:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/8383042
@@ -563,13 +567,13 @@
 0,Capco,Engenheiro de Projetos Pleno - Híbrido - Santos/SP e Rio de Janeiro/RJ,Brazil - Rio de Janeiro,,2026-07-20T12:39:48-04:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/8074731
 0,Capco,Engenheiro de Projetos Sênior - Híbrido - Santos/SP,Brazil - Rio de Janeiro,,2026-03-10T09:34:52-04:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/7699184
 0,Capco,Engenheiro de Projetos Sênior - Híbrido - Santos/SP e Rio de Janeiro/RJ,Brazil - Rio de Janeiro,,2026-07-10T14:27:05-04:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/8055499
+0,Capco,Engenheiro de Qualidade - Presencial - Rio de Janeiro - RJ,Brazil - Rio de Janeiro,,2026-12-11T14:30:07-05:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/8477208
 0,Capco,Engenheiro de Segurança do Trabalho - Home Office com Embarque Eventual,Brazil,,2026-10-20T11:04:16-04:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/8303400
 0,Capco,Engenheiro de Segurança do Trabalho - Presencial,Brazil,,2026-11-26T09:34:08-05:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/8419232
 0,Capco,Engenheiro de Segurança do Trabalho - Presencial - Itaboraí/RJ,Brazil - Rio de Janeiro,,2026-11-16T10:26:54-05:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/8392910
 0,Capco,Engenheiro de Segurança do Trabalho - Presencial - Rio de Janeiro,Brazil,,2026-09-25T09:41:52-04:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/8226460
 0,Capco,Engenheiro Fiscal - Offshore - 14x14,Brazil - Rio de Janeiro,,2026-09-16T15:02:37-04:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/8209132
 0,Capco,Engenheiro Fiscal - Presencial - Macaé/RJ,Brazil,,2026-11-26T07:02:34-05:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/8417635
-0,Capco,Engenheiro Fiscal - Presencial - Rio de janeiro - RJ,Brazil - Rio de Janeiro,,2026-12-02T16:31:54-05:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/8439036
 0,Capco,Engenheiro Líder – Remoto,Brazil - Rio de Janeiro,,2026-12-10T16:37:36-05:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/8456593
 0,Capco,Engenheiro Mecânico - Hibrido,Brazil - Rio de Janeiro,,2026-11-25T11:33:41-05:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/8417179
 0,Capco,Engenheiro Químico - Presencial,Brazil - Rio de Janeiro,,2026-11-24T14:09:41-05:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/8414557
@@ -628,9 +632,10 @@
 0,Capco,Técnico de Planejamento - Ênfase em Paradas de Manutenção - Híbrido - Macaé/RJ,Brazil - Rio de Janeiro,,2026-12-09T08:37:38-05:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/8468260
 0,Capco,Técnico de Planejamento - Ênfase em Paradas de Manutenção - Híbrido - Rio de Janeiro/RJ,Brazil - Rio de Janeiro,,2026-12-07T11:50:50-05:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/8457152
 0,Capco,Técnico de Planejamento e Controle - Offshore - 14x14,Brazil - Rio de Janeiro,,2026-11-06T11:59:53-05:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/8359031
+0,Capco,Técnico de Planejamento e Produção- Híbrido - Rio de Janeiro,Brazil - Rio de Janeiro,,2026-12-11T15:51:40-05:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/8477506
 0,Capco,Técnico de Planejamento e Programação da Manutenção - Offshore - 14x14,Brazil - Rio de Janeiro,,2026-09-25T13:46:35-04:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/8233476
 0,Capco,Técnico de Planejamento e Programação da Manutenção - Presencial - Macaé,Brazil - Rio de Janeiro,,2026-11-12T07:35:17-05:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/8382700
-0,Capco,Técnico de Segurança do Trabalho,Brazil,,2026-11-25T11:33:53-05:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/8417224
+0,Capco,Técnico de Segurança do Trabalho,Brazil,,2026-12-11T14:43:42-05:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/8477255
 0,Capco,Técnico de Segurança do Trabalho - Araucária - PR,Brazil - Rio de Janeiro,,2026-11-06T10:36:27-05:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/8352683
 0,Capco,Técnico de Segurança do Trabalho - Canoas-RS,Brazil - Rio de Janeiro,,2026-11-05T05:33:43-05:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/8352671
 0,Capco,Técnico de Segurança do Trabalho - Híbrido 3x - Rio de Janeiro - RJ,Brazil,,2026-08-13T14:56:19-04:00,,Greenhouse:capco,https://job-boards.greenhouse.io/capco/jobs/8128662
@@ -842,6 +847,7 @@
 0,Stripe,SDC Recruiter,Bengaluru,India,2026-10-05T02:50:19-04:00,,Greenhouse:stripe,https://stripe.com/jobs/search?gh_jid=8237526
 0,Stripe,SDC Recruiter,Bangalore,India,2026-11-25T05:37:07-05:00,,Greenhouse:stripe,https://stripe.com/jobs/search?gh_jid=8288879
 0,Stripe,"Security Engineer, Privy",NYC-Privy,,2026-11-04T14:00:09-05:00,,Greenhouse:stripe,https://stripe.com/jobs/search?gh_jid=8306475
+0,Stripe,"Security GRC Analyst, BBSA",Luxembourg,,2026-12-07T16:01:17-05:00,,Greenhouse:stripe,https://stripe.com/jobs/search?gh_jid=8443028
 0,Stripe,Software Engineer,Taiwan,,2026-10-25T22:42:49-04:00,,Greenhouse:stripe,https://stripe.com/jobs/search?gh_jid=8318509
 0,Stripe,"Software Engineer, Core Technology",Bangalore,India,2026-03-03T05:41:25-05:00,,Greenhouse:stripe,https://stripe.com/jobs/search?gh_jid=7618977
 0,Stripe,"Software Engineer, High Availability and Disaster Recovery","Seattle, WA",United States,2026-09-14T17:21:04-04:00,,Greenhouse:stripe,https://stripe.com/jobs/search?gh_jid=8197135
