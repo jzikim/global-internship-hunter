@@ -79,6 +79,7 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 45 | Stripe | [Product Integration Reliability Engineer, Money Management](https://stripe.com/jobs/search?gh_jid=8358071) | Canada | Toronto | Greenhouse:stripe |
 | 45 | Stripe | [Product Sales Development Representative, China Market](https://stripe.com/jobs/search?gh_jid=8179341) | Singapore | Singapore | Greenhouse:stripe |
 | 45 | Stripe | [Sales Strategy & Operations Business Partner](https://stripe.com/jobs/search?gh_jid=8106775) | Australia | Sydney | Greenhouse:stripe |
+| 45 | Stripe | [Sales Strategy & Operations Business Partner (APAC)](https://stripe.com/jobs/search?gh_jid=8462863) | Singapore | Singapore | Greenhouse:stripe |
 | 42 | Capco | [Data Science Manager](https://job-boards.greenhouse.io/capco/jobs/7362526) | United Kingdom | UK - London | Greenhouse:capco |
 | 42 | Lalamove | [Product Manager, User](https://jobs.lever.co/lalamove/3660ba06-1b6d-46c1-bcca-f45ea08ff045) | Hong Kong | Hong Kong SAR | Lever:lalamove |
 | 40 | Stripe | [Product Designer - Dashboard](https://stripe.com/jobs/search?gh_jid=7980578) | Canada; United States | US / Canada | Greenhouse:stripe |
@@ -118,7 +119,6 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 32 | Agoda | [\[Cooperative Internship 2027\] Data Internship BKK](https://job-boards.greenhouse.io/agoda/jobs/8335925) |  | Bangkok based | Greenhouse:agoda |
 | 32 | Agoda | [\[Cooperative Internship 2027\] Data Pipeline Intern BKK](https://job-boards.greenhouse.io/agoda/jobs/8358205) |  | Bangkok based | Greenhouse:agoda |
 | 32 | Agoda | [\[Cooperative Internship 2027\] Security Analyst Intern, Security team](https://job-boards.greenhouse.io/agoda/jobs/8305482) |  | Bangkok | Greenhouse:agoda |
-| 32 | Agoda | [Global Mobility Analyst (Bangkok Based, 6 Months Contract)](https://job-boards.greenhouse.io/agoda/jobs/8280840) |  | Bangkok | Greenhouse:agoda |
 | 32 | Agoda | [Support Associate - Korean & English speaker (Bangkok)](https://job-boards.greenhouse.io/agoda/jobs/8258136) |  | Bangkok | Greenhouse:agoda |
 | 32 | Capco | [Next Generation Technology Fellowship (PhD)](https://job-boards.greenhouse.io/capco/jobs/8473947) | United Kingdom | UK - London | Greenhouse:capco |
 | 32 | Capco | [QA - ATP](https://job-boards.greenhouse.io/capco/jobs/8401483) | India | India - Bengaluru | Greenhouse:capco |
@@ -294,6 +294,7 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 25 | Crypto.com | [Trading Analytics Developer, Quantitative Trading](https://jobs.lever.co/crypto/bd4c7626-c095-452a-a865-7cfe5214485b) | United States | Chicago,IL; Los Angeles; New York | Lever:crypto |
 | 25 | Guidepoint | [Business Development Associate](https://job-boards.greenhouse.io/guidepoint/jobs/8747990002) | United States | New York, New York, United States | Greenhouse:guidepoint |
 | 25 | Guidepoint | [Business Development Associate](https://job-boards.greenhouse.io/guidepoint/jobs/8903527002) | United States | Boston, Massachusetts, United States | Greenhouse:guidepoint |
+| 25 | OKX | [Business Development Operations Associate, OKX Brazil](https://job-boards.greenhouse.io/okx/jobs/8237536003) |  | São Paulo, Brazil | Greenhouse:okx |
 | 25 | Point72 | [Data Sourcing & Strategy Operations Analyst](https://boards.greenhouse.io/point72/jobs/8888064002?gh_jid=8888064002) | United States | New York, NY | Greenhouse:point72 |
 | 25 | Point72 | [Product Strategy Associate](https://boards.greenhouse.io/point72/jobs/8981328002?gh_jid=8981328002) | United States | New York, New York | Greenhouse:point72 |
 | 25 | Point72 | [Quantitative Analyst, Structured Products Investment Team](https://boards.greenhouse.io/point72/jobs/8745810002?gh_jid=8745810002) | United States | New York, NY | Greenhouse:point72 |
@@ -328,7 +329,6 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 21 | Stripe | [Data Scientist](https://stripe.com/jobs/search?gh_jid=5895430) | Canada | Toronto | Greenhouse:stripe |
 | 21 | Stripe | [Design Engineer, Design AI](https://stripe.com/jobs/search?gh_jid=8464634) | Canada; United States | US / Canada | Greenhouse:stripe |
 | 21 | Stripe | [Designer, Web Presence & Platform](https://stripe.com/jobs/search?gh_jid=8397257) | Canada | Canada | Greenhouse:stripe |
-| 21 | Xendit | [UX Researcher](https://job-boards.greenhouse.io/xendit/jobs/7992382003) | Singapore | Bangkok, Thailand; Jakarta, Indonesia; Kuala Lumpur, Malaysia; Manila, Philippines; Singapore, Singapore | Greenhouse:xendit |
 | 20 | Agoda | [\[Summer Internship 2027\] People Services Intern](https://job-boards.greenhouse.io/agoda/jobs/8475767) |  | Bangkok, Thailand | Greenhouse:agoda |
 | 20 | Capco | [Business Analyst* – Capital Markets (Middle & Back Office Operations)](https://job-boards.greenhouse.io/capco/jobs/8355144) | Germany | Germany - Frankfurt am Main | Greenhouse:capco |
 | 20 | Capco | [Business Analyst* – Capital Markets (Middle & Back Office Operations)](https://job-boards.greenhouse.io/capco/jobs/8355178) | Germany | Germany - Munich | Greenhouse:capco |
@@ -363,6 +363,7 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 5 | Capco | [AI Security Engineer](https://job-boards.greenhouse.io/capco/jobs/8265693) | Canada | Canada - Toronto | Greenhouse:capco |
 | 5 | Capco | [QA Automation Engineer – SmartBear & Playwright](https://job-boards.greenhouse.io/capco/jobs/8395501) | Canada | Canada - Toronto | Greenhouse:capco |
 | 5 | Guidepoint | [Applied AI Engineer, Guidepoint Labs](https://job-boards.greenhouse.io/guidepoint/jobs/8958606002) | Canada | Toronto, Ontario, Canada | Greenhouse:guidepoint |
+| 5 | Lalamove | [Customer Support Coordinator (Hourly Rated, Work From Home)](https://jobs.lever.co/lalamove/b495aa45-8985-442d-a634-774f5f0bf95e) | Singapore | Singapore | Lever:lalamove |
 | 5 | Lalamove | [Driver Operations Coordinator/Associate (6 Months Contract)](https://jobs.lever.co/lalamove/06c50a2e-f6dc-4da3-8158-112240c09485) | Singapore | Singapore | Lever:lalamove |
 | 5 | Lalamove | [Operations Associate (Hourly Rated)](https://jobs.lever.co/lalamove/f8d617ce-dce0-4b94-8f6e-c4e1cdc0ff4f) | Singapore | Singapore | Lever:lalamove |
 | 5 | Lalamove | [Project Coordinator (Hourly Rated)](https://jobs.lever.co/lalamove/c3d6cc65-d053-4e02-8742-9d760ecf1349) | Singapore | Singapore | Lever:lalamove |
@@ -569,7 +570,6 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 0 | Capco | [Engenheiro Líder – Remoto](https://job-boards.greenhouse.io/capco/jobs/8456593) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
 | 0 | Capco | [Engenheiro Mecânico - Hibrido](https://job-boards.greenhouse.io/capco/jobs/8417179) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
 | 0 | Capco | [Engenheiro Químico - Presencial](https://job-boards.greenhouse.io/capco/jobs/8414557) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
-| 0 | Capco | [ETL Tester](https://job-boards.greenhouse.io/capco/jobs/8401856) | India | India - Bengaluru | Greenhouse:capco |
 | 0 | Capco | [ETRM Developer](https://job-boards.greenhouse.io/capco/jobs/8239678) | United States | US - Houston | Greenhouse:capco |
 | 0 | Capco | [FDE AI Engineer](https://job-boards.greenhouse.io/capco/jobs/8118888) | India | India - Bengaluru | Greenhouse:capco |
 | 0 | Capco | [Front-end Developer](https://job-boards.greenhouse.io/capco/jobs/5886767) |  | Italy - Milan | Greenhouse:capco |
@@ -678,7 +678,6 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 0 | OKX | [Deputy Money Laundering Reporting Officer - Malta](https://job-boards.greenhouse.io/okx/jobs/7996961003) |  | Sliema, Malta | Greenhouse:okx |
 | 0 | OKX | [DevOps / Site Reliability Engineer](https://job-boards.greenhouse.io/okx/jobs/7767872003) | Singapore | Singapore, Singapore | Greenhouse:okx |
 | 0 | OKX | [Institutional Relationship Management](https://job-boards.greenhouse.io/okx/jobs/7737042003) |  | Remote Roles - APAC | Greenhouse:okx |
-| 0 | OKX | [IT Support Engineer](https://job-boards.greenhouse.io/okx/jobs/7989745003) |  | Kuala Lumpur, Malaysia | Greenhouse:okx |
 | 0 | OKX | [Quantitative Trader (D1 Liquidity)](https://job-boards.greenhouse.io/okx/jobs/7990868003) | Hong Kong | Hong Kong, Hong Kong SAR | Greenhouse:okx |
 | 0 | OKX | [Rust Developer, Exchange OS Trading Engine](https://job-boards.greenhouse.io/okx/jobs/8014194003) | Singapore; Hong Kong | Hong Kong, Hong Kong SAR; Singapore, Singapore | Greenhouse:okx |
 | 0 | OKX | [Software Engineer, Mobile](https://job-boards.greenhouse.io/okx/jobs/8004167003) | Hong Kong | Hong Kong, Hong Kong SAR | Greenhouse:okx |
@@ -689,6 +688,7 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 0 | OKX | [Software Engineer, Mobile, Web3](https://job-boards.greenhouse.io/okx/jobs/7777044003) | Hong Kong | Hong Kong, Hong Kong SAR | Greenhouse:okx |
 | 0 | OKX | [Talent Acquisition](https://job-boards.greenhouse.io/okx/jobs/7977145003) | United States | New York, United States; San Jose, California, United States; United States (US) | Greenhouse:okx |
 | 0 | OKX | [Talent Acquisition Partner](https://job-boards.greenhouse.io/okx/jobs/7806585003) | Hong Kong | Hong Kong, Hong Kong SAR | Greenhouse:okx |
+| 0 | OKX | [VIP客户关系总监](https://job-boards.greenhouse.io/okx/jobs/8237523003) |  | APAC | Greenhouse:okx |
 | 0 | OKX | [台湾社群营销企划 / 资深社群运营（IG & Threads 双平台）](https://job-boards.greenhouse.io/okx/jobs/8229876003) |  | APAC | Greenhouse:okx |
 | 0 | Point72 | [Administrative Assistant, 12 months Fixed Term Contract](https://boards.greenhouse.io/point72/jobs/8931567002?gh_jid=8931567002) | Japan | Japan | Greenhouse:point72 |
 | 0 | Point72 | [Analyst, People Operations(Workday HCM)](https://boards.greenhouse.io/point72/jobs/8908560002?gh_jid=8908560002) | India | Bengaluru, India  | Greenhouse:point72 |
@@ -703,6 +703,7 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 0 | Point72 | [Data Research Fellowship](https://boards.greenhouse.io/point72/jobs/8883820002?gh_jid=8883820002) | United States | New York, NY | Greenhouse:point72 |
 | 0 | Point72 | [Data Scientist, Proprietary Research](https://boards.greenhouse.io/point72/jobs/7695570002?gh_jid=7695570002) | United States | New York, NY | Greenhouse:point72 |
 | 0 | Point72 | [Data Security Engineer](https://boards.greenhouse.io/point72/jobs/8932969002?gh_jid=8932969002) | United States | New York, NY | Greenhouse:point72 |
+| 0 | Point72 | [Engineer II](https://boards.greenhouse.io/point72/jobs/8985352002?gh_jid=8985352002) | India | India | Greenhouse:point72 |
 | 0 | Point72 | [Equity Quantitative Researcher](https://boards.greenhouse.io/point72/jobs/7297561002?gh_jid=7297561002) | United States | New York | Greenhouse:point72 |
 | 0 | Point72 | [Fundamental Research Fellow, Canvas](https://boards.greenhouse.io/point72/jobs/8492784002?gh_jid=8492784002) | United States | New York, NY | Greenhouse:point72 |
 | 0 | Point72 | [Fundamental Researcher](https://boards.greenhouse.io/point72/jobs/8923145002?gh_jid=8923145002) | Japan | Japan | Greenhouse:point72 |
@@ -753,6 +754,7 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 0 | Point72 | [Systems Engineer, Mobility, Endpoint Engineering](https://boards.greenhouse.io/point72/jobs/8488736002?gh_jid=8488736002) | India | Bengaluru, India  | Greenhouse:point72 |
 | 0 | Point72 | [Talent Acquisition Analyst](https://boards.greenhouse.io/point72/jobs/8720568002?gh_jid=8720568002) | India | Bengaluru, India  | Greenhouse:point72 |
 | 0 | Point72 | [Trader](https://boards.greenhouse.io/point72/jobs/8470606002?gh_jid=8470606002) | United Kingdom | London | Greenhouse:point72 |
+| 0 | Point72 | [User Access Certification Analyst](https://boards.greenhouse.io/point72/jobs/8985354002?gh_jid=8985354002) | India | India | Greenhouse:point72 |
 | 0 | Point72 | [Vulnerability Management Engineer, Technology](https://boards.greenhouse.io/point72/jobs/8749943002?gh_jid=8749943002) | India | India | Greenhouse:point72 |
 | 0 | Schonfeld | [AI Data Scientist](https://job-boards.greenhouse.io/schonfeld/jobs/7589451) | United States | New York, New York, United States | Greenhouse:schonfeld |
 | 0 | Schonfeld | [Compliance Associate](https://job-boards.greenhouse.io/schonfeld/jobs/7982695) | United Kingdom | London, England, United Kingdom | Greenhouse:schonfeld |
