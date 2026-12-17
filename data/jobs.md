@@ -23,6 +23,7 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 75 | Point72 | [Macro Data Analyst Internship](https://boards.greenhouse.io/point72/jobs/8985097002?gh_jid=8985097002) | United Kingdom | London, UK | Greenhouse:point72 |
 | 75 | Schonfeld | [2027 Business Analytics Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8171703) | United States | New York, New York, United States | Greenhouse:schonfeld |
 | 75 | Stripe | [Data Analyst, Intern](https://stripe.com/jobs/search?gh_jid=8194291) | United States | New York, Seattle, South San Francisco HQ | Greenhouse:stripe |
+| 75 | Stripe | [Finance & Strategy Intern](https://stripe.com/jobs/search?gh_jid=8496305) | United States | San Francisco, New York | Greenhouse:stripe |
 | 72 | Adyen | [Enterprise Business Development Representative](https://job-boards.greenhouse.io/adyen/jobs/7540715) | United States | New York | Greenhouse:adyen |
 | 72 | Adyen | [Enterprise Business Development Representative](https://job-boards.greenhouse.io/adyen/jobs/7540718) | United States | San Francisco | Greenhouse:adyen |
 | 72 | Agoda | [Associate Data Analyst (New Graduate, Thai Speaking) (Marketing Analytics, Bangkok Based)](https://job-boards.greenhouse.io/agoda/jobs/8194692) |  | Bangkok | Greenhouse:agoda |
@@ -35,6 +36,7 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 72 | Point72 | [Investment Services Emerging Talent Network](https://boards.greenhouse.io/point72/jobs/6732930002?gh_jid=6732930002) | United States | Stamford, CT and New York, NY | Greenhouse:point72 |
 | 72 | Schonfeld | [2027 LATAM Investment Analyst Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8485266) |  | São Paulo, Brazil | Greenhouse:schonfeld |
 | 72 | Stripe | [Data Analyst](https://stripe.com/jobs/search?gh_jid=5601881) | United States | US | Greenhouse:stripe |
+| 72 | Stripe | [Finance & Strategy Analyst Rotational Program](https://stripe.com/jobs/search?gh_jid=8325189) | United States | San Francisco | Greenhouse:stripe |
 | 72 | Stripe | [Product Design Intern](https://stripe.com/jobs/search?gh_jid=8332681) | United States | San Francisco, Seattle, New York City | Greenhouse:stripe |
 | 67 | Lalamove | [Marketing Intern](https://jobs.lever.co/lalamove/9053e477-835b-40ac-9fd9-52411b63edd4) |  | Istanbul | Lever:lalamove |
 | 67 | Ninja Van | [HR - Social Media Marketing Intern](https://jobs.lever.co/ninjavan/88359d77-bdaf-42b9-9ab6-ec28b346f1d1) |  | Subang Jaya, Selangor, Malaysia | Lever:ninjavan |
@@ -110,11 +112,13 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 35 | Point72 | [Summer 2027 Quantitative Research Internship](https://boards.greenhouse.io/point72/jobs/7297642002?gh_jid=7297642002) | United States | New York | Greenhouse:point72 |
 | 35 | Schonfeld | [2027 Compensation Accounting Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8171705) | United States | New York, New York, United States | Greenhouse:schonfeld |
 | 35 | Schonfeld | [2027 Core Operations Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8172070) | United States | Miami, Florida, United States | Greenhouse:schonfeld |
+| 35 | Schonfeld | [2027 Equity Middle Office Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8172068) | United States | New York, New York, United States | Greenhouse:schonfeld |
 | 35 | Schonfeld | [2027 Equity Middle Office Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8346895) | Hong Kong | Hong Kong, Hong Kong | Greenhouse:schonfeld |
 | 35 | Schonfeld | [2027 Platform Engineering Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8171699) | United States | New York, New York, United States | Greenhouse:schonfeld |
 | 35 | Schonfeld | [2027 Quantitative C++ Developer Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8238451) | Hong Kong | Hong Kong, Hong Kong | Greenhouse:schonfeld |
 | 35 | Schonfeld | [2027 Systematic COO Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8244307) | Hong Kong | Hong Kong, Hong Kong | Greenhouse:schonfeld |
 | 35 | Stripe | [PhD Data Scientist, Intern](https://stripe.com/jobs/search?gh_jid=8194283) | United States | New York, Seattle, South San Francisco HQ | Greenhouse:stripe |
+| 32 | Adyen | [Know Your Customer Associate](https://job-boards.greenhouse.io/adyen/jobs/8471454) | United States | Chicago | Greenhouse:adyen |
 | 32 | Agoda | [\[Cooperative Internship 2027\] Back-end Internship BKK](https://job-boards.greenhouse.io/agoda/jobs/8335928) |  | Bangkok based | Greenhouse:agoda |
 | 32 | Agoda | [\[Cooperative Internship 2027\] Data Internship BKK](https://job-boards.greenhouse.io/agoda/jobs/8335925) |  | Bangkok based | Greenhouse:agoda |
 | 32 | Agoda | [\[Cooperative Internship 2027\] Data Pipeline Intern BKK](https://job-boards.greenhouse.io/agoda/jobs/8358205) |  | Bangkok based | Greenhouse:agoda |
@@ -188,9 +192,7 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 27 | AlphaSights | [Associate, Client Service, Italian Speaker, 2027](https://www.alphasights.com/careers/open-roles?gh_jid=7960384) | United Kingdom | London | Greenhouse:alphasights |
 | 27 | AlphaSights | [Associate, Client Service, Japanese Speaker, 2027](https://www.alphasights.com/careers/open-roles?gh_jid=6740116) | Japan | Tokyo | Greenhouse:alphasights |
 | 27 | AlphaSights | [Associate, Client Service, Japanese Speaker, 2027](https://www.alphasights.com/careers/open-roles?gh_jid=6977125) | Hong Kong | Hong Kong  | Greenhouse:alphasights |
-| 27 | AlphaSights | [Associate, Client Service, Japanese Speaker, 2027 (April)](https://www.alphasights.com/careers/open-roles?gh_jid=7179644) | Japan | Tokyo | Greenhouse:alphasights |
 | 27 | AlphaSights | [Associate, Client Service, Japanese Speaker, 2028](https://www.alphasights.com/careers/open-roles?gh_jid=7779666) | Japan | Tokyo | Greenhouse:alphasights |
-| 27 | AlphaSights | [Associate, Client Service, Japanese Speaker, 2028 (April)](https://www.alphasights.com/careers/open-roles?gh_jid=8095932) | Japan | Tokyo | Greenhouse:alphasights |
 | 27 | AlphaSights | [Associate, Client Service, Mandarin Speaker, 2027](https://www.alphasights.com/careers/open-roles?gh_jid=7909492) | United States | New York | Greenhouse:alphasights |
 | 27 | AlphaSights | [Associate, Client Service, Mandarin Speaker, 2027](https://www.alphasights.com/careers/open-roles?gh_jid=8027801) | Hong Kong | Hong Kong  | Greenhouse:alphasights |
 | 27 | AlphaSights | [Associate, Client Service, Portuguese Speaker 2027](https://www.alphasights.com/careers/open-roles?gh_jid=7895099) | United States | San Francisco | Greenhouse:alphasights |
@@ -243,7 +245,6 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 25 | Adyen | [Enterprise Business Development Representative](https://job-boards.greenhouse.io/adyen/jobs/7656959) | Germany | Berlin | Greenhouse:adyen |
 | 25 | Adyen | [Enterprise Business Development Representative](https://job-boards.greenhouse.io/adyen/jobs/8349157) |  | Stockholm | Greenhouse:adyen |
 | 25 | Adyen | [Enterprise Business Development Representative](https://job-boards.greenhouse.io/adyen/jobs/8415906) | Japan | Tokyo | Greenhouse:adyen |
-| 25 | Adyen | [Enterprise Business Development Representative](https://job-boards.greenhouse.io/adyen/jobs/8469297) | United Kingdom | London | Greenhouse:adyen |
 | 25 | Agoda | [Analyst, Flights Marketing (Bangkok Based, relocation provided)](https://job-boards.greenhouse.io/agoda/jobs/8190510) |  | Bangkok | Greenhouse:agoda |
 | 25 | Agoda | [Analyst, Marketing Analytics and Strategy (Bangkok Based, relocation provided)](https://job-boards.greenhouse.io/agoda/jobs/8190514) |  | Bangkok | Greenhouse:agoda |
 | 25 | Agoda | [Analyst, Performance Marketing (Bangkok Based, relocation provided)](https://job-boards.greenhouse.io/agoda/jobs/8273432) |  | Bangkok | Greenhouse:agoda |
@@ -452,7 +453,6 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 1 | Capco | [Gerente de Projetos - Ênfase em Gestão de Portfólio - Híbrido - Macaé/RJ](https://job-boards.greenhouse.io/capco/jobs/8468458) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
 | 1 | Capco | [Gerente de Projetos - Ênfase em Gestão de Portfólio - Híbrido - Rio de Janeiro/RJ](https://job-boards.greenhouse.io/capco/jobs/8457154) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
 | 1 | Capco | [ICT Risk Analyst](https://job-boards.greenhouse.io/capco/jobs/7731298) |  | Italy - Milan | Greenhouse:capco |
-| 1 | Capco | [Java Developer](https://job-boards.greenhouse.io/capco/jobs/5886720) |  | Italy - Milan | Greenhouse:capco |
 | 1 | Capco | [Knowledge Graph & Semantics Consultant](https://job-boards.greenhouse.io/capco/jobs/8258685) | United Kingdom | UK - London | Greenhouse:capco |
 | 1 | Capco | [Learning & Training-Third Party Risk Management](https://job-boards.greenhouse.io/capco/jobs/8166576) | India | India | Greenhouse:capco |
 | 1 | Capco | [Ledger SME](https://job-boards.greenhouse.io/capco/jobs/8348747) | India | India | Greenhouse:capco |
@@ -488,7 +488,7 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 1 | Stripe | [FX Trading & Risk Management](https://stripe.com/jobs/search?gh_jid=8206733) | United States | New York | Greenhouse:stripe |
 | 1 | Stripe | [Social Media, Customer Support Associate (Includes Weekend Rotations)](https://stripe.com/jobs/search?gh_jid=7867328) |  | Mexico | Greenhouse:stripe |
 | 1 | Xendit | [FinOps Recons Associate](https://job-boards.greenhouse.io/xendit/jobs/8034310003) |  | Bangkok, Thailand | Greenhouse:xendit |
-| 0 | Adyen | [Collections Analyst](https://job-boards.greenhouse.io/adyen/jobs/8301681) | United States | Chicago | Greenhouse:adyen |
+| 0 | Adyen | [Financial Crime Analyst I (AML)](https://job-boards.greenhouse.io/adyen/jobs/8316750) |  | São Paulo | Greenhouse:adyen |
 | 0 | Adyen | [Financial Risk Analyst](https://job-boards.greenhouse.io/adyen/jobs/7842667) |  | São Paulo | Greenhouse:adyen |
 | 0 | Adyen | [HR Business Partner - Operations](https://job-boards.greenhouse.io/adyen/jobs/8456320) |  | Amsterdam | Greenhouse:adyen |
 | 0 | Adyen | [IT Internal Control Officer](https://job-boards.greenhouse.io/adyen/jobs/7537535) | India | Mumbai | Greenhouse:adyen |
@@ -534,7 +534,7 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 0 | Capco | [Analista de Sistemas I - Híbrido Macaé/Rio de Janeiro](https://job-boards.greenhouse.io/capco/jobs/8328720) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
 | 0 | Capco | [Analista de SMS - Hibrido](https://job-boards.greenhouse.io/capco/jobs/8224090) |  | Brazil | Greenhouse:capco |
 | 0 | Capco | [Analista de SMS - Home Office](https://job-boards.greenhouse.io/capco/jobs/8303510) |  | Brazil | Greenhouse:capco |
-| 0 | Capco | [Analista de SMS com foco em Saúde e Segurança (Engenheiro Segurança do Trabalho)](https://job-boards.greenhouse.io/capco/jobs/8496348) |  | Brazil | Greenhouse:capco |
+| 0 | Capco | [Analista de SMS com foco em Saúde e Segurança (Engenheiro Segurança do Trabalho)](https://job-boards.greenhouse.io/capco/jobs/8496380) |  | Brazil | Greenhouse:capco |
 | 0 | Capco | [Analista Técnico de Operações - Home Office](https://job-boards.greenhouse.io/capco/jobs/8399969) |  | Brazil | Greenhouse:capco |
 | 0 | Capco | [Analytics I / Híbrido - Macaé](https://job-boards.greenhouse.io/capco/jobs/8378924) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
 | 0 | Capco | [Arquiteto de Soluções AWS/Azure DevOps - COM INGLÊS \| REMOTO](https://job-boards.greenhouse.io/capco/jobs/8476363) |  | Brazil - Sao Paulo | Greenhouse:capco |
@@ -544,7 +544,8 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 0 | Capco | [Backend Developer - Java/Spring Boot](https://job-boards.greenhouse.io/capco/jobs/8418203) | Canada | Canada - Toronto | Greenhouse:capco |
 | 0 | Capco | [Backend Java Engineer (Mid-Level)](https://job-boards.greenhouse.io/capco/jobs/8462188) | United Kingdom | UK - Glasgow  | Greenhouse:capco |
 | 0 | Capco | [Biólogo - Presencial - Seropédica - RJ](https://job-boards.greenhouse.io/capco/jobs/8352475) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
-| 0 | Capco | [Consultor Especialista em Conformidade III- Híbrido - Rio de Janeiro](https://job-boards.greenhouse.io/capco/jobs/8325091) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
+| 0 | Capco | [Consultor Especialista em Conformidade I - Híbrido - RJ](https://job-boards.greenhouse.io/capco/jobs/8498547) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
+| 0 | Capco | [Consultor Especialista em Conformidade III- Híbrido - Rio de Janeiro](https://job-boards.greenhouse.io/capco/jobs/8498527) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
 | 0 | Capco | [Consultor Especialista em Gestão e Liderança - Híbrido/Rio de Janeiro](https://job-boards.greenhouse.io/capco/jobs/8476533) |  | Brazil | Greenhouse:capco |
 | 0 | Capco | [Consultor Especialista em Processos I- Híbrido - Rio de Janeiro](https://job-boards.greenhouse.io/capco/jobs/8306071) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
 | 0 | Capco | [Data Loss Protection Consultant (Qatar location)](https://job-boards.greenhouse.io/capco/jobs/8273850) |  | Poland - Warsaw | Greenhouse:capco |
@@ -553,7 +554,6 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 0 | Capco | [Engenharia ambiental/Geólogo - Araucária - PR](https://job-boards.greenhouse.io/capco/jobs/8352723) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
 | 0 | Capco | [Engenharia ambiental/Geólogo - Betim - MG](https://job-boards.greenhouse.io/capco/jobs/8352725) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
 | 0 | Capco | [Engenheiria Ambiental - Betim - MG](https://job-boards.greenhouse.io/capco/jobs/8352481) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
-| 0 | Capco | [Engenheiro (Mecanico, produção, eletrica ou materiais) / Híbrido Macaé](https://job-boards.greenhouse.io/capco/jobs/8473929) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
 | 0 | Capco | [Engenheiro de Operações - Presencial - Rio de Janeiro](https://job-boards.greenhouse.io/capco/jobs/8400698) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
 | 0 | Capco | [Engenheiro de Planejamento - Híbrido - Macaé/RJ](https://job-boards.greenhouse.io/capco/jobs/8468418) |  | Brazil | Greenhouse:capco |
 | 0 | Capco | [Engenheiro de Planejamento - Híbrido - Rio de Janeiro/RJ](https://job-boards.greenhouse.io/capco/jobs/8457073) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
@@ -570,9 +570,9 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 0 | Capco | [Engenheiro Líder – Remoto](https://job-boards.greenhouse.io/capco/jobs/8456593) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
 | 0 | Capco | [Engenheiro Mecânico - Hibrido](https://job-boards.greenhouse.io/capco/jobs/8417179) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
 | 0 | Capco | [Engenheiro Químico - Presencial](https://job-boards.greenhouse.io/capco/jobs/8414557) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
+| 0 | Capco | [Engenheiro Segurança do Trabalho - Home Office](https://job-boards.greenhouse.io/capco/jobs/8496348) |  | Brazil | Greenhouse:capco |
 | 0 | Capco | [ETRM Developer](https://job-boards.greenhouse.io/capco/jobs/8239678) | United States | US - Houston | Greenhouse:capco |
 | 0 | Capco | [FDE AI Engineer](https://job-boards.greenhouse.io/capco/jobs/8118888) | India | India - Bengaluru | Greenhouse:capco |
-| 0 | Capco | [Front-end Developer](https://job-boards.greenhouse.io/capco/jobs/5886767) |  | Italy - Milan | Greenhouse:capco |
 | 0 | Capco | [Frontend Developer - Angular / React (Mid-Level)](https://job-boards.greenhouse.io/capco/jobs/8462240) | United Kingdom | UK - Glasgow  | Greenhouse:capco |
 | 0 | Capco | [Frontend Developer - React/Node.js](https://job-boards.greenhouse.io/capco/jobs/8418222) | Canada | Canada - Toronto | Greenhouse:capco |
 | 0 | Capco | [Full Stack Engineer](https://job-boards.greenhouse.io/capco/jobs/8432528) | India | India - Pune | Greenhouse:capco |
@@ -582,17 +582,14 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 0 | Capco | [GenAI/ML Engineer](https://job-boards.greenhouse.io/capco/jobs/7774952) |  | Switzerland - Zurich | Greenhouse:capco |
 | 0 | Capco | [Generative AI Engineer](https://job-boards.greenhouse.io/capco/jobs/5884293) |  | Italy - Milan | Greenhouse:capco |
 | 0 | Capco | [Integration Developer Pleno - COM INGLÊS - Remoto](https://job-boards.greenhouse.io/capco/jobs/8267134) |  | Brazil - Sao Paulo | Greenhouse:capco |
-| 0 | Capco | [Java Backend + Power BI Developer - Pune/Vadodara](https://job-boards.greenhouse.io/capco/jobs/8486970) | India | India - Pune | Greenhouse:capco |
 | 0 | Capco | [Java Backend Engineer – AI](https://job-boards.greenhouse.io/capco/jobs/8268408) | Canada | Canada - Toronto | Greenhouse:capco |
 | 0 | Capco | [Java Engineer - Enterprise Data Platform](https://job-boards.greenhouse.io/capco/jobs/8401843) |  | Poland - Cracow | Greenhouse:capco |
 | 0 | Capco | [Java Engineer – German Speaking](https://job-boards.greenhouse.io/capco/jobs/8398632) |  | Poland - Warsaw | Greenhouse:capco |
 | 0 | Capco | [Liquidity Testing](https://job-boards.greenhouse.io/capco/jobs/8280326) | India | India | Greenhouse:capco |
-| 0 | Capco | [Líder Técnico de Operações (Preposto)](https://job-boards.greenhouse.io/capco/jobs/8494718) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
 | 0 | Capco | [Líder Técnico de Operações - Híbrido - Macaé/RJ](https://job-boards.greenhouse.io/capco/jobs/8457196) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
 | 0 | Capco | [Mid Full Stack Developer with JavaScript -Pune/Vadodara](https://job-boards.greenhouse.io/capco/jobs/8491673) | India | India - Pune | Greenhouse:capco |
 | 0 | Capco | [Mid Level AI Engineer](https://job-boards.greenhouse.io/capco/jobs/8178266) | United States | US - Orlando | Greenhouse:capco |
-| 0 | Capco | [Mid Software Engineer – Power BI & Frontend Analytics - Pune/Vadodara](https://job-boards.greenhouse.io/capco/jobs/8487143) | India | India - Pune | Greenhouse:capco |
-| 0 | Capco | [Nutricionista - Offshore](https://job-boards.greenhouse.io/capco/jobs/8463989) |  | Brazil | Greenhouse:capco |
+| 0 | Capco | [Nutricionista Offshore](https://job-boards.greenhouse.io/capco/jobs/8463989) |  | Brazil | Greenhouse:capco |
 | 0 | Capco | [Oceanógrafo - Hibrido](https://job-boards.greenhouse.io/capco/jobs/8487633) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
 | 0 | Capco | [Oceanógrafo - Remoto](https://job-boards.greenhouse.io/capco/jobs/8355861) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
 | 0 | Capco | [Oficial de Náutica - Híbrido - Rio de Janeiro](https://job-boards.greenhouse.io/capco/jobs/8289359) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
@@ -603,7 +600,6 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 0 | Capco | [Programme Management Consultant (Polish is mandatory)](https://job-boards.greenhouse.io/capco/jobs/8213429) |  | Poland - Warsaw | Greenhouse:capco |
 | 0 | Capco | [QA Testing & Automation](https://job-boards.greenhouse.io/capco/jobs/8420056) | India | India - Bengaluru; India - Hyderabad; India - Pune | Greenhouse:capco |
 | 0 | Capco | [Referral- Dummy ID](https://job-boards.greenhouse.io/capco/jobs/8395777) | India | India | Greenhouse:capco |
-| 0 | Capco | [Salesforce Integration Developer - COM INGLÊS - Remoto](https://job-boards.greenhouse.io/capco/jobs/8265701) |  | Brazil - Sao Paulo | Greenhouse:capco |
 | 0 | Capco | [Security Risk Consultant (Middle East)](https://job-boards.greenhouse.io/capco/jobs/8337133) |  | Poland - Warsaw | Greenhouse:capco |
 | 0 | Capco | [Security/ Threat & Risk Consultant (Qatar location)](https://job-boards.greenhouse.io/capco/jobs/8273843) |  | Poland - Warsaw | Greenhouse:capco |
 | 0 | Capco | [Share Point/ O365 Developer - Pune](https://job-boards.greenhouse.io/capco/jobs/7314509) | India | India - Pune | Greenhouse:capco |
@@ -669,7 +665,6 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 0 | OKX | [Business Assistant 业务助理](https://job-boards.greenhouse.io/okx/jobs/7648699003) | Singapore | Singapore, Singapore | Greenhouse:okx |
 | 0 | OKX | [Chief Compliance Officer, OKX's Planned Trust Charter Bank](https://job-boards.greenhouse.io/okx/jobs/8206219003) | United States | New York, United States | Greenhouse:okx |
 | 0 | OKX | [Chief Compliance Officer, OKX's Planned Trust Charter Bank](https://job-boards.greenhouse.io/okx/jobs/8206220003) | United States | San Jose, California, United States | Greenhouse:okx |
-| 0 | OKX | [Chief Compliance Officer, OKX's Planned Trust Charter Bank](https://job-boards.greenhouse.io/okx/jobs/8237348003) | United Kingdom | London, England, United Kingdom | Greenhouse:okx |
 | 0 | OKX | [Compliance Analyst](https://job-boards.greenhouse.io/okx/jobs/8039617003) | United States | San Jose, California, United States | Greenhouse:okx |
 | 0 | OKX | [Compliance Analyst, Market Surveillance](https://job-boards.greenhouse.io/okx/jobs/8039601003) | United States | New York, United States | Greenhouse:okx |
 | 0 | OKX | [Compliance Analyst, Market Surveillance](https://job-boards.greenhouse.io/okx/jobs/8231765003) | United States | San Francisco, California, United States | Greenhouse:okx |
@@ -678,6 +673,7 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 0 | OKX | [Deputy Money Laundering Reporting Officer - Malta](https://job-boards.greenhouse.io/okx/jobs/7996961003) |  | Sliema, Malta | Greenhouse:okx |
 | 0 | OKX | [DevOps / Site Reliability Engineer](https://job-boards.greenhouse.io/okx/jobs/7767872003) | Singapore | Singapore, Singapore | Greenhouse:okx |
 | 0 | OKX | [Institutional Relationship Management](https://job-boards.greenhouse.io/okx/jobs/7737042003) |  | Remote Roles - APAC | Greenhouse:okx |
+| 0 | OKX | [OD Expert](https://job-boards.greenhouse.io/okx/jobs/6292850003) | Singapore | Singapore, Singapore | Greenhouse:okx |
 | 0 | OKX | [Quantitative Trader (D1 Liquidity)](https://job-boards.greenhouse.io/okx/jobs/7990868003) | Hong Kong | Hong Kong, Hong Kong SAR | Greenhouse:okx |
 | 0 | OKX | [Rust Developer, Exchange OS Trading Engine](https://job-boards.greenhouse.io/okx/jobs/8014194003) | Singapore; Hong Kong | Hong Kong, Hong Kong SAR; Singapore, Singapore | Greenhouse:okx |
 | 0 | OKX | [Software Engineer, Mobile](https://job-boards.greenhouse.io/okx/jobs/8004167003) | Hong Kong | Hong Kong, Hong Kong SAR | Greenhouse:okx |
