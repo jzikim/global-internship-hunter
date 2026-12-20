@@ -500,6 +500,7 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 0 | Agoda | [Account Manager-Japan market (Tokyo-Based)](https://job-boards.greenhouse.io/agoda/jobs/8436192) | Japan | Tokyo, Japan | Greenhouse:agoda |
 | 0 | Agoda | [Project Associate, Partner Excellence, Customer Experience Group (Based in Bangkok, Thailand \| Relocation Provided)](https://job-boards.greenhouse.io/agoda/jobs/8410454) |  | Bangkok | Greenhouse:agoda |
 | 0 | Agoda | [Software Developer, DevOps (Bangkok-based, 10-month Contract)](https://job-boards.greenhouse.io/agoda/jobs/6883260) |  | Bangkok | Greenhouse:agoda |
+| 0 | Agoda | [Support Associate (Gurgaon)](https://job-boards.greenhouse.io/agoda/jobs/7995116) |  | Gurgaon | Greenhouse:agoda |
 | 0 | Agoda | [Support Associate (Pune)](https://job-boards.greenhouse.io/agoda/jobs/7995117) |  | Pune | Greenhouse:agoda |
 | 0 | Agoda | [Support Associate - English (Kuala Lumpur)](https://job-boards.greenhouse.io/agoda/jobs/8118822) |  | Kuala Lumpur | Greenhouse:agoda |
 | 0 | Agoda | [Support Associate - Thai (Bangkok)](https://job-boards.greenhouse.io/agoda/jobs/8288433) |  | Bangkok (One Bangkok) | Greenhouse:agoda |
