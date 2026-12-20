@@ -314,7 +314,6 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 25 | Stripe | [Product Designer, Revenue](https://stripe.com/jobs/search?gh_jid=8485545) | United States | United States | Greenhouse:stripe |
 | 25 | Stripe | [Product Designer, Terminal](https://stripe.com/jobs/search?gh_jid=8282390) | United States | US Remote | Greenhouse:stripe |
 | 25 | Stripe | [Product Support Operations Associate, Weekend Shift](https://stripe.com/jobs/search?gh_jid=7975698) | India | Bengaluru | Greenhouse:stripe |
-| 25 | Stripe | [Product/Design Recruiter](https://stripe.com/jobs/search?gh_jid=8303870) | United States | Chicago, Atlanta, US-Remote, Toro | Greenhouse:stripe |
 | 25 | Stripe | [Sales Strategy & Operations, Sales Strategy & Operations Analyst](https://stripe.com/jobs/search?gh_jid=8484847) | Ireland | Dublin  | Greenhouse:stripe |
 | 25 | Stripe | [Software Engineer, Intern (Summer)](https://stripe.com/jobs/search?gh_jid=8130805) | Canada | Toronto | Greenhouse:stripe |
 | 25 | Stripe | [User Operations Associate - Product Support Operations (CDMX)](https://stripe.com/jobs/search?gh_jid=7981587) |  | MX- Mexico City | Greenhouse:stripe |
