@@ -69,13 +69,13 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 47 | AlphaSights | [Associate, Client Service, English Speaker, 2027](https://www.alphasights.com/careers/open-roles?gh_jid=8037642) | United Arab Emirates | Dubai | Greenhouse:alphasights |
 | 47 | AlphaSights | [Associate, Client Service, Korean/English Speaker, 2027](https://www.alphasights.com/careers/open-roles?gh_jid=6771986) | South Korea | Seoul | Greenhouse:alphasights |
 | 47 | Guidepoint | [Associate, Client Service](https://job-boards.greenhouse.io/guidepoint/jobs/7694306002) | United Arab Emirates | Dubai, Dubai, United Arab Emirates | Greenhouse:guidepoint |
+| 47 | Lalamove | [Creative Associate, Marketing](https://jobs.lever.co/lalamove/9658c4e1-842a-4658-bc24-1ef62aef8e2a) |  | Dhaka | Lever:lalamove |
 | 45 | Capco | [Business Analyst - Digital Assets](https://job-boards.greenhouse.io/capco/jobs/8266714) | United Arab Emirates | Middle East - Dubai | Greenhouse:capco |
 | 45 | Point72 | [AI Product Analyst, Market Intelligence, Singapore](https://boards.greenhouse.io/point72/jobs/8630027002?gh_jid=8630027002) | Singapore | Singapore | Greenhouse:point72 |
 | 45 | Stripe | [Product Designer, Internal Tools](https://stripe.com/jobs/search?gh_jid=7954207) | Canada; United States | US / Canada | Greenhouse:stripe |
 | 45 | Stripe | [Product Designer, Revenue](https://stripe.com/jobs/search?gh_jid=8448104) | Canada; United States | US / Canada | Greenhouse:stripe |
 | 45 | Stripe | [Product Integration Reliability Engineer, Money Management](https://stripe.com/jobs/search?gh_jid=8358071) | Canada | Toronto | Greenhouse:stripe |
 | 45 | Stripe | [Product Sales Development Representative, China Market](https://stripe.com/jobs/search?gh_jid=8179341) | Singapore | Singapore | Greenhouse:stripe |
-| 45 | Stripe | [Sales Strategy & Operations Business Partner](https://stripe.com/jobs/search?gh_jid=8106775) | Australia | Sydney | Greenhouse:stripe |
 | 45 | Stripe | [Sales Strategy & Operations Business Partner (APAC)](https://stripe.com/jobs/search?gh_jid=8462863) | Singapore | Singapore | Greenhouse:stripe |
 | 42 | Capco | [Data Science Manager](https://job-boards.greenhouse.io/capco/jobs/7362526) | United Kingdom | UK - London | Greenhouse:capco |
 | 42 | Lalamove | [Product Manager, User](https://jobs.lever.co/lalamove/3660ba06-1b6d-46c1-bcca-f45ea08ff045) | Hong Kong | Hong Kong SAR | Lever:lalamove |
@@ -248,7 +248,7 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 25 | Agoda | [Marketing Analyst, New Verticals (Bangkok Based, relocation provided)](https://job-boards.greenhouse.io/agoda/jobs/5865562) |  | Bangkok | Greenhouse:agoda |
 | 25 | Agoda | [Marketing Data Analyst (Bangkok Based, Relocation provided)](https://job-boards.greenhouse.io/agoda/jobs/6219574) |  | Bangkok | Greenhouse:agoda |
 | 25 | Agoda | [Product Operations Administrator (Product Operations) (3 months contract)](https://job-boards.greenhouse.io/agoda/jobs/7253460) |  | Bangkok, Thailand | Greenhouse:agoda |
-| 25 | Agoda | [RTA - Test Booking Coordinator, Strategic Partnerships (10-month contract)](https://job-boards.greenhouse.io/agoda/jobs/8497388) |  | Bangkok(One Bangkok Office) | Greenhouse:agoda |
+| 25 | Agoda | [RTA - Test Booking Coordinator, Strategic Partnerships (10-month contract) (Work visa support not provided)](https://job-boards.greenhouse.io/agoda/jobs/8497388) |  | Bangkok(One Bangkok Office) | Greenhouse:agoda |
 | 25 | AlphaSights | [Associate, Finance (Accounts Payable)](https://www.alphasights.com/careers/open-roles?gh_jid=8433645) | United Kingdom | London | Greenhouse:alphasights |
 | 25 | Capco | [Analista de Business Intelligence / Remoto - Cubatão/SP](https://job-boards.greenhouse.io/capco/jobs/8473875) |  | Brazil - Sao Paulo | Greenhouse:capco |
 | 25 | Capco | [Business Analyst](https://job-boards.greenhouse.io/capco/jobs/8398576) | India | India - Bengaluru; India - Chennai  | Greenhouse:capco |
@@ -390,7 +390,6 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 5 | Stripe | [Sales Development Representative, Southeast Asia](https://stripe.com/jobs/search?gh_jid=8378507) | Singapore | Singapore | Greenhouse:stripe |
 | 5 | Stripe | [Software Engineer, Intern (Summer or Winter)](https://stripe.com/jobs/search?gh_jid=8097801) | Ireland | Dublin | Greenhouse:stripe |
 | 5 | Stripe | [Software Engineer, Intern (Summer)](https://stripe.com/jobs/search?gh_jid=8128745) | United States | San Francisco, Seattle, New York City | Greenhouse:stripe |
-| 5 | Xendit | [Salesforce Engineer](https://job-boards.greenhouse.io/xendit/jobs/8221923003) | Singapore | Singapore, Singapore | Greenhouse:xendit |
 | 2 | Agoda | [Account Onboarding Specialist - Tokyo, Japan (6 Month Contract)](https://job-boards.greenhouse.io/agoda/jobs/7532659) | Japan | Tokyo, Japan | Greenhouse:agoda |
 | 2 | Agoda | [Account Specialist - Tokyo, Japan (6 Month Contract)](https://job-boards.greenhouse.io/agoda/jobs/7483441) | Japan | Tokyo, Japan | Greenhouse:agoda |
 | 2 | Agoda | [Partner Onboarding Specialist - Tokyo, Japan (6 Month Contract)](https://job-boards.greenhouse.io/agoda/jobs/7532656) | Japan | Tokyo, Japan | Greenhouse:agoda |
@@ -436,7 +435,9 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 1 | Capco | [CRI/CRE Analyst](https://job-boards.greenhouse.io/capco/jobs/8401599) | India | India | Greenhouse:capco |
 | 1 | Capco | [Data & AI Engineer](https://job-boards.greenhouse.io/capco/jobs/8506344) |  | Italy - Milan | Greenhouse:capco |
 | 1 | Capco | [Data Architecture & Governance Consultant – GCP & BigQuery (Polish is mandatory)](https://job-boards.greenhouse.io/capco/jobs/8213346) |  | Poland - Warsaw | Greenhouse:capco |
+| 1 | Capco | [Data Governance & Management Consultant](https://job-boards.greenhouse.io/capco/jobs/8508645) |  | Malaysia | Greenhouse:capco |
 | 1 | Capco | [Data Modeler - HSBC](https://job-boards.greenhouse.io/capco/jobs/8324008) | India | India - Bengaluru; India - Pune | Greenhouse:capco |
+| 1 | Capco | [Data Modeller](https://job-boards.greenhouse.io/capco/jobs/8508649) |  | Malaysia | Greenhouse:capco |
 | 1 | Capco | [Data Modelling Consultant (Insurance)](https://job-boards.greenhouse.io/capco/jobs/8166811) | Germany | Germany; Germany - Berlin; Germany - Dusseldorf; Germany - Frankfurt am Main; Germany - Munich | Greenhouse:capco |
 | 1 | Capco | [Data Privacy & Information Security Consultant](https://job-boards.greenhouse.io/capco/jobs/8303475) |  | Belgium - Brussels | Greenhouse:capco |
 | 1 | Capco | [Data Quality - RTP](https://job-boards.greenhouse.io/capco/jobs/7912205) | India | India - Bengaluru | Greenhouse:capco |
@@ -531,7 +532,6 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 0 | Capco | [Analista de SMS - Hibrido](https://job-boards.greenhouse.io/capco/jobs/8224090) |  | Brazil | Greenhouse:capco |
 | 0 | Capco | [Analista de SMS - Home Office](https://job-boards.greenhouse.io/capco/jobs/8303510) |  | Brazil | Greenhouse:capco |
 | 0 | Capco | [Analista de SMS com foco em Saúde e Segurança (Engenheiro Segurança do Trabalho)](https://job-boards.greenhouse.io/capco/jobs/8496380) |  | Brazil | Greenhouse:capco |
-| 0 | Capco | [Analista Técnico de Operações - Home Office](https://job-boards.greenhouse.io/capco/jobs/8399969) |  | Brazil | Greenhouse:capco |
 | 0 | Capco | [Analytics I / Híbrido - Macaé](https://job-boards.greenhouse.io/capco/jobs/8378924) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
 | 0 | Capco | [Arquiteto de Soluções AWS/Azure DevOps - COM INGLÊS \| REMOTO](https://job-boards.greenhouse.io/capco/jobs/8476363) |  | Brazil - Sao Paulo | Greenhouse:capco |
 | 0 | Capco | [Asset Servicing - 100% Presencial Barueri/SP - COM Inglês](https://job-boards.greenhouse.io/capco/jobs/8224410) |  | Brazil - Sao Paulo | Greenhouse:capco |
