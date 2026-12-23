@@ -71,6 +71,7 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 47 | Guidepoint | [Associate, Client Service](https://job-boards.greenhouse.io/guidepoint/jobs/7694306002) | United Arab Emirates | Dubai, Dubai, United Arab Emirates | Greenhouse:guidepoint |
 | 47 | Lalamove | [Creative Associate, Marketing](https://jobs.lever.co/lalamove/9658c4e1-842a-4658-bc24-1ef62aef8e2a) |  | Dhaka | Lever:lalamove |
 | 45 | Capco | [Business Analyst - Digital Assets](https://job-boards.greenhouse.io/capco/jobs/8266714) | United Arab Emirates | Middle East - Dubai | Greenhouse:capco |
+| 45 | Crypto.com | [Product Operations Associate](https://jobs.lever.co/crypto/d4cbd0d5-a472-4004-a370-7fabaa0a5724) | Singapore | Singapore | Lever:crypto |
 | 45 | Point72 | [AI Product Analyst, Market Intelligence, Singapore](https://boards.greenhouse.io/point72/jobs/8630027002?gh_jid=8630027002) | Singapore | Singapore | Greenhouse:point72 |
 | 45 | Stripe | [Product Designer, Internal Tools](https://stripe.com/jobs/search?gh_jid=7954207) | Canada; United States | US / Canada | Greenhouse:stripe |
 | 45 | Stripe | [Product Designer, Revenue](https://stripe.com/jobs/search?gh_jid=8448104) | Canada; United States | US / Canada | Greenhouse:stripe |
@@ -229,7 +230,6 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 27 | Guidepoint | [Recruitment Associate, Client Service, Bilingual Italian/English](https://job-boards.greenhouse.io/guidepoint/jobs/8631287002) |  | Athina, Αττικη, Greece | Greenhouse:guidepoint |
 | 27 | Guidepoint | [Recruitment Associate, Client Service, Bilingual Spanish/English](https://job-boards.greenhouse.io/guidepoint/jobs/8631288002) |  | Athina, Αττικη, Greece | Greenhouse:guidepoint |
 | 27 | Guidepoint | [Strategic Research Associate](https://job-boards.greenhouse.io/guidepoint/jobs/8349319002) | Japan | 東京都, Japan | Greenhouse:guidepoint |
-| 27 | Guidepoint | [Talent Acquisition Intern](https://job-boards.greenhouse.io/guidepoint/jobs/8938678002) | Japan | 東京都, Japan | Greenhouse:guidepoint |
 | 27 | Guidepoint | [Tokyo Guidepoint Career Mixer 2027 /](https://job-boards.greenhouse.io/guidepoint/jobs/8949445002) | Japan | 東京都, Japan | Greenhouse:guidepoint |
 | 27 | Ninja Van | [Admin Intern](https://jobs.lever.co/ninjavan/ebebdaa7-c7a8-4b54-b667-08335b8db9bf) |  | Cabuyao, Laguna, Philippines | Lever:ninjavan |
 | 27 | Ninja Van | [Intern Route To Market](https://jobs.lever.co/ninjavan/ad601283-433c-4d04-89f7-2f9dc24c09a8) |  | Shah Alam, Selangor, Malaysia | Lever:ninjavan |
@@ -287,6 +287,9 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 25 | Capco | [Product Owner – Payments](https://job-boards.greenhouse.io/capco/jobs/8185818) |  | Belgium - Brussels | Greenhouse:capco |
 | 25 | Capco | [Strategy Consultant - Payment](https://job-boards.greenhouse.io/capco/jobs/8163981) |  | Malaysia - Kuala Lumpur | Greenhouse:capco |
 | 25 | Capco | [Sustainable Finance & Transition (GCB6)](https://job-boards.greenhouse.io/capco/jobs/8441668) | India | India - Bengaluru | Greenhouse:capco |
+| 25 | Crypto.com | [Product Operations Associate](https://jobs.lever.co/crypto/0c0a5ea3-b922-41df-918d-87e55603bdc6) | Hong Kong | Hong Kong | Lever:crypto |
+| 25 | Crypto.com | [Product Operations Associate](https://jobs.lever.co/crypto/7734101d-08e2-4c96-8472-e6c83b11a608) |  | Taipei | Lever:crypto |
+| 25 | Crypto.com | [Product Operations Associate](https://jobs.lever.co/crypto/f9b494dd-aeb1-462c-9136-4780f9be1190) |  | Shenzhen | Lever:crypto |
 | 25 | Crypto.com | [Trading Analytics Developer, Quantitative Trading](https://jobs.lever.co/crypto/0c856e71-a38e-444d-9265-c24d4d49a413) | United Kingdom | London | Lever:crypto |
 | 25 | Crypto.com | [Trading Analytics Developer, Quantitative Trading](https://jobs.lever.co/crypto/2b22d4ce-69f2-497e-bdf4-57c80fc1268a) | Hong Kong | Hong Kong | Lever:crypto |
 | 25 | Crypto.com | [Trading Analytics Developer, Quantitative Trading](https://jobs.lever.co/crypto/bd4c7626-c095-452a-a865-7cfe5214485b) | United States | Chicago,IL; Los Angeles; New York | Lever:crypto |
@@ -498,13 +501,14 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 0 | Agoda | [Support Associate- 24/7 Japanese (Bangkok, requires relocation to Bangkok)](https://job-boards.greenhouse.io/agoda/jobs/8398477) |  | Bangkok | Greenhouse:agoda |
 | 0 | Agoda | [Support Associate- 24/7 Japanese (Kuala Lumpur, requires relocation to Kuala Lumpur)](https://job-boards.greenhouse.io/agoda/jobs/8232498) |  | Kuala Lumpur  | Greenhouse:agoda |
 | 0 | Agoda | [Support Associate- Japanese Speaker 24/7 (Yokohama, requires relocation to Yokohama)](https://job-boards.greenhouse.io/agoda/jobs/8090218) |  | Yokohama | Greenhouse:agoda |
+| 0 | Agoda | [Talent Acquistion Partner (Cairo-based)](https://job-boards.greenhouse.io/agoda/jobs/8510559) |  | Cairo | Greenhouse:agoda |
 | 0 | Airwallex | [Director, SME, Sweden](https://jobs.ashbyhq.com/airwallex/b2187af7-8fc3-4429-a866-1b45fa065349) |  | SE - Stockholm, Sweden | Ashby:Airwallex |
 | 0 | Airwallex | [Manager, Sales Development Enterprise UK](https://jobs.ashbyhq.com/airwallex/7fc0f49a-3fa4-4dec-8e92-bb167e484dc0) | United Kingdom | UK - London, United Kingdom | Ashby:Airwallex |
 | 0 | Airwallex | [Sales Director, Israel](https://jobs.ashbyhq.com/airwallex/d894f6dd-8a5b-4b70-9a6a-ef0c76da1ba2) |  | IL - Tel Aviv, Israel | Ashby:Airwallex |
 | 0 | AlphaSights | [Associate, Workplace Experience, Japanese Speaker, 2027](https://www.alphasights.com/careers/open-roles?gh_jid=8384984) | Japan | Tokyo | Greenhouse:alphasights |
 | 0 | AlphaSights | [Graduate Compliance Associate](https://www.alphasights.com/careers/open-roles?gh_jid=7092776) | United Kingdom | London | Greenhouse:alphasights |
 | 0 | AlphaSights | [Insight Day](https://www.alphasights.com/careers/open-roles?gh_jid=8161035) | Hong Kong | Hong Kong | Greenhouse:alphasights |
-| 0 | AlphaSights | [Insight Day Tokyo, Japanese Speaker, 2026](https://www.alphasights.com/careers/open-roles?gh_jid=7451442) | Japan | Tokyo | Greenhouse:alphasights |
+| 0 | AlphaSights | [Insight Day Tokyo, Japanese Speaker, 2028 grads](https://www.alphasights.com/careers/open-roles?gh_jid=7451442) | Japan | Tokyo | Greenhouse:alphasights |
 | 0 | AlphaSights | [Legal & Compliance, Research Compliance Associate](https://www.alphasights.com/careers/open-roles?gh_jid=8026758) | United States | New York | Greenhouse:alphasights |
 | 0 | AlphaSights | [Recruiting Coordinator, Talent Acquisition](https://www.alphasights.com/careers/open-roles?gh_jid=7528758) | Japan | Tokyo | Greenhouse:alphasights |
 | 0 | Capco | [AI & ML Engineer \| Banking](https://job-boards.greenhouse.io/capco/jobs/8358340) | Hong Kong | China - Hong Kong | Greenhouse:capco |
@@ -574,7 +578,6 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 0 | Capco | [GenAI/ML Engineer](https://job-boards.greenhouse.io/capco/jobs/7774952) |  | Switzerland - Zurich | Greenhouse:capco |
 | 0 | Capco | [Generative AI Engineer](https://job-boards.greenhouse.io/capco/jobs/5884293) |  | Italy - Milan | Greenhouse:capco |
 | 0 | Capco | [Integration Developer Pleno - COM INGLÊS - Remoto](https://job-boards.greenhouse.io/capco/jobs/8267134) |  | Brazil - Sao Paulo | Greenhouse:capco |
-| 0 | Capco | [Java Backend + Power BI Developer - Pune/Vadodara](https://job-boards.greenhouse.io/capco/jobs/8486970) | India | India - Pune | Greenhouse:capco |
 | 0 | Capco | [Java Backend Engineer – AI](https://job-boards.greenhouse.io/capco/jobs/8268408) | Canada | Canada - Toronto | Greenhouse:capco |
 | 0 | Capco | [Java Engineer - Enterprise Data Platform](https://job-boards.greenhouse.io/capco/jobs/8401843) |  | Poland - Cracow | Greenhouse:capco |
 | 0 | Capco | [Java Engineer – German Speaking](https://job-boards.greenhouse.io/capco/jobs/8398632) |  | Poland - Warsaw | Greenhouse:capco |
@@ -781,6 +784,7 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 0 | Stripe | [Employee Relations Partner (Fixed Term Contract)](https://stripe.com/jobs/search?gh_jid=8444693) | India | Bengaluru | Greenhouse:stripe |
 | 0 | Stripe | [Equity and Reporting Accounting](https://stripe.com/jobs/search?gh_jid=8240148) | United States | San Francisco, Seattle  | Greenhouse:stripe |
 | 0 | Stripe | [Forward Deployed Engineer, Privy](https://stripe.com/jobs/search?gh_jid=7230452) | United States | New York Privy HQ | Greenhouse:stripe |
+| 0 | Stripe | [Forward-Deployed AI Accelerator (FDA)](https://stripe.com/jobs/search?gh_jid=8506653) | United States | Seattle, San Francisco, Remote | Greenhouse:stripe |
 | 0 | Stripe | [Fraud Operations Associate](https://stripe.com/jobs/search?gh_jid=7651078) |  | Mexico City | Greenhouse:stripe |
 | 0 | Stripe | [Fraud Operations Associate (CDMX)](https://stripe.com/jobs/search?gh_jid=8168550) |  | Mexico City | Greenhouse:stripe |
 | 0 | Stripe | [Fraud Operations Associate (Mandarin Speaking)](https://stripe.com/jobs/search?gh_jid=8076652) | India | Bengaluru | Greenhouse:stripe |
