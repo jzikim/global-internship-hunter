@@ -496,7 +496,6 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 0 | Agoda | [\[GSD\] Analyst, GSD Identity & Access Management (Bangkok Based)](https://job-boards.greenhouse.io/agoda/jobs/8445979) |  | Bangkok, Thailand | Greenhouse:agoda |
 | 0 | Agoda | [Account Manager-Japan market (Tokyo-Based)](https://job-boards.greenhouse.io/agoda/jobs/8436192) | Japan | Tokyo, Japan | Greenhouse:agoda |
 | 0 | Agoda | [Project Associate, Partner Excellence, Customer Experience Group (Based in Bangkok, Thailand \| Relocation Provided)](https://job-boards.greenhouse.io/agoda/jobs/8410454) |  | Bangkok | Greenhouse:agoda |
-| 0 | Agoda | [Software Developer, DevOps (Bangkok-based, 10-month Contract)](https://job-boards.greenhouse.io/agoda/jobs/6883260) |  | Bangkok | Greenhouse:agoda |
 | 0 | Agoda | [Support Associate (Pune)](https://job-boards.greenhouse.io/agoda/jobs/7995117) |  | Pune | Greenhouse:agoda |
 | 0 | Agoda | [Support Associate - Thai (Bangkok)](https://job-boards.greenhouse.io/agoda/jobs/8288433) |  | Bangkok (One Bangkok) | Greenhouse:agoda |
 | 0 | Agoda | [Support Associate - Vietnamese Speaking (Based in Bangkok with relocation support)](https://job-boards.greenhouse.io/agoda/jobs/8462070) |  | Bangkok | Greenhouse:agoda |
@@ -650,14 +649,18 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 0 | Guidepoint | [Japanese/English Translator](https://job-boards.greenhouse.io/guidepoint/jobs/8939423002) | Japan | 東京都, Japan | Greenhouse:guidepoint |
 | 0 | Guidepoint | [Research Associate](https://job-boards.greenhouse.io/guidepoint/jobs/8958256002) | India | Gurugram, Haryana, India | Greenhouse:guidepoint |
 | 0 | Guidepoint | [Strategic Research Associate](https://job-boards.greenhouse.io/guidepoint/jobs/8023431002) | India | Gurugram, Haryana, India | Greenhouse:guidepoint |
-| 0 | Guidepoint | [Strategic Research Associate](https://job-boards.greenhouse.io/guidepoint/jobs/8905578002) |  | Shanghai Shi, China | Greenhouse:guidepoint |
 | 0 | Guidepoint | [Strategic Research Associate](https://job-boards.greenhouse.io/guidepoint/jobs/8946792002) | South Korea | Seoul, Seoul, South Korea | Greenhouse:guidepoint |
 | 0 | Guidepoint | [Strategist, Therapeutics](https://job-boards.greenhouse.io/guidepoint/jobs/8057224002) | United States | New York, New York, United States | Greenhouse:guidepoint |
 | 0 | Guidepoint | [Travel & Expense Assistant](https://job-boards.greenhouse.io/guidepoint/jobs/8934674002) | India | Mumbai, Maharashtra, India | Greenhouse:guidepoint |
 | 0 | Guidepoint | [US Credit Research Analyst](https://job-boards.greenhouse.io/guidepoint/jobs/8959578002) | India | Mumbai, Maharashtra, India; Pune, Maharashtra, India | Greenhouse:guidepoint |
+| 0 | Lalamove | [Driver Operations Associate (6-month contract)](https://jobs.lever.co/lalamove/2af04250-59fb-4911-854f-ae5bed5c9133) |  | Kuala Lumpur | Lever:lalamove |
+| 0 | Lalamove | [Driver Operations Associate (6-month contract)](https://jobs.lever.co/lalamove/d2fe6c08-386b-4496-899d-b4e92fc609de) |  | Ipoh | Lever:lalamove |
+| 0 | Lalamove | [Driver Operations Associate (6-month contract)](https://jobs.lever.co/lalamove/d4e08a1c-a9dd-4d93-9a1a-dae27163d011) |  | Kuantan | Lever:lalamove |
 | 0 | Lalamove | [Driver Operations Associate (Partnership Management \| 6-month contract)](https://jobs.lever.co/lalamove/5d24098b-55e5-43c2-a86e-ab9bf141ccfc) |  | Kuala Lumpur | Lever:lalamove |
 | 0 | Lalamove | [Driver Operations Associate (Partnership Management \| 6-month contract)](https://jobs.lever.co/lalamove/9b310ea4-eb43-43a3-aa29-728212b384bc) |  | Johor Bahru | Lever:lalamove |
 | 0 | Lalamove | [Information Security Specialist (Part time Internship)](https://jobs.lever.co/lalamove/de55266a-b824-46bf-ba5a-35f22f783a3d) | Hong Kong | Hong Kong SAR | Lever:lalamove |
+| 0 | Lalamove | [Sticker Operations Associate (3-month contract)](https://jobs.lever.co/lalamove/339c7b3f-d641-4e12-8210-f1c8f633d5f2) |  | Kuala Lumpur | Lever:lalamove |
+| 0 | Lalamove | [Sticker Operations Associate (6-month contract)](https://jobs.lever.co/lalamove/d406ff1b-dffc-4f01-92bd-272967355fb7) |  | Kuantan | Lever:lalamove |
 | 0 | Ninja Van | [Driver / RIder - KEMPAS , JOHOR (Part-time)](https://jobs.lever.co/ninjavan/de22d56c-936c-4763-ba7d-1af745cb31d7) |  | Johor, Malaysia | Lever:ninjavan |
 | 0 | Ninja Van | [Driver / Rider - LARKIN, JOHOR (Part-time)](https://jobs.lever.co/ninjavan/6a0b18c2-c5ec-4ea0-8325-d3438be2212a) |  | Johor, Malaysia | Lever:ninjavan |
 | 0 | OKX | [Administration Expert, Global Strategic & Digitalization COE](https://job-boards.greenhouse.io/okx/jobs/5949501003) | Hong Kong | Hong Kong, Hong Kong SAR | Greenhouse:okx |
@@ -763,7 +766,6 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 0 | Schonfeld | [Talent Acquisition, Associate](https://job-boards.greenhouse.io/schonfeld/jobs/8256336) | United Kingdom | London, England, United Kingdom | Greenhouse:schonfeld |
 | 0 | Schonfeld | [Trader](https://job-boards.greenhouse.io/schonfeld/jobs/8473439) |  | Zurich, Switzerland | Greenhouse:schonfeld |
 | 0 | Schonfeld | [Trading Assistant](https://job-boards.greenhouse.io/schonfeld/jobs/8285215) | United States | Miami, Florida, United States | Greenhouse:schonfeld |
-| 0 | Stripe | [Accounts Payable Analyst](https://stripe.com/jobs/search?gh_jid=8411217) | India | Bengaluru | Greenhouse:stripe |
 | 0 | Stripe | [Administrative Business Partner, Office of the President](https://stripe.com/jobs/search?gh_jid=8209639) |  | NYC | Greenhouse:stripe |
 | 0 | Stripe | [Administrative Coordinator](https://stripe.com/jobs/search?gh_jid=8435332) |  | Mexico City | Greenhouse:stripe |
 | 0 | Stripe | [Administrative Coordinator](https://stripe.com/jobs/search?gh_jid=8442867) | Ireland | Dublin, IE | Greenhouse:stripe |
