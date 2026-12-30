@@ -842,16 +842,6 @@ Score reasons: +12 internship; exact dates may be unknown; +15 business / econom
 
 JOB DESCRIPTION This is an opportunity for students and researchers of advanced data modeling and statistical learning methods to apply these techniques to market prediction and systematic trading. JOB RESPONSIBILITIES Pre-process (validate, clean, normalize, reduce dimension) very large data sets for model estimation and event studies Identify features and relationships useful for the predictive modeling of market dynamics DESIRABLE CANDIDATES MS, or PhD candidates in finance, computer science, mathematics, physics, or other quantitative discipline Programming in any of the following: C++, Java, C#, MATLAB, R, Python, or Perl Strong analytical and quantitative skills Demonstrated interest in financial markets and systematic trading Clear, concise, and proactive communicator Detail-oriented Willing to take ownership of his/her work, working both independently and within a small team
 
-## 32 — Point72: [Quantitative Research Intern (NLP)](https://boards.greenhouse.io/point72/jobs/8018862002?gh_jid=8018862002)
-
-Location: New York | Country: United States
-Source: Greenhouse:point72 | Posted: 2025-05-31T11:00:10-04:00
-Sponsorship: 
-
-Score reasons: +12 internship; exact dates may be unknown; +15 business / economics context; +5 data / analytics skills; +0 visa support unclear
-
-ROLE/RESPONSIBILTIES: We are seeking a quant research intern to join an NLP quant team within Point72. We believe the significant advances in NLP methods show promise for finance. We develop and launch end-to-end signals, from data processing to performance testing. The ideal candidate will have strong machine learning, data science and software engineering skills, some experience with modern NLP, and a curiosity about finance and trading. Responsibilities may include: Using NLP to construct features from varied datasets Formulating research hypotheses to derive alpha Building and testing the performance of trading signals based on NLP and financial features Launching identified signals into production REQUIREMENTS: Bachelor’s, Master’s or PhD candidate in computer science or other quantitative discipline Proficient in Python and general software engineering principles (github, testing, dev workflow) Strong understanding of machine learning and statistics Prior research experience preferred Experience with deep learning, specifically NLP (PyTorch, HuggingFace, LLMs, etc.) preferred Data science stack familiarity preferred An interest in financial markets Great attitude A collaborative mindset Commitment to the highest ethical standards ABOUT POINT72: Point72 is a leading global alternative investment firm led by Steven A. Cohen. Building on more than 30 years of investing experience, Point72 seeks to deliver superior returns for its investors through fundamental and systematic investing strategies across asset classes and geographies. We aim to attract and retain the industry’s brightest talent by cultivating an investor-led culture and committing to our people’s long-term growth.
-
 ## 32 — Point72: [Quantitative Researcher - Intern](https://boards.greenhouse.io/point72/jobs/7297657002?gh_jid=7297657002)
 
 Location: London, Paris, Hong Kong, Tokyo | Country: Hong Kong; Japan; United Kingdom

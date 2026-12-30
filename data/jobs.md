@@ -156,7 +156,6 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 32 | Point72 | [Macro Analyst, Market Intelligence, US](https://boards.greenhouse.io/point72/jobs/8785996002?gh_jid=8785996002) | United States | New York, NY | Greenhouse:point72 |
 | 32 | Point72 | [Market Intelligence Emerging Talent Network](https://boards.greenhouse.io/point72/jobs/6656054002?gh_jid=6656054002) | United States | New York, NY | Greenhouse:point72 |
 | 32 | Point72 | [Quantitative Research Intern](https://boards.greenhouse.io/point72/jobs/7297667002?gh_jid=7297667002) | United States | New York, Seattle | Greenhouse:point72 |
-| 32 | Point72 | [Quantitative Research Intern (NLP)](https://boards.greenhouse.io/point72/jobs/8018862002?gh_jid=8018862002) | United States | New York | Greenhouse:point72 |
 | 32 | Point72 | [Quantitative Researcher - Intern](https://boards.greenhouse.io/point72/jobs/7297657002?gh_jid=7297657002) | Hong Kong; Japan; United Kingdom | London, Paris, Hong Kong, Tokyo | Greenhouse:point72 |
 | 32 | Point72 | [Sector Analyst, MI-Data](https://boards.greenhouse.io/point72/jobs/7820104002?gh_jid=7820104002) | United States | New York, NY | Greenhouse:point72 |
 | 32 | Point72 | [Sector Analyst, Proprietary Research](https://boards.greenhouse.io/point72/jobs/8056172002?gh_jid=8056172002) | United Kingdom | London, UK | Greenhouse:point72 |
@@ -252,7 +251,7 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 25 | Capco | [Analista de Business Intelligence - Híbrido - Rio de Janeiro - RJ](https://job-boards.greenhouse.io/capco/jobs/8501015) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
 | 25 | Capco | [Analista de Business Intelligence / Remoto - Cubatão/SP](https://job-boards.greenhouse.io/capco/jobs/8473875) |  | Brazil - Sao Paulo | Greenhouse:capco |
 | 25 | Capco | [Business Analyst](https://job-boards.greenhouse.io/capco/jobs/8398576) | India | India - Bengaluru; India - Chennai  | Greenhouse:capco |
-| 25 | Capco | [Business Analyst (Banking)](https://job-boards.greenhouse.io/capco/jobs/8508749) |  | Poland - Warsaw | Greenhouse:capco |
+| 25 | Capco | [Business Analyst (Banking industry)](https://job-boards.greenhouse.io/capco/jobs/8508749) |  | Poland - Cracow; Poland - Warsaw | Greenhouse:capco |
 | 25 | Capco | [Business Analyst (Wealth Asset Management)](https://job-boards.greenhouse.io/capco/jobs/8418684) |  | Poland - Cracow | Greenhouse:capco |
 | 25 | Capco | [Business Analyst - Accounting](https://job-boards.greenhouse.io/capco/jobs/8324778) |  | Poland - Cracow | Greenhouse:capco |
 | 25 | Capco | [Business Analyst - Allegro](https://job-boards.greenhouse.io/capco/jobs/8316853) | United States | US - Houston | Greenhouse:capco |
@@ -377,6 +376,7 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 5 | Point72 | [Cubist Quantitative Researcher](https://boards.greenhouse.io/point72/jobs/7045980002?gh_jid=7045980002) | Singapore | Singapore | Greenhouse:point72 |
 | 5 | Point72 | [Fundamental Researcher - MI Canvas (NUS Event)](https://boards.greenhouse.io/point72/jobs/8958137002?gh_jid=8958137002) | Singapore | Singapore | Greenhouse:point72 |
 | 5 | Schonfeld | [AI Platform Engineer](https://job-boards.greenhouse.io/schonfeld/jobs/8303536) | Singapore; Hong Kong | Hong Kong, Hong Kong; Singapore, Central, Singapore | Greenhouse:schonfeld |
+| 5 | Schonfeld | [Strategist](https://job-boards.greenhouse.io/schonfeld/jobs/8522188) | Singapore | Singapore, Central, Singapore | Greenhouse:schonfeld |
 | 5 | Stripe | [Integration Reliability Engineer, Payments](https://stripe.com/jobs/search?gh_jid=8406660) | Canada | Toronto | Greenhouse:stripe |
 | 5 | Stripe | [Integration Reliability Engineer, Technical Operations](https://stripe.com/jobs/search?gh_jid=8282171) | Singapore | Singapore | Greenhouse:stripe |
 | 5 | Stripe | [Integration Reliability Engineer, Technical Operations](https://stripe.com/jobs/search?gh_jid=8360332) | Canada | Toronto | Greenhouse:stripe |
@@ -413,7 +413,6 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 1 | Capco | [BA - Conversation Banking (Chat)](https://job-boards.greenhouse.io/capco/jobs/7241746) | India | India - Pune | Greenhouse:capco |
 | 1 | Capco | [BA - Credit Risk, Stress Testing](https://job-boards.greenhouse.io/capco/jobs/8416840) | India | India - Bengaluru; India - Chennai ; India - Gurugram; India - Hyderabad; India - Mumbai; India - Pune | Greenhouse:capco |
 | 1 | Capco | [BA - Generic](https://job-boards.greenhouse.io/capco/jobs/8392605) | India | India - Pune | Greenhouse:capco |
-| 1 | Capco | [BA - Reg Reporting](https://job-boards.greenhouse.io/capco/jobs/8491674) | India | India - Bengaluru | Greenhouse:capco |
 | 1 | Capco | [BA - Regulatory Reporting](https://job-boards.greenhouse.io/capco/jobs/8280904) | India | India | Greenhouse:capco |
 | 1 | Capco | [BA Regulatory Reporting - GCB5](https://job-boards.greenhouse.io/capco/jobs/8345849) | India | India | Greenhouse:capco |
 | 1 | Capco | [BA/PM_Loans](https://job-boards.greenhouse.io/capco/jobs/8059265) | India | India | Greenhouse:capco |
@@ -422,6 +421,7 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 1 | Capco | [Change - BA- TITOS (trade settlements)](https://job-boards.greenhouse.io/capco/jobs/8418972) | India | India - Mumbai | Greenhouse:capco |
 | 1 | Capco | [Change Management Consultant – Banking & Wealth Transformation](https://job-boards.greenhouse.io/capco/jobs/8245092) |  | Malaysia - Kuala Lumpur | Greenhouse:capco |
 | 1 | Capco | [Consultant - Program/Project Management](https://job-boards.greenhouse.io/capco/jobs/8468596) | United States | US - New York | Greenhouse:capco |
+| 1 | Capco | [Consultor Especialista em Planejamento e Controle da Produção III / Hibrído - Rio de Janeiro](https://job-boards.greenhouse.io/capco/jobs/8522118) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
 | 1 | Capco | [Consultor Especialista em Transformação Digital II - Rio de Janeiro - Híbrido](https://job-boards.greenhouse.io/capco/jobs/8477224) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
 | 1 | Capco | [Consultor Especialista em Transformação Digital III- Híbrido - Rio de Janeiro](https://job-boards.greenhouse.io/capco/jobs/8306194) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
 | 1 | Capco | [Credit Analyst](https://job-boards.greenhouse.io/capco/jobs/8330501) | India | India | Greenhouse:capco |
@@ -531,7 +531,7 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 0 | Capco | [Consultor Administrativo - Hibrido](https://job-boards.greenhouse.io/capco/jobs/8517228) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
 | 0 | Capco | [Consultor Especialista em Conformidade I - Híbrido - RJ](https://job-boards.greenhouse.io/capco/jobs/8498547) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
 | 0 | Capco | [Consultor Especialista em Conformidade III- Híbrido - Rio de Janeiro](https://job-boards.greenhouse.io/capco/jobs/8498527) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
-| 0 | Capco | [Consultor Especialista em Gestão e Liderança - Híbrido/Rio de Janeiro](https://job-boards.greenhouse.io/capco/jobs/8476533) |  | Brazil | Greenhouse:capco |
+| 0 | Capco | [Consultor Especialista em Gestão e Liderança - Híbrido/Rio de Janeiro](https://job-boards.greenhouse.io/capco/jobs/8522111) |  | Brazil | Greenhouse:capco |
 | 0 | Capco | [Consultor Especialista em Processos I- Híbrido - Rio de Janeiro](https://job-boards.greenhouse.io/capco/jobs/8306071) |  | Brazil - Rio de Janeiro | Greenhouse:capco |
 | 0 | Capco | [Data Loss Protection Consultant (Qatar location)](https://job-boards.greenhouse.io/capco/jobs/8273850) |  | Poland - Warsaw | Greenhouse:capco |
 | 0 | Capco | [Data Migration Developer - COM INGLÊS - Remoto](https://job-boards.greenhouse.io/capco/jobs/8511552) |  | Brazil - Sao Paulo | Greenhouse:capco |
@@ -755,7 +755,7 @@ Ranked public postings. Verify dates and eligibility in the original posting.
 | 0 | Schonfeld | [Quant Strategist - Credit](https://job-boards.greenhouse.io/schonfeld/jobs/8020671) |  | São Paulo, Brazil | Greenhouse:schonfeld |
 | 0 | Schonfeld | [Recruiter; Talent Acquisition, Associate](https://job-boards.greenhouse.io/schonfeld/jobs/8256336) | United Kingdom | London, England, United Kingdom | Greenhouse:schonfeld |
 | 0 | Schonfeld | [Software Engineer](https://job-boards.greenhouse.io/schonfeld/jobs/8430252) | United States | Miami, Florida, United States | Greenhouse:schonfeld |
-| 0 | Schonfeld | [Strategist](https://job-boards.greenhouse.io/schonfeld/jobs/8119484) | Hong Kong | Hong Kong, Hong Kong | Greenhouse:schonfeld |
+| 0 | Schonfeld | [Strategist](https://job-boards.greenhouse.io/schonfeld/jobs/8522186) | Hong Kong | Hong Kong, Hong Kong | Greenhouse:schonfeld |
 | 0 | Schonfeld | [Strategist, Risk](https://job-boards.greenhouse.io/schonfeld/jobs/8239432) |  | São Paulo, Brazil | Greenhouse:schonfeld |
 | 0 | Schonfeld | [Talent Acquisition Associate](https://job-boards.greenhouse.io/schonfeld/jobs/8521476) | United States | New York, New York, United States | Greenhouse:schonfeld |
 | 0 | Schonfeld | [Trader](https://job-boards.greenhouse.io/schonfeld/jobs/8473439) |  | Zurich, Switzerland | Greenhouse:schonfeld |
